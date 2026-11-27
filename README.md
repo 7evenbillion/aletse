@@ -6,7 +6,7 @@ Every two days, a new AI tool, agent framework, or GitHub repository drops — b
 
 **Mama's Skill** flips the entry point. Instead of organizing the world around technology, it organizes AI around **what ordinary people want to accomplish in real life** — routing any goal to the simplest current stack and walking through **one step at a time**.
 
-**No terminal? Use the free web version:** [Mama's Skill Hub](./web) — goal planner, the 60-second Mama Test, and the link translator, right in your phone browser.
+**No terminal? Use the free web version:** [mamas-skill.vercel.app](https://mamas-skill.vercel.app) — goal planner, the 60-second Mama Test, and the link translator, right in your phone browser.
 
 ---
 

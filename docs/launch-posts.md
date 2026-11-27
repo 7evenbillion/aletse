@@ -1,6 +1,6 @@
 # Launch Posts
 
-> Replace `HUB_URL` with the live Vercel link once deployed. Lead with the web app link for non-developers; the GitHub link is for builders.
+> Live site: https://mamas-skill.vercel.app — lead with this link for non-developers; GitHub is for builders.
 
 ## X (Twitter) thread
 
@@ -25,7 +25,7 @@ Mama's Skill translates the second into the first — one step at a time, zero j
 **Post 3**
 It includes The Mama Test — a 60-second check placing you from MAMA 0 (never touched AI) to MAMA 5 (runs full AI systems), so nobody gets buried in tools above their level.
 
-Take the test 👉 HUB_URL/#test
+Take the test 👉 https://mamas-skill.vercel.app/#test
 Install the skill / star the repo 👉 https://github.com/7evenbillion/mamas-skill
 
 Reply with your MAMA level (0–5) 👇
@@ -40,4 +40,4 @@ I just launched Mama's Skill — a simple, zero-jargon AI guide for everyday peo
 
 Tell it what you want (sell online, get a better job, market your shop, build a simple site) and it walks you through one simple step at a time — free tools, on your phone.
 
-Take the 60-second Mama Test 👉 HUB_URL/#test
+Take the 60-second Mama Test 👉 https://mamas-skill.vercel.app/#test
