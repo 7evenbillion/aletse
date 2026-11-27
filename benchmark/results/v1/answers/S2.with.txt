@@ -1,0 +1,24 @@
+**You already have it.** The skill you just ran (`/mama`) is this same skill, installed in this project's `.claude/skills/mama` folder. Here is the full check:
+
+**WHAT IT IS:** A text-only Claude skill that explains AI tools and links in plain words and gives a verdict on each.
+
+**WHAT IT DOES FOR YOU:**
+- Gives a verdict on any repo, link or skill: use it, wait, or skip it
+- Names the shortest set of tools for a goal
+- Lists what is new in AI
+
+**WHAT IT NEEDS:** Nothing. It is free (MIT licence), with no accounts or keys. Installing it means copying one folder.
+
+**WHAT IT TOUCHES:** Only web searches when it answers. It has two files, `SKILL.md` and `landscape.md`, and neither contains scripts or hidden instructions.
+
+**RISK:** Low. It is plain text with nothing that runs on its own. It is also brand new, with 0 stars and no track record yet.
+
+**HOW TO USE IT:** Type `/mama`, then paste a link or describe your goal.
+
+**ALREADY COVERED BY:** The copy already installed in this project.
+
+**VERDICT:** Use it, but you don't need to install it again for this project. The only extra step worth taking is making it available in every project.
+
+Want me to do that? I would copy `skills/mama` from the repo into `~/.claude/skills/mama` on this machine. It costs nothing and changes no other files.
+
+Checked: 2026-11-27

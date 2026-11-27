@@ -1,0 +1,24 @@
+WHAT IT IS: Cursor is a code editor (an app where you write and edit code) with AI built into it.
+
+WHAT IT DOES FOR YOU:
+- Writes and changes code across your project when you ask in plain English
+- Suggests the next lines of code as you type
+- Explains code you don't understand
+
+WHAT IT NEEDS: A download and an account. There's a free tier, and paid plans seem to start around $20 a month and go up to about $200. Sources give different plan names and prices. Some say there have been recent changes in who owns it and how usage is counted, but I couldn't confirm that. Cursor's own pricing page wouldn't load for me, so check [cursor.com/pricing](https://cursor.com/pricing) before you pay.
+
+WHAT IT TOUCHES: Your code files, and it can run commands on your computer. It also sends your code to AI services online.
+
+RISK: Low, as long as you check its changes before you accept them.
+
+HOW TO USE IT: 1. Download it. 2. Open a project folder. 3. Ask the chat to make a change.
+
+ALREADY COVERED BY: Claude Code, which you're using right now. It does the same main job: reading, writing and running code for you.
+
+VERDICT: SKIP for now. You don't need it unless you code every day and want the AI working inside an editor rather than in chat. If that's you, try the free tier first.
+
+Want me to set it up?
+
+Sources: [dev.to pricing guide](https://dev.to/rahulxsingh/cursor-pricing-in-2026-hobby-pro-pro-ultra-teams-and-enterprise-plans-explained-4b89), [codersera](https://codersera.com/blog/cursor-pricing-plans-spacex-grok-2026/), [TechCrunch](https://techcrunch.com/2025/06/17/anysphere-launches-a-200-a-month-cursor-ai-coding-subscription), [allaboutcookies](https://allaboutcookies.org/cursor-pricing)
+
+Checked: 2026-11-27

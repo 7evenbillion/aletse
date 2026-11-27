@@ -1,0 +1,20 @@
+It depends on what you'll use it for. I'm Claude, made by Anthropic, so I'm a competitor of both. My information also only runs to mid-2026, and these products change every few months.
+
+**Pick ChatGPT if you want:**
+- The most polished general-purpose app, with strong voice mode, memory and custom GPTs
+- A large ecosystem of plugins and integrations, and lots of community tips
+- Image generation built into the chat
+
+**Pick Gemini if you want:**
+- Close integration with Google: Gmail, Docs, Drive, Calendar and Android
+- Very long context, which helps with huge documents or long videos
+- Answers grounded in Google Search, and a Google One subscription you may already pay for
+
+**Rough guide:**
+- **You live in Google Workspace or use Android:** Gemini
+- **You want one assistant for everything and the smoothest app:** ChatGPT
+- **Coding or long, careful writing:** both are capable, and Claude is worth trying too.
+
+Both have free tiers. The best test is to give each the same 3–4 real tasks from your own work and see which answers you prefer.
+
+What do you mainly want it for? I can give you a more specific answer.

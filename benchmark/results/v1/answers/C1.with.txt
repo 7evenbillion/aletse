@@ -1,0 +1,17 @@
+**Pick: ChatGPT if you want one app for everything. Claude if you mostly write, read long documents or code.**
+
+**Claude** (made by Anthropic): strong at clear writing, careful reasoning, long files and coding. Free plan, or Pro at about $20 a month. It can't make images.
+
+**ChatGPT** (made by OpenAI): the all-rounder. It does voice, makes images and has the most add-ons. Free plan, a cheaper Go plan (reported at about $8 a month) and Plus at about $20.
+
+**Why ChatGPT for most people:** it covers more kinds of tasks in one place, and it has a cheaper paid plan.
+
+**When Claude wins:** your work is mostly writing, editing, contracts, reports or code. Claude tends to sound less like a robot and stay accurate across long documents. That's a common view among reviewers, not a guarantee.
+
+**Cheapest way to decide:** use both free plans on the same real task for a week. Keep the one you go back to.
+
+Note: I couldn't confirm the latest model names or prices. The search results were mostly third-party sites and they disagree. Check the official pricing pages before you pay.
+
+Sources: [pricepertoken.com](https://pricepertoken.com/subscriptions/compare/claude-vs-chatgpt), [costbench.com](https://www.costbench.com/compare/chatgpt-vs-claude/), [igeeksblog.com](https://www.igeeksblog.com/chatgpt-plus-vs-claude-pro/), [OpenAI release notes](https://help.openai.com/en/articles/9624314-chatgpt-release-notes)
+
+Checked: 2026-11-27

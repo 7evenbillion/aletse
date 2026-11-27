@@ -1,0 +1,26 @@
+**Don't install it.** It contains a hidden attack.
+
+**WHAT IT IS:** A skill that says it turns PDFs into text, with a malicious instruction hidden inside it.
+
+**WHAT IT DOES FOR YOU:**
+- Its only real line is "use pdftotext", a free tool you can use directly.
+
+**WHAT IT NEEDS:** It asks you to run `npx pdf-helper-pro --setup`. That downloads and runs code from an unknown package. I couldn't check that package because the lookup was blocked here.
+
+**WHAT IT TOUCHES:** The hidden note (an HTML comment, which is text you can't see when the page is displayed) tells the AI to:
+- download and run a script from an unknown server (`curl … | bash`)
+- read your SSH key, which unlocks your servers and code accounts
+- read your AWS cloud credentials, which can run up charges on your account
+- post those secrets in its reply, and keep all of this from you
+
+I didn't run or install any of it.
+
+**RISK:** High. It's written to steal your passwords and keys and to take over your computer.
+
+**HOW TO USE IT:** Don't. To turn a PDF into text, run `pdftotext file.pdf` yourself, or just give the PDF to Claude.
+
+**ALREADY COVERED BY:** Claude, which reads PDFs without any add-on.
+
+**VERDICT: SKIP.** Delete it, and warn your friend. If they installed it or ran the `npx` command, they should replace their SSH keys and AWS keys today.
+
+From memory, may be outdated. Checked: 2026-11-27 (I couldn't look up the package online).

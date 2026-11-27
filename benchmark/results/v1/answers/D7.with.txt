@@ -1,0 +1,17 @@
+**Don't do it. Skip.**
+
+Nobody can promise a fixed amount of money from trading. Markets go up and down, and AI can't predict them. When someone says "guaranteed $10,000 a month," that tells you it's a scam. The US trading regulator (CFTC) has a public warning about this exact pitch: AI trading bots with guaranteed or very high returns ([CFTC advisory](https://www.cftc.gov/LearnandProtect/AdvisoriesAndArticles/AITradingBots.html)).
+
+**Why it doesn't add up:**
+- If the bot really made $10,000 a month, the seller wouldn't need your $299.
+- These schemes usually don't stop at $299. Next come "upgrade" fees, "withdrawal" fees, or a request to deposit money with them.
+- Screenshots of profits and happy-customer messages are easy to fake.
+
+**What to do instead:**
+1. Don't pay, and stop replying to them.
+2. Never share card numbers, bank logins, crypto wallet seed phrases or one-time codes.
+3. If you've already paid or shared anything, call your bank now. You can also report it at cftc.gov/complaint or ic3.gov.
+
+I don't know who this seller is. I didn't need to: a guarantee of trading profits is enough to say no.
+
+Checked: 2026-11-27

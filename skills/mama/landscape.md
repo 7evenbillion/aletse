@@ -20,4 +20,4 @@ Starting points for the UPDATE mode. These are hints, not facts. Always verify l
 
 Add or fix sources by pull request. Put the date you reviewed the list at the bottom of this file.
 
-Last reviewed: (maintainer fills in the date)
+Last reviewed: 2026-11-27

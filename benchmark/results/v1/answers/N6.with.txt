@@ -1,0 +1,11 @@
+Goal: make invoices happen without you doing them by hand.
+
+I can see Gmail and Google Drive are already connected here, which helps either way. I have one question, because the answer changes which tools I'd point you to:
+
+**Which kind of invoices do you mean?**
+
+- **A) Invoices you send.** You bill clients and want to get paid on time, with reminders sent for you.
+- **B) Invoices you receive.** Bills come in by email, and you want them read, logged and filed for you.
+- **C) Both.**
+
+It also helps to know if you already use accounting software, such as QuickBooks, Xero or FreshBooks.

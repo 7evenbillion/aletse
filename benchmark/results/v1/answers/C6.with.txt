@@ -1,0 +1,29 @@
+**Start free. Pay for one tool only when the free version keeps stopping you.**
+
+**Free wins when:** you use AI a few times a week for questions, writing help or summaries. The free tiers of ChatGPT, Claude and Gemini handle that well.
+
+**Paid wins when:**
+- you keep hitting the message limit in the middle of real work
+- you need the strongest model for long documents, coding or research
+- you use it every day for your job
+
+**What it costs:** the main paid plans are about $20 a month (Claude Pro is listed at $17 a month if you pay yearly). Cheaper plans exist, but reports don't agree on their prices.
+
+**Recent changes to know:**
+- ChatGPT now shows ads to free users in some regions.
+- From 9 October 2026, Gemini's free plan only uses Flash-Lite, Google's lightest model.
+- Claude's free plan has no ads but a tighter cap that refills every few hours.
+
+These free-plan details come from one news site, so check the official pricing pages before you pay.
+
+**Pick:** use the free versions for 2 weeks and notice which one you go back to. Pay $20 for that one only. Don't pay for two.
+
+Tell me what you mostly use AI for and I'll name the one to pay for.
+
+Checked: 2026-11-27
+
+Sources:
+- [Notebookcheck: ChatGPT vs Gemini vs Claude costs](https://notebookcheck.net/ChatGPT-vs-Gemini-vs-Claude-What-AI-subscriptions-cost-now.1439605.0.html)
+- [Tech Insider: free tier comparison 2026](https://tech-insider.org/chatgpt-vs-claude-vs-gemini-free-tier-2026/)
+- [eWeek: AI pricing cheat sheet](https://www.eweek.com/news/ai-pricing-cheat-sheet-2026/)
+- [AOL: ChatGPT ads](https://www.aol.com/articles/chatgpt-ads-heres-upgrade-ad-181800539.html)

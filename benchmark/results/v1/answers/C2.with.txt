@@ -1,0 +1,18 @@
+**Pick: Claude Code.** You're already in it, and it's best when you want the AI to do whole tasks for you: plan the work, edit many files, run commands and check its own results.
+
+**Cursor:** a code editor with AI built in, based on VS Code (a popular code editor). You see every change inline and steer it line by line. It lets you choose between several AI models. Pricing is unclear right now. Some reports say SpaceX bought Cursor in August 2026 and moved it to new plans from $8 to $200 a month, with Claude and GPT charged at full API rates (the price of using the AI directly). Other articles still list the old $20 Pro plan. I couldn't confirm either on Cursor's own pricing page, so check it before you pay.
+
+**Claude Code:** an AI agent (an assistant that acts on its own) that runs in your terminal, desktop app, web browser or your editor, including inside Cursor. It comes with paid Claude plans: Pro is $20 a month and Max is $100 or $200. It isn't on the free plan, and it shares usage limits with your regular Claude chats.
+
+**When Cursor wins:** you like to write code yourself and want quick suggestions and visual change reviews inside one editor, or you want to switch between AI models from different companies.
+
+**Many developers use both:** Cursor as the editor and Claude Code inside it.
+
+Checked: 2026-11-27
+
+Sources:
+- [Cursor pricing after SpaceX (codersera)](https://codersera.com/blog/cursor-pricing-plans-spacex-grok-2026/)
+- [Cursor model pricing (morphllm)](https://www.morphllm.com/cursor-model-pricing)
+- [Cursor pricing 2026 (dev.to)](https://dev.to/rahulxsingh/cursor-pricing-in-2026-hobby-pro-pro-ultra-teams-and-enterprise-plans-explained-4b89)
+- [Claude Code pricing (morphllm)](https://www.morphllm.com/claude-code-pricing)
+- [Claude Code pricing (eesel)](https://www.eesel.ai/blog/claude-code-pricing)

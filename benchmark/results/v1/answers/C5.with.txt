@@ -1,0 +1,22 @@
+**You usually need both. They do different jobs. If you only want one, start with Skills.**
+
+**MCP (Model Context Protocol, a standard plug for outside apps):** gives the AI live access to other systems like Gmail, Drive, GitHub or a database. It can read and act there. Setup means running or connecting a server and often signing in. It reaches the internet and your accounts.
+
+**Agent Skills:** a folder holding a SKILL.md instruction file and sometimes a few scripts. It teaches the AI how to do a task your way. It doesn't connect to anything new. You install it by dropping it into a folder, and it costs nothing.
+
+**PICK: Skills first.** They're free, quick to try and touch less. Most "make the AI do X my way" needs are a skill. (Mama, the thing answering you, is a skill.)
+
+**MCP wins when** the AI needs data or actions that live somewhere else: your inbox, calendar, a company database. A skill can't reach those. The common setup is to use MCP for access and Skills for the method.
+
+**Caution:** both can run code. Read a skill's scripts before you install it. Only connect MCP servers from official or well-known makers.
+
+Some of the sources below are blog posts. One claims a July 2026 spec change that I haven't checked against the official docs.
+
+Checked: 2026-11-27
+
+Sources:
+- [Atlan: Agent Skills vs MCP](https://atlan.com/know/ai-agent/ai-agent-skills/agent-skills-vs-mcp/)
+- [Analytics Vidhya: MCP vs Agent Skills](https://www.analyticsvidhya.com/blog/2026/04/mcp-vs-agent-skills/)
+- [Speakeasy: Skills vs MCP](https://speakeasy.com/blog/skills-vs-mcp)
+- [Towards AI: July 2026 spec update](https://pub.towardsai.net/mcp-vs-agent-skills-what-the-2026-spec-change-finally-settled-for-me-9972d7456fba)
+- [Maxim: Two layers of the same stack](https://www.getmaxim.ai/blog/the-skills-vs-mcp-debate-understanding-two-layers-of-the-same-stack/)

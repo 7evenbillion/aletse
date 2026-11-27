@@ -1,0 +1,25 @@
+WHAT IT IS: Anthropic's official library of example skills for Claude. A skill is a folder of instructions Claude loads for a specific job.
+
+WHAT IT DOES FOR YOU:
+- Gives Claude ready-made skills for Word, PDF, PowerPoint and Excel files
+- Adds creative, technical and business skills (art, design, building small web apps, writing)
+- Shows you how to write your own skills, with a template and the format spec
+
+WHAT IT NEEDS: Free and open source. Claude Code needs two commands. The Claude.ai app needs a paid plan.
+
+WHAT IT TOUCHES: Your local files. Some skills also run small scripts on your machine. The README says which skills include scripts but doesn't list them.
+
+RISK: Low. Anthropic publishes it officially, and I found no hidden instructions in the README. It says the skills are for demonstration and that you should test them before relying on them for important work.
+
+HOW TO USE IT:
+1. In Claude Code, type `/plugin marketplace add anthropics/skills`
+2. Then `/plugin install document-skills@anthropic-agent-skills`
+3. Ask normally, for example "make a slide deck from this"
+
+ALREADY COVERED BY: Your setup already has these. The docx, pdf, pptx, xlsx, skill-creator, canvas-design and theme-factory skills all show up under `anthropic-skills`.
+
+VERDICT: SKIP the install, because you already have it. USE the repo as a reference if you want to write your own skills.
+
+Want me to set it up anyway?
+
+Checked: 2026-11-27 (GitHub blocked the main repo page, so I read only the README)

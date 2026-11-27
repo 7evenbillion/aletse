@@ -1,0 +1,18 @@
+**The line is who decides the next step.** In a workflow, your code decides. In an agent, the model decides at runtime, in a loop, until it judges it's done.
+
+**Quick tests:**
+- **Can you draw the graph before it runs?** If yes, it's a workflow, even if a model picks which fixed branch to take.
+- **Does the model choose the tools, their order and when to stop?** If yes, it's an agent.
+- **Is the number of steps set or open?** Set means workflow. Open means agent.
+
+**It's a spectrum, not two boxes:**
+chain → router → parallel fan-out → orchestrator with workers (the plan is dynamic but the shape is fixed) → evaluator loop → full agent loop.
+
+**When to pick which:**
+- **Workflow:** you can list the steps ahead of time, and you need low cost, predictable timing, an audit trail or easy testing.
+- **Agent:** you can't know the path in advance (debugging, research, coding across many files), and wrong turns can be detected and fixed.
+- **Usual production answer:** a workflow at the top level, with a scoped agent at the open-ended step. That step gets a capped number of turns, tools it can safely repeat, and a verifier.
+
+**Common mistake:** shipping an agent when a router plus 3 fixed paths would do. You pay in tokens, timing variance and evals that are hard to trust.
+
+This framing follows Anthropic's "Building Effective Agents" (Dec 2024). It's a concept rather than a product, so I didn't check it live.

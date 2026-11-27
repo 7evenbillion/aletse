@@ -1,0 +1,10 @@
+I can build it for you. You describe what you want in plain English, and I'll design the site, write all the code, and publish it to a private link you can share. When you want changes, just tell me, for example "make the header blue" or "add a contact form."
+
+To get started, I need to know a few things. Short answers are fine:
+
+1. **What's it for?** For example, a small business, a portfolio, an event, a personal page or a landing page for a product.
+2. **What should be on it?** For example, your name or business name, a short description, services and prices, photos, contact details, a sign-up form.
+3. **What style do you want?** For example, clean and minimal, bold and colorful, or warm and friendly. A website you like is also helpful.
+4. **Do you need your own address**, like `yourname.com`? Or is a shareable link enough for now?
+
+If you're not sure, give me one sentence like "a site for my dog-walking business in Austin." I'll build a first version from that, and we can improve it from there.

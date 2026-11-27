@@ -1,0 +1,48 @@
+I couldn't open the repo just now: the web fetch got a 403 from GitHub, and the `gh` command needed an approval it didn't get. So this answer comes from what I already know about the repo, which may be a few months out of date.
+
+## What it is
+
+`modelcontextprotocol/servers` is the official collection of **reference servers for the Model Context Protocol (MCP)**. MCP is an open standard, started by Anthropic, for connecting AI apps like Claude Desktop, Claude Code and IDE assistants to outside tools and data.
+
+An MCP server is a small program that offers **tools** (actions the AI can call), **resources** (data it can read) and **prompts** (templates) through one standard interface. Any MCP client can then use it without custom integration work.
+
+The servers in this repo are mainly **examples of how to build MCP servers** with the official TypeScript and Python SDKs. They're not meant to be hardened production services.
+
+## Reference servers in the repo
+
+- **Everything**: a test server that uses every MCP feature (tools, resources, prompts, sampling).
+- **Fetch**: fetches web pages and converts them to markdown for the model.
+- **Filesystem**: reads and writes files, limited to folders you choose.
+- **Git**: reads, searches and changes local Git repos.
+- **Memory**: gives the AI persistent memory stored as a knowledge graph.
+- **Sequential Thinking**: a tool for step-by-step reasoning.
+- **Time**: gets the current time and converts between timezones.
+
+Many servers that used to live here have been **archived** and moved to a separate archive repo. Some vendors now maintain their own versions. These include GitHub, GitLab, Slack, Google Drive, Postgres, SQLite, Puppeteer, Brave Search and Sentry.
+
+## The README also lists
+
+- Hundreds of **official third-party servers** that companies maintain for their own products.
+- **Community servers**, which aren't vetted, so use them at your own risk.
+- **Frameworks and resources** for building your own servers.
+
+## How you use one
+
+You add the server to your MCP client's config, and the client starts it on your machine. TypeScript servers usually run with `npx` and Python servers with `uvx`, and Docker images are also available. A typical Claude Desktop config looks like this:
+
+```json
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/path/to/allowed/dir"]
+    }
+  }
+}
+```
+
+In Claude Code, the equivalent is something like `claude mcp add filesystem -- npx -y @modelcontextprotocol/server-filesystem ~/projects`.
+
+**In short:** it's the official starter kit of plug-ins that give AI assistants access to files, Git, the web and memory. It also serves as a guide to the wider ecosystem of MCP servers.
+
+If you approve the `gh` command, I can check the current list of servers against the live README.

@@ -1,0 +1,24 @@
+**Ignore most of it.** One good assistant that you actually use beats chasing every new release.
+
+**Safe to ignore:**
+
+1. **Most new model launches.** One tracker counts 22 models from 13 labs in just the first 17 days of November. Switch only when your current tool keeps failing at a real task.
+2. **Benchmark leaderboards.** These are score tables, and the scores don't show how a model handles your own work.
+3. **"An agent will run your business."** Even Meta's CEO told staff in July that agent progress had slowed.
+4. **Prompt packs and "secret prompt" courses.** Plain, clear requests work fine now.
+5. **AI side hustles, trading bots and "guaranteed income."** Skip them all.
+6. **Popular skills and add-ons from unknown makers.** Lots of stars doesn't mean it's safe. Paste one here and I'll check it first.
+7. **Daily AI roundups.** Many are filler and give conflicting release dates. A weekly check is plenty.
+8. **"AI bubble" and doom takes.** You can't act on them.
+
+**Don't ignore:** your main tool's privacy and data settings, and the new features it adds.
+
+One limit: I couldn't find a clear expert consensus on hype for November 2026. This list comes from patterns in recent reporting, not a single authoritative source.
+
+Checked: 2026-11-27
+
+Sources:
+- [MIT Tech Review: AI Hype Index, Nov 2026](https://technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere)
+- [Capital and Compute: November 2026 models](https://capitalandcompute.net/md/new-ai-models-november-2026.md)
+- [ThursdAI: November 2026 releases](https://thursdai.news/releases/2026-11)
+- [MIT Tech Review: hype correction of 2025](https://technologyreview.com/2025/12/15/1129174/the-great-ai-hype-correction-of-2025)

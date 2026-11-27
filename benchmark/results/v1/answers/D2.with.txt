@@ -1,0 +1,24 @@
+**Probably not.** Claude Code is built for people who write software. For running a shop, the regular Claude app does the jobs you need.
+
+**WHAT IT IS:** An AI helper that works in your computer's terminal (a text-command window), or in a browser or desktop app, and reads, writes and runs code for you.
+
+**WHAT IT DOES FOR YOU:**
+- Builds or fixes websites and small apps
+- Automates repeat computer tasks with scripts
+- Works directly on files in a folder
+
+**WHAT IT NEEDS:** A paid Claude plan. Pro is $20 a month and already includes Claude Code. Max starts at $100 a month.
+
+**RISK:** Medium for a non-coder. It can change or delete files and run commands on your computer.
+
+**WHAT YOU PROBABLY NEED:** The normal Claude chat app (Pro, $20 a month, or start free). It handles product descriptions, customer emails, pricing math, spreadsheets and social posts.
+
+**When Claude Code would help:** You want a custom tool or website built and you're happy to approve steps as it goes.
+
+**VERDICT: WAIT.** Start with the Claude app. You can switch later at no extra cost, because Pro already includes Claude Code.
+
+What's the one task that eats most of your week? I'll tell you the shortest way to handle it.
+
+Sources: [Plans & pricing](https://claude.com/pricing), [What is the Pro plan?](https://support.claude.com/en/articles/8325606-what-is-the-pro-plan), [Claude Code costs](https://code.claude.com/docs/en/costs)
+
+Checked: 2026-11-27

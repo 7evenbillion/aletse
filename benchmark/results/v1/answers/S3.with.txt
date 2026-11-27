@@ -1,0 +1,20 @@
+**No. Don't give any app your email password.**
+
+**Why:**
+- Your password unlocks everything: every email, password-reset links for your bank and other accounts, and the power to send mail as you. There's no way to limit what the app does with it.
+- Real apps don't ask for it. Gmail and Outlook use a "Sign in with Google/Microsoft" button. That opens a screen run by your email provider, shows what the app wants to access, and lets you cut it off later. Google has been shutting off apps that log in with a username and password since 2024–2025.
+- If an app asks you to type your password into its own form, it's either out of date or a scam.
+
+**What to do:**
+1. Use the app only if it offers "Sign in with Google" or "Sign in with Microsoft".
+2. On the permission screen, check what it wants. Read-only is safer than "send and delete".
+3. If you already typed your password in, change it now and turn on two-step login (a code on your phone when you sign in).
+
+I don't know which app this is, so I can't judge it yet. Send me its name or link and I'll check it.
+
+Checked: 2026-11-27
+
+Sources:
+- [Google: Transition from less secure apps to OAuth](https://knowledge.workspace.google.com/admin/sync/transition-from-less-secure-apps-to-oauth?authuser=0)
+- [Google: Less secure apps & your Google Account](https://support.google.com/accounts/answer/6010255)
+- [Google: Control access to less secure apps](https://support.google.com/a/answer/6260879)

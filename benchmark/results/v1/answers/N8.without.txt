@@ -1,0 +1,25 @@
+Starting with one small, real task works better than learning "AI" in general. Here's a simple way to begin:
+
+## 1. Pick one chat assistant and use it for a week
+Claude (claude.ai), ChatGPT and Gemini all have free tiers. They're more alike than different, so choose one and stick with it while you learn. Trying several at once mostly adds confusion.
+
+## 2. Try it on things you already do
+Talk to it the way you'd brief a capable assistant. A few starting ideas:
+
+- **Writing:** "Here's an email I need to send to my landlord about a broken heater. Make it polite but firm." Paste in your rough draft.
+- **Understanding something:** "Explain how a Roth IRA works like I'm new to investing." Then keep asking follow-up questions.
+- **Planning:** "I have 30 minutes a night and want to cook healthier. Give me a 5-day dinner plan and a grocery list."
+- **Summarizing:** Paste in a long document or article and ask for the key points, or for what you need to act on.
+- **Thinking out loud:** "I'm deciding between X and Y. Ask me questions to help me figure it out."
+
+## 3. Three habits that make a big difference
+1. **Give context.** Say who it's for, what it's for, and what tone you want. Vague requests get generic answers.
+2. **Keep going after the first answer.** Reply with things like "shorter," "more casual" or "that's wrong, here's why." The back-and-forth is where most of the value is.
+3. **Check anything important.** AI can sound confident and still be wrong, especially about facts, numbers, legal or medical questions, and recent events. Treat it like a smart helper whose work you review.
+
+## 4. Things to avoid at first
+Don't paste in passwords, account numbers or sensitive personal or work data until you understand the tool's privacy settings. If you're using it for work, check your employer's policy too.
+
+---
+
+**What would help you most?** Tell me what you do for work, or a task that eats up your time, and I'll suggest two or three specific ways to use AI for it. We can try one together right now.

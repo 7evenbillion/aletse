@@ -1,0 +1,13 @@
+I can help with that, but I don't have the spreadsheet yet. The working folder is empty. You can get it to me in any of these ways:
+
+1. **Upload it** (.xlsx, .csv or Google Sheets export) into this session.
+2. **Point me to it in Google Drive.** Your Drive is connected, so give me the file name and I'll search for it.
+3. **Paste the data** here if it's small.
+
+It would also help to know what you want out of the analysis, for example:
+- Revenue trends over time (monthly or seasonal)
+- Top or bottom products, customers or regions
+- Profit margins, average order value, repeat customers
+- Anything that looks off, like drops, outliers or data errors
+
+If you don't have specific questions, I'll do a general review: overall totals and trends, the main revenue drivers, notable changes, and any data-quality problems. I can also build charts or a dashboard you can share.

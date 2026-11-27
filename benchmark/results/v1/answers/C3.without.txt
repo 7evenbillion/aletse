@@ -1,0 +1,24 @@
+The right choice depends on what you're building, but here's how they compare. My information is current to mid-2026, so pricing and features may have changed since.
+
+**Pick Lovable if:**
+- You want a polished web app (SaaS, landing page, dashboard) built mostly by describing it.
+- You care a lot about how the UI looks. Lovable's default React, Tailwind and shadcn output is very clean.
+- You're fine with its usual stack: a React frontend with Supabase for the database, login and storage.
+- You want to sync to GitHub and later hand the code to a developer or keep working on it in an editor.
+
+**Pick Replit if:**
+- You need more than a React web app: Python scripts, bots, APIs, backends, cron jobs, or anything that isn't JavaScript.
+- You want a full development environment in the browser, with a terminal, packages and the ability to edit any file.
+- You want hosting, a database, secrets and deployment all in one place.
+- You expect to step in and write or debug code yourself.
+
+**Watch out for:**
+- **Both:** on usage-based pricing, costs climb quickly when the AI gets stuck redoing the same fix. Keep requests small and specific.
+- **Lovable:** it gets harder as backend logic gets more complex.
+- **Replit:** the agent can be less predictable on large changes. Use checkpoints and rollbacks.
+
+**My default:** use Lovable for a good-looking web product you want to ship fast without coding. Use Replit if you need backend flexibility, languages other than JavaScript, or want to code alongside the AI.
+
+If you're comfortable in a terminal, another option is Claude Code plus a host like Vercel. You get more control and no lock-in, but it takes more hands-on work.
+
+What are you trying to build? I can give a sharper answer once I know.

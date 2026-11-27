@@ -1,0 +1,34 @@
+I couldn't open the page. GitHub refused the web fetch with a 403, and the `gh` command needed permission that wasn't granted. So this answer comes from what I already know about the repo, not from its current contents.
+
+**`anthropics/skills` is Anthropic's public collection of example "Agent Skills" for Claude.**
+
+**What a skill is:** a folder of instructions, plus optional scripts and resources, that Claude loads only when a task needs it. The main file is a `SKILL.md` that starts with a short header:
+
+```markdown
+---
+name: my-skill
+description: What it does and when Claude should use it
+---
+# Instructions Claude follows when the skill is active
+...
+```
+
+Claude reads only the `name` and `description` up front. It loads the full instructions, and any helper scripts or reference files, once a task matches. That way many skills can be installed without filling up Claude's context.
+
+**What's in the repo:**
+- **Document skills:** `docx`, `pdf`, `pptx` and `xlsx`, for creating and editing Word, PDF, PowerPoint and Excel files. These power Claude's built-in file features. Their source is published for reference but isn't open source.
+- **Example skills under the Apache 2.0 license:**
+  - Creative: algorithmic art, canvas design, GIF making
+  - Development: web-app/artifact builder, MCP server builder, web-app testing
+  - Company style: brand guidelines, internal communications
+  - **skill-creator**, which helps you write your own skills
+- **A spec and a template** for the skill format.
+
+**How to use them:**
+- **Claude Code:** add the repo as a plugin marketplace (`/plugin marketplace add anthropics/skills`) and install the skill sets you want. You can also drop a skill folder into `~/.claude/skills/` or a project's `.claude/skills/`.
+- **Claude.ai:** the example skills are available on paid plans, and you can upload your own as a zip in Settings.
+- **Claude API:** skills can be attached to requests through the Skills API.
+
+**Caveat:** the repo itself says these are demos and examples. Test them before relying on them for important work.
+
+This session already has some of them installed (`anthropic-skills:pdf`, `docx`, `pptx`, `xlsx`, `skill-creator`, `algorithmic-art` and others). To check the repo's current file list, approve the `gh api repos/anthropics/skills/...` command and I'll read it directly.

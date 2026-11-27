@@ -1,0 +1,13 @@
+An app reaches 1 million users because people want what it does. The technology matters much less. A standard stack (Next.js, a managed Postgres database, a hosting platform with autoscaling) can handle 1M users without special engineering. So the first thing to settle is what the app is, and I can't pick that for you.
+
+To get started, tell me:
+
+1. **What problem does it solve, and for whom?** One sentence is enough, like "Busy parents can't coordinate carpools" or "Indie musicians can't find people to collaborate with."
+2. **Web, mobile or both?** I'd start with a web app that works well on phones. It's the fastest to ship and change, and you can add native apps later.
+3. **Do you have an idea already, or do you want help finding one?**
+
+**If you have an idea:** I'll build a working first version (MVP) today. That means sign-in, a database, the one or two core features and a deployed URL. It will be built so it doesn't need a rewrite to grow: stateless servers, a managed database with indexes, caching and background jobs where they're needed.
+
+**If you don't:** I can run a short brainstorm with you. We'd look at problems you know well, communities you're part of, and what's growing in that space. Then we'd test a few candidates against what tends to drive growth: a clear "aha" moment, a reason people invite others, and a reason to come back every week.
+
+What do you have in mind?

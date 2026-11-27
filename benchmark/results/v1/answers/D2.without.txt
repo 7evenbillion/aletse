@@ -1,0 +1,20 @@
+**Claude Code** is Anthropic's AI assistant for building software. It's what you're using right now. A regular chatbot just talks with you. Claude Code can also *do* things on a computer: write and run code, create and edit files, build websites and small tools, and work through tasks that take many steps. Its main users are programmers, but you don't have to know how to code to use it. You describe what you want in plain English.
+
+**Do you need it?** For most small-shop owners, probably not. The regular **Claude app** (claude.ai or the mobile app) covers most day-to-day work:
+
+- Writing product descriptions, emails, social posts and signs
+- Answering customer questions or drafting replies
+- Brainstorming promotions, pricing ideas or names
+- Summarizing documents, contracts or supplier terms
+- Help with spreadsheets and basic numbers
+
+**Claude Code is worth it if you want something *built*,** for example:
+
+- A simple website or online menu or catalog for your shop
+- A small tool such as an inventory tracker, an order form or a booking page
+- Automating a tedious job, like cleaning up a sales spreadsheet every week or turning supplier price lists into one tidy file
+- Customizing or fixing something on an existing website
+
+**A simple test:** if what you need is *words, ideas or answers*, use the regular Claude app. If you want *a working thing you can use again*, that's where Claude Code helps.
+
+If you tell me what kind of shop you run and what eats up your time, I can say more specifically whether any of it is worth building. Since you're already here, I could also make you something small to try.

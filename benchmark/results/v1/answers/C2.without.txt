@@ -1,0 +1,16 @@
+I'm Claude Code, so I'm biased. Here's the fairest comparison I can give. It's from general knowledge, and both tools change quickly.
+
+**Pick Cursor if:**
+- You want to stay in an editor most of the time and use AI to speed up your own coding, with tab completion, inline edits and quick chat about the file you're in.
+- You like reviewing changes as visual diffs in a VS Code-style interface.
+- You want to switch between models from several vendors in one place.
+
+**Pick Claude Code if:**
+- You want to hand off whole tasks, like "implement this feature, run the tests, fix what breaks, open a PR," and review the result.
+- You work in the terminal, or across many files and repos, scripts, CI or remote and cloud sessions.
+- You want deep customization through hooks, skills, subagents, MCP servers and headless or SDK automation.
+- You want to use it from several places: CLI, desktop, web, IDE extensions or Slack.
+
+**The short version:** Cursor is an editor with AI built in. Claude Code is an agent you give work to. Many developers use both, with Cursor (or VS Code with the Claude Code extension) for hands-on editing and Claude Code for larger tasks you can step away from.
+
+If you tell me what you mostly do, like solo app work, a large codebase, or lots of refactors versus new features, I can give you a more specific recommendation.

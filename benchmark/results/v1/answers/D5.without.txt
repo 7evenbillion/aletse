@@ -1,0 +1,30 @@
+**Cursor** is a code editor made by Anysphere. It's a fork of VS Code with AI built into it. It offers:
+
+- **Autocomplete** that predicts multi-line edits as you type (Tab)
+- **Chat about your code** in a sidebar that can see your project
+- **Agent mode**, which makes changes across several files, runs terminal commands and iterates on the result
+- A **choice of models** from Anthropic, OpenAI, Google and others
+
+There's a free tier and paid plans, the main one around $20/month. Pricing changes often, so check their site.
+
+### Do you need it?
+
+Probably not, given what you're already using. You're talking to me through Claude Code, which overlaps with Cursor's agent features. Both can read your codebase, edit files, run commands and build things from a description. The main difference is the interface:
+
+| | Cursor | Claude Code |
+|---|---|---|
+| Where you work | A full editor (IDE) | Terminal, desktop app, web, or plugins for VS Code and JetBrains |
+| Strength | Inline autocomplete and editing alongside the AI | Longer tasks the AI carries out on its own |
+| Models | Several providers | Claude |
+
+**Cursor may be worth trying if:**
+- You write a lot of code by hand and want AI autocomplete as you type
+- You prefer seeing and editing code in a visual editor over handing tasks to an agent
+- You want to switch between models from different companies
+
+**You can skip it if:**
+- You mostly describe what you want and let the AI build it, which Claude Code already does
+- You aren't a developer and just want things built for you
+- You already use VS Code or JetBrains, since Claude Code has plugins for both
+
+Many developers use both: Cursor or VS Code for editing, and Claude Code for bigger tasks. If you tell me what you're trying to build, I can tell you whether Cursor would help.

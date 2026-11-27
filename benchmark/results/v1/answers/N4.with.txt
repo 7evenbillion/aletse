@@ -1,0 +1,23 @@
+Goal: understand what your sales spreadsheet says, with no new tools to buy.
+
+**SHORTEST PATH**
+1. **Me, right here.** Free in this session. Send me the file (.xlsx or .csv) and I'll find your best and worst products, monthly trends and anything odd, with charts. The spreadsheet and data-analysis skills are already installed.
+2. **If it lives in Google Drive:** a Drive connection is already set up here, so give me the file name and I'll read it. I won't change anything in the file.
+
+**WHO DOES WHAT**
+- **Claude (here):** good at reading the numbers carefully and making clear charts. Use this first.
+- **ChatGPT Plus (about $20/month):** about as good for one-off analysis. Only worth it if you already pay for it.
+- **Gemini in Google Sheets:** best if you want help inside the sheet while you work. Reports say it's included in Workspace plans.
+- **Copilot in Excel (about $30 per user per month):** only worth it if your team already lives in Excel.
+
+**SKILLS OR ADD-ONS WORTH INSTALLING:** none. What's installed already covers this.
+
+**IGNORE:** BI dashboards (business-chart software like Power BI or Tableau) and "AI analyst" subscriptions. They're overkill for one spreadsheet.
+
+Prices come from third-party reviews and may be out of date.
+
+Start now? Send me the file or tell me its name in Drive.
+
+Checked: 2026-11-27
+
+Sources: [tech-insider: Claude for Excel vs Copilot vs ChatGPT vs Gemini Sheets](https://tech-insider.org/au/claude-for-excel-vs-copilot-vs-chatgpt-vs-gemini-sheets-2026/), [tech-insider: file upload limits compared](https://tech-insider.org/ie/chatgpt-vs-claude-vs-gemini-file-upload-2026/), [dev.to: AI spreadsheet copilots compared](https://dev.to/pickuma/ai-spreadsheet-copilots-claude-in-excel-vs-gemini-in-sheets-vs-rows-ai-89b)

@@ -1,0 +1,22 @@
+**WHAT IT IS:** The official set of sample "MCP servers." MCP is a standard way to plug tools into AI apps. This repo holds simple example plug-ins for that standard.
+
+**WHAT IT DOES FOR YOU:**
+- Gives an AI app like Claude Desktop access to your files (Filesystem), Git repos, web pages (Fetch), a memory that lasts between chats (Memory), and time zones (Time)
+- Shows builders how to write their own MCP server
+- The GitHub, Slack, Postgres and Google Drive servers that used to be here have moved to an archive or to other maintainers
+
+**WHAT IT NEEDS:** It's free. You need Node or Python (uv) installed, plus one block of settings per server in your AI app's config file.
+
+**WHAT IT TOUCHES:** Whatever you allow. Filesystem can read and write the folders you list. Git can change your repos. Fetch connects to the internet.
+
+**RISK:** Medium. The README itself says these are examples and not ready for production use, so the safety limits are up to you.
+
+**HOW TO USE IT:** 1. Pick one server. 2. Add it to your app's settings, for example `npx -y @modelcontextprotocol/server-memory`. 3. Restart the app.
+
+**ALREADY COVERED BY:** Claude Code can already read files, use Git and fetch web pages, so only Memory or Time would add something new.
+
+**VERDICT:** USE it for learning or in a chat app that has no file access. SKIP it if you're in Claude Code.
+
+Want me to set it up?
+
+Checked: 2026-11-27

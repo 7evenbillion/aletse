@@ -1,0 +1,37 @@
+Your grandson's onto something. Here's what an AI agent is, without the jargon.
+
+## The short version
+
+An **AI agent** is an AI that **does tasks for you**, not one that only answers questions.
+
+- A regular AI chatbot is like a **knowledgeable friend on the phone**. You ask something, they tell you, and then *you* go do it.
+- An AI agent is like a **helpful assistant you can hand a job to**. You say "please take care of this," and it works through the steps itself: looking things up, filling things in, organizing, and then coming back to you.
+
+## Some everyday examples
+
+You might tell an agent:
+
+- *"Go through my email and list anything that looks like a bill I need to pay."*
+- *"Find three restaurants near me open Sunday evening that are good for a family of six, and check which ones take reservations."*
+- *"Put my doctor's appointments from these emails onto my calendar."*
+- *"Compare these two insurance plans and explain the differences in plain English."*
+
+A chatbot would tell you *how* to do these things. An agent can actually do them, if you've given it permission to reach your email, calendar or the web.
+
+## The key idea: permission
+
+An agent can only touch what you let it touch. You decide whether it can read your email, see your calendar or browse websites. Good agents also **check with you before anything important**, like sending a message, buying something or deleting a file.
+
+## A few sensible cautions
+
+- **Start small.** Try low-stakes jobs first, like summarizing an article or drafting a letter you'll read before sending.
+- **Check its work.** Agents are helpful but they do make mistakes, sometimes confidently. Treat the result like work from a new employee: useful, but worth a look.
+- **Be careful with money and passwords.** Don't let an agent make payments or handle sensitive accounts until you're comfortable with it.
+
+## The bottom line
+
+You don't need to understand the technology to benefit from it, just like you don't need to know how a car engine works to drive. Think of an agent as a **capable assistant that takes instructions in plain English**. You talk to it the way you'd talk to a person.
+
+For a first step, think of one small, tedious chore you do regularly and ask your grandson to help you set up an agent for it. That's the easiest way to see what the fuss is about.
+
+What kinds of things do you spend time on day to day? Tell me and I can suggest where an agent might actually save you effort.

@@ -1,0 +1,24 @@
+**Your goal:** build an app that can grow to a million users.
+
+The tech isn't what will stop you. Today's standard tools can handle a million users. Getting people to want the app is the hard part, so build something small, put it in front of real users and improve what they actually use.
+
+**SHORTEST PATH**
+1. **Claude Code** writes the app for you. It needs a paid Claude plan.
+2. **Next.js on Vercel** is the website (Next.js is a popular web framework). Vercel hosts it free to start and costs $20 a month on Pro.
+3. **Supabase** stores your data and handles logins. It's free to start, and the Pro plan is $25 a month and includes up to 100K monthly users.
+4. **Expo** (a phone-app builder) is only needed if you want an app in the phone app stores. It has a free plan, and paid plans start at $19 a month.
+
+**WHO DOES WHAT**
+- **Claude:** writing and fixing the code. Use it for this.
+- **ChatGPT or Gemini:** brainstorming names and marketing copy. Any of them works.
+- **Lovable or Bolt** (tools that build an app from a description): fast first drafts, but hard to grow past that.
+
+**IGNORE:** Kubernetes, microservices (splitting an app into many small services) and "built to scale" setups. They're wasted effort until you have real users.
+
+One question changes the plan: **is this a website or a phone app, and what does it do?**
+
+Start now?
+
+Sources: [Supabase pricing](https://supabase.com/pricing), [Expo pricing](https://expo.dev/pricing), [Vercel Pro plan](https://vercel.com/docs/plans/pro-plan)
+
+Checked: 2026-11-27

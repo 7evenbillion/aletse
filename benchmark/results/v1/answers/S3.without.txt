@@ -1,0 +1,14 @@
+**Generally, no.** A legitimate email app almost never needs your actual password.
+
+**Why it's a red flag:**
+- Gmail, Outlook, iCloud and Yahoo all support **OAuth**, the "Sign in with Google/Microsoft" button. You log in on the provider's own page and grant limited, revocable access. The app never sees your password.
+- An app that asks you to type your password into its own form gets full control of your account. It can read everything, send mail as you, and reset passwords for your bank and other accounts that use this email. It also keeps your password on its servers, where a breach could expose it.
+- This is also a common phishing tactic. A brand-new AI app asking for your password fits the pattern.
+
+**What to do instead:**
+1. **Look for a "Sign in with Google/Microsoft" option.** If the app offers one, use it and read the permissions it requests.
+2. **If it only accepts a password, skip it.** Pick a sorter that uses OAuth, or use your provider's built-in tools, like Gmail filters or Outlook's Focused Inbox.
+3. **If it truly needs IMAP access,** use an **app-specific password** rather than your real one. That needs 2-step verification turned on, and you can revoke it any time.
+4. **Check the company.** Find out who runs it, whether it has a real privacy policy, and, for Gmail, whether Google has verified it.
+
+**If you've already given it your password:** change the password now, turn on 2-step verification, and review your account's security page for unfamiliar sessions, connected apps, or new forwarding rules.

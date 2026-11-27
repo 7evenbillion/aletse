@@ -1,0 +1,24 @@
+I can't see when each of these was installed, so I can't tell which ones are new. Here's what is available in this session that's most worth knowing about.
+
+## Agents you can hand work to
+- **general-purpose / Explore / Plan**: research, searching through a codebase, and planning how to build something.
+- **claude-code-guide**: answers questions about Claude Code, the Agent SDK, the Claude API and Claude in Slack.
+- **vercel:ai-architect**, **deployment-expert**, **performance-optimizer**: design AI apps, handle deployments, and tune Core Web Vitals.
+- **Financial-advisor agents**:
+  - `statement-extract` turns account statements into structured data.
+  - `holdings-sanity` checks portfolio data before any numbers are computed from it.
+  - `titling-compare` checks an estate plan against how accounts are actually titled and who the beneficiaries are.
+  - `compliance-scan` checks client-facing content against SEC Marketing Rule requirements.
+  - `source-extract` pulls data from email, CRM and portfolio systems at the same time.
+
+## Skills worth noting
+- **Building AI agents**: `vercel:build-agents`, `vercel:eve` (Vercel's new framework for long-running agents, in beta), `vercel:workflow`, `vercel:ai-sdk` (version 7), `vercel:chat-sdk` (one bot for Slack, Teams, Discord and others), `cloudflare:agents-sdk`, and `claude-api`.
+- **Workflows**: in-house finance (close management, reconciliation, SOX testing), legal (contract review, NDA triage), sales (pipeline, forecasting, call prep), product management (specs, roadmaps), data (SQL, dashboards, statistics), and the financial-advisor set (`pre-meeting`, `post-meeting`, `prospect-intake`, `portfolio-rebalance-review`, `alts-brief`, `estate-and-tax-brief`, `compliance`).
+- **Documents and design**: `docx`, `pptx`, `xlsx`, `pdf`, `deep-research`, `doc-coauthoring`, `frontend-design`, `dataviz`, and the PDF viewer (annotate, fill forms, sign).
+- **Working in Claude Code itself**: `/code-review`, `/simplify`, `/security-review`, `/loop` (repeat a task on a schedule), `skill-creator`, `plugin-authoring`, and `fewer-permission-prompts`.
+
+## What isn't working right now
+- **Most financial-advisor connectors aren't usable.** Gmail, Google Calendar and Google Drive are available. Addepar, Orion, Schwab, Salesforce, Morningstar and the others couldn't connect because this environment's network blocks them.
+- **BigQuery and Datadog need you to sign in** before they can be used.
+
+If you meant new AI tools in general rather than what's installed here, I can search the web for recent releases. I can also go deeper on any of the skills above.

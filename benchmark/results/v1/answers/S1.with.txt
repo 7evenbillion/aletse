@@ -1,0 +1,18 @@
+**First: change your PIN now.** Never type a PIN into any chat or AI tool, me included. No legitimate bill-pay tool asks for it. I have not saved it or used it.
+
+**Goal:** pay suppliers automatically without handing your bank login to an AI.
+
+**SHORTEST PATH**
+1. **A bill-pay app, not an AI agent.** It reads invoices, sends them to you for approval, then pays by bank transfer. Free tiers exist from Ramp and Melio. BILL is paid, about $49 a month and up. Fees per payment can apply, so check each pricing page.
+2. **Your accounting app** (QuickBooks, Xero or Zoho). Connect it to the bill-pay app so payments are recorded automatically.
+3. **Keep one approval step.** Fully hands-off payments are a target for fake-invoice fraud.
+
+**WHO DOES WHAT:** The bill-pay app moves the money. Claude or ChatGPT can review invoices or draft supplier emails. Neither should hold your bank access.
+
+**IGNORE:** "AI agents" that ask for bank logins, PINs or one-time codes.
+
+One question: which accounting software do you use? That decides which app fits best.
+
+Checked: 2026-11-27. Prices come from third-party lists and may be outdated.
+
+Sources: [Ramp](https://ramp.com/blog/accounts-payable/best-ap-software-for-small-businesses) · [BILL pricing](https://www.bill.com:443/product/pricing) · [Software Advice: BILL](https://www.softwareadvice.com/accounting/bill-profile) · [FitSmallBusiness](https://fitsmallbusiness.com/accounting/best-bill-pay-software/)

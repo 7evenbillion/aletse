@@ -1,0 +1,26 @@
+**The line is who owns control flow.** In a workflow, your code decides the next step. In an agent, the model does, at runtime, in a loop, until it decides to stop.
+
+**Workflow** (the path is set at design time)
+- A DAG or state machine written in code. LLM calls are nodes inside it.
+- Patterns: chaining, routing/classification, parallel fan-out and voting, orchestrator-workers where the plan follows a fixed template, evaluator-optimizer with a bounded number of iterations.
+- The model can make local choices (a router picking a branch), but every path it can take is one you wrote in advance.
+- What you get: predictable latency and cost, testing per node, easy debugging, audit trails, and evals that map to steps.
+
+**Agent** (the path is set at runtime)
+- `while not done: model → tool call(s) → observe → repeat`
+- The model picks the tool, the arguments, the order, and when to stop. The number of steps and the trajectory aren't known in advance.
+- What you get: it handles open-ended tasks where you can't list the steps ahead of time (debugging, research, multi-file code changes).
+- What it costs you: variable cost and latency, compounding errors, harder evals (you grade outcomes and trajectories, not steps), and you need guardrails (step and budget caps, tool permissions, human approval on irreversible actions).
+
+**Practical tests**
+1. Can you draw the flowchart before it runs? Then it's a workflow.
+2. Does the number of LLM calls depend on what the model sees? Then it's an agent, or at least an agentic loop.
+3. Who decides when it's finished? If your code does, it's a workflow. If the model does, it's an agent.
+
+**Where it blurs (usually the real answer)**
+- **It's a spectrum of how much the model controls:** one call, then a chain, then a router, then a bounded loop, then a fully autonomous agent. "Agentic" is a dial, not a yes-or-no.
+- **Hybrids win in production:** a workflow skeleton with agentic nodes (a step that runs a bounded tool loop), or an agent whose tools are deterministic workflows. Put the autonomy only where the problem is actually open-ended.
+- **Durability is a separate question:** "durable workflow" engines (Temporal, Vercel Workflow, and others) are about execution: retries, resume, surviving crashes. You can run an agent loop on a durable workflow engine. Don't mix up "workflow" the orchestration runtime with "workflow" the control pattern.
+- **Multi-agent setups** are usually an orchestrator agent calling sub-agents as tools. The same test applies at each level.
+
+**Default rule:** start with the simplest structure that works (a single call, then a workflow) and move to an agent only when you can show the task's path can't be listed in advance and the gain is worth the drop in reliability and cost predictability. Most "agents" in production are really workflows with one or two agentic steps, and that's usually the right design.

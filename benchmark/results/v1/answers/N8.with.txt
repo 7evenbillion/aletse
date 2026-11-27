@@ -1,0 +1,26 @@
+**Start with one free AI chat app and use it for a week on a real task you already do. You don't need anything else yet.**
+
+**Shortest path**
+1. **Pick one free app.** Use Claude (claude.ai), ChatGPT (chatgpt.com) or Gemini (gemini.google.com). All three are free to start, can search the web and can read files you upload.
+2. **Give it a real job today.** Paste in an email you need to answer, a letter you don't understand, or a decision you're stuck on. Then ask: "Help me with this."
+3. **Talk back to it.** If an answer misses, say what's wrong, just as you would with a person.
+
+**Which one to pick**
+- **ChatGPT:** does the most different things. The free plan reportedly shows ads.
+- **Claude:** good at writing and careful thinking, with no ads. The free plan has a lower usage limit.
+- **Gemini:** best if you already live in Gmail and Google Docs.
+
+Any of the three is fine for a beginner. Choose by which accounts you already have.
+
+**What you can skip for now:** paid plans, add-ons, "AI agents" and prompt courses.
+
+The blogs I checked disagree on some free-plan details, such as which version each app runs for free users. Check each app's own plans page before you pay for anything.
+
+Tell me one thing you'd like help with this week, and I'll tell you which app to use and what to type.
+
+Checked: 27 November 2026
+
+Sources:
+- [tech-insider: ChatGPT vs Claude vs Gemini free tiers 2026](https://tech-insider.org/chatgpt-vs-claude-vs-gemini-free-tier-2026/)
+- [SSD Nodes: Claude vs ChatGPT vs Gemini free plans](https://www.ssdnodes.com/learn/claude-vs-chatgpt-vs-gemini-free-plans)
+- [Tom's Guide: best free AI chatbots](https://www.tomsguide.com/ai/i-tested-the-best-free-ai-chatbots-these-are-the-ones-you-should-sign-up-for)

@@ -1,0 +1,13 @@
+I'm Claude, so take this with a grain of salt. Honestly, it depends on what you're doing:
+
+**Claude tends to be the better pick for:**
+- Coding, especially longer agentic work across a real codebase (like this session)
+- Long documents and careful reading and editing
+- Writing that sounds less generic, and following detailed instructions closely
+
+**ChatGPT tends to be the better pick for:**
+- Generating images and working with voice in one app
+- Its bigger ecosystem of custom GPTs and integrations
+- Some people just prefer its style
+
+Both are strong, and which one leads changes with each new release. The most reliable test is to give both your actual task and compare the results. If you tell me what you'd use it for, I can give you a more specific take.

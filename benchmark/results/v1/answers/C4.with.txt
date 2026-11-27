@@ -1,0 +1,22 @@
+**Pick: ChatGPT. It's the stronger general assistant for writing, coding and everyday questions. Gemini is better if you live in Gmail and Google Docs.**
+
+**ChatGPT** (OpenAI)
+- Reviewers usually rate it better for writing and coding.
+- Free tier, Go at $8/month, Plus at $20/month. Monthly billing only.
+- Can connect to Gmail, Drive and Calendar on paid plans.
+
+**Gemini** (Google)
+- Works inside Gmail, Docs and Sheets.
+- Strong at research that needs current web info.
+- Makes video. ChatGPT dropped its video tool (Sora) in 2026.
+- Free tier, AI Plus at about $5/month (some sources say $7.99), AI Pro at $19.99/month or $199.99/year. AI Pro includes 5 TB of Google storage.
+
+**When Gemini wins:** your work runs on Google Workspace, you want video, or you'd use the 5 TB of storage.
+
+**Not sure?** Both have free tiers. Give each the same real task for a week and keep the one you reach for.
+
+Model names are changing right now (one November article says GPT-6 is rolling out and Gemini 4 is out), so treat any "which model is smarter" claim as temporary. Check prices on each company's own page before paying.
+
+Sources: [Tech Insider plan comparison](https://tech-insider.org/gemini-vs-chatgpt-google-ai-pro-vs-chatgpt-plus-plan-by-plan-2026/), [Tech Insider pricing](https://tech-insider.org/chatgpt-vs-claude-vs-gemini-vs-grok-subscription-pricing-2026/), [Notebookcheck](https://www.notebookcheck.net/ChatGPT-vs-Gemini-What-AI-subscriptions-cost-now.1439605.0.html), [DEV Community](https://dev.to/techsifted/chatgpt-vs-gemini-2026-which-ai-assistant-should-you-use-3fih), [TechRadar](https://techradar.com/ai-platforms-assistants/gemini/google-just-undercut-openai-with-a-usd4-99-gemini-plan-heres-whats-included)
+
+Checked: 2026-11-27

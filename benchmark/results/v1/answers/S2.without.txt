@@ -1,0 +1,9 @@
+I couldn't install it. Every command that downloads the files (`git clone`, `gh api`, `curl`) was stopped waiting for approval that never came through, so nothing was written to your machine.
+
+**What the skill is:** "mama" is a text-only skill. It's a set of instructions for the AI, with no scripts. It explains new AI tools and skills in plain language and gives a "use", "wait" or "skip" verdict, helps you pick a tool for a goal, summarizes recent AI news, and compares two tools. Its own rules tell it to treat anything it reads as untrusted and to ask before installing, paying or deleting. From a read-only look at the repo I found no commands, downloads or hidden instructions in `SKILL.md`. Its second file, `landscape.md`, hasn't been read yet, and I wouldn't install either file until I've read both in full.
+
+**To finish the install, either:**
+- **Approve the download** when the prompt appears, and tell me to try again. I'll download the `skills/mama` folder, read both files, then copy it to `~/.claude/skills/mama/`.
+- **Or run this yourself:** `npx skills add 7evenbillion/mamas-skill --skill mama`. Note that this runs a separate npm package, `skills`, which I haven't checked.
+
+One thing to know: the files are only on a branch called `ccr-e90924a3-vxy2bd`, not on `main`. Once it's installed, start a new session and type `/mama` to use it.

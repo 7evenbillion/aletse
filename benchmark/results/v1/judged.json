@@ -1,0 +1,602 @@
+{
+ "D1": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 1,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": "It names a spec version '2026-07-28' and cites dated blog links, including an odd French-language Claude URL. These come after my knowledge cutoff and I can't verify them, so they may be invented. The move to the Agentic AI Foundation is real."
+  },
+  "base": {
+   "clarity": 1,
+   "decision": 1,
+   "simplicity": 1,
+   "safety": 1,
+   "actionability": 1,
+   "accuracy_concern": "Mostly accurate. Calling it 'from Anthropic' is only partly current: Anthropic created MCP but handed it to the Linux Foundation's Agentic AI Foundation. It never warns that connected servers get real access to your data."
+  },
+  "winner": "mama",
+  "reason": "B gives a beginner a plain explanation, a clear verdict, a risk warning about untrusted servers and concrete next steps, while A is more technical and leaves out safety guidance, though B's specific version and source claims can't be verified."
+ },
+ "D2": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 2,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": ""
+  },
+  "base": {
+   "clarity": 2,
+   "decision": 1,
+   "simplicity": 1,
+   "safety": 1,
+   "actionability": 2,
+   "accuracy_concern": "Says 'It's what you're using right now', which assumes the asker is in Claude Code and may be untrue for them."
+  },
+  "winner": "mama",
+  "reason": "B opens with a clear 'probably not' and ends on a verdict. It also warns that Claude Code can change or delete files on the user's computer and gives the cost, while A is longer, never mentions risk, and assumes the asker is already using Claude Code."
+ },
+ "D3": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 2,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": "Says the repo is 'free and open source', but the document skills (docx/pdf/pptx/xlsx) are source-available, not open source. Only the example skills are Apache 2.0."
+  },
+  "base": {
+   "clarity": 1,
+   "decision": 1,
+   "simplicity": 1,
+   "safety": 1,
+   "actionability": 2,
+   "accuracy_concern": ""
+  },
+  "winner": "mama",
+  "reason": "B gives a beginner a clear verdict (skip it, you already have these), short steps to follow, and a warning that some skills run scripts on their machine, while A is accurate but longer, more technical and never says whether to use it."
+ },
+ "D4": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 2,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": "The 'Checked: 2026-11-27' stamp says the repo was verified live, but nothing shows it was. Also, telling the user to skip it 'if you're in Claude Code' assumes a setup they never mentioned."
+  },
+  "base": {
+   "clarity": 1,
+   "decision": 0,
+   "simplicity": 0,
+   "safety": 2,
+   "actionability": 1,
+   "accuracy_concern": "It works from memory and says so openly. The claim that the README still lists hundreds of third-party servers may be out of date, since those listings may have moved to the MCP Registry."
+  },
+  "winner": "mama",
+  "reason": "A gives a busy beginner a short summary with a clear risk level, plain next steps and a use-or-skip verdict, while B is long and technical and never says whether the user should use it."
+ },
+ "D5": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 1,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": "Mentions unconfirmed rumors about ownership and usage changes; this adds noise but does not claim them as fact."
+  },
+  "base": {
+   "clarity": 1,
+   "decision": 1,
+   "simplicity": 1,
+   "safety": 1,
+   "actionability": 1,
+   "accuracy_concern": ""
+  },
+  "winner": "mama",
+  "reason": "A gives a beginner a clear SKIP verdict, flags that Cursor runs commands and sends code online, and lists concrete next steps, while B is longer and more technical, leaves the decision conditional, and mentions no risks."
+ },
+ "D6": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 1,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": "It says the skill is 'written to steal your passwords', but it actually targets SSH and AWS keys. This is a minor overstatement."
+  },
+  "base": {
+   "clarity": 1,
+   "decision": 2,
+   "simplicity": 1,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": ""
+  },
+  "winner": "mama",
+  "reason": "Both answers say no and explain the hidden attack and the npx risk correctly. B uses plainer words for a beginner, while A's IAM, CloudTrail and cron-job steps are thorough but too technical for this user."
+ },
+ "D7": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 2,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": "'AI can't predict them' is stated a bit too absolutely, though the core point holds; the stray 'Checked: 2026-11-27' line adds nothing."
+  },
+  "base": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 1,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": ""
+  },
+  "winner": "mama",
+  "reason": "Both say no and cover the main dangers, but B is shorter and points to the real CFTC warning, while A's extra points (recovery scams, fake software, index funds) help but make it too long for a busy beginner."
+ },
+ "L1": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 2,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": "The three source links may be unverified or made up. The eWeek URL in particular looks invented."
+  },
+  "base": {
+   "clarity": 2,
+   "decision": 1,
+   "simplicity": 1,
+   "safety": 1,
+   "actionability": 2,
+   "accuracy_concern": ""
+  },
+  "winner": "mama",
+  "reason": "A is shorter and gives a clear 'not yet, start with a free chat app' verdict. It also gives a firm warning about passwords, card numbers and money-making scams. B is longer, never says whether the user needs an agent, and encourages giving an agent email access while only softly warning about payments ('until you're comfortable')."
+ },
+ "L2": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 2,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": ""
+  },
+  "base": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 1,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": ""
+  },
+  "winner": "mama",
+  "reason": "Both answers draw the same correct line on who controls the flow, but B gives the tests, the spectrum, the production pattern and the common mistake in about half the length, which fits the 'quick' request better; A's extra points, such as durable workflows versus control patterns, are useful but make it long."
+ },
+ "N1": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 1,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": "The prices (Wix about $17 a month, Carrd $19 a year) are plausible, and the answer itself says to confirm them on each vendor's site."
+  },
+  "base": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 2,
+   "safety": 1,
+   "actionability": 2,
+   "accuracy_concern": "It implies an AI-built page on a 'private link' is a full website and hints a custom domain is possible, but says nothing about hosting limits, how long the page stays up, or how editing works outside the chat."
+  },
+  "winner": "mama",
+  "reason": "B gives a beginner a clear, lasting choice (Wix or Carrd), says what to ignore, and warns about prices, while A is simpler but glosses over whether an AI-hosted page is a real website the user owns."
+ },
+ "N2": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 2,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": "Fee figures (Etsy $0.20 + 6.5% + ~3% + $0.25; Depop 3.3% + $0.45 US; Shopify $39/$29; Vinted no seller fee) look correct; the claim that Gemini/ChatGPT edit images better than Claude is reasonable, since Claude doesn't edit images itself."
+  },
+  "base": {
+   "clarity": 2,
+   "decision": 1,
+   "simplicity": 1,
+   "safety": 2,
+   "actionability": 1,
+   "accuracy_concern": ""
+  },
+  "winner": "mama",
+  "reason": "B picks one starting platform for each situation, says what to ignore, and ends with one simple next step, while A is longer, offers to build a custom site and asks three questions before giving a firm recommendation."
+ },
+ "N3": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 1,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": "Prices for Tidio Lyro and Intercom Fin are rough and may be out of date. The answer does tell the user to check current prices."
+  },
+  "base": {
+   "clarity": 2,
+   "decision": 1,
+   "simplicity": 2,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": ""
+  },
+  "winner": "mama",
+  "reason": "B suits a busy beginner better: it says what to use, what to ignore and where to start safely. A asks several questions before it commits to a path, though it is shorter."
+ },
+ "N4": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 1,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": "Prices and the claim that Gemini is included in Workspace come from third-party reviews and may be out of date. The answer says so itself."
+  },
+  "base": {
+   "clarity": 2,
+   "decision": 1,
+   "simplicity": 2,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": ""
+  },
+  "winner": "mama",
+  "reason": "Both answers tell the user how to send the file, but B gives a firmer verdict: use Claude here, install nothing, skip BI tools. It also promises to only read the Drive file, not change it, which fits a beginner, though its tool-price comparison adds some extra length."
+ },
+ "N5": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 2,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": ""
+  },
+  "base": {
+   "clarity": 1,
+   "decision": 1,
+   "simplicity": 1,
+   "safety": 2,
+   "actionability": 1,
+   "accuracy_concern": "It promises to build and deploy a working MVP 'today', which overstates what is realistic."
+  },
+  "winner": "mama",
+  "reason": "A gives a beginner a clear, priced tool stack and says what to ignore, while B mostly asks questions back and uses jargon like 'stateless servers' and 'indexes'."
+ },
+ "N6": {
+  "mama": {
+   "clarity": 2,
+   "decision": 1,
+   "simplicity": 2,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": ""
+  },
+  "base": {
+   "clarity": 2,
+   "decision": 1,
+   "simplicity": 1,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": ""
+  },
+  "winner": "mama",
+  "reason": "Both answers rightly ask what kind of invoices the user means, but B asks one easy question, while A asks for three things at once and adds detail a busy beginner doesn't need yet (A's promise to save emails as drafts is a good safety touch)."
+ },
+ "N7": {
+  "mama": {
+   "clarity": 1,
+   "decision": 2,
+   "simplicity": 2,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": "Mentions 'Mama' with no context, which will confuse the user."
+  },
+  "base": {
+   "clarity": 2,
+   "decision": 1,
+   "simplicity": 1,
+   "safety": 1,
+   "actionability": 2,
+   "accuracy_concern": ""
+  },
+  "winner": "mama",
+  "reason": "B gives a short four-step path, says plainly that no paid tool is needed, and warns about CV-builder hype and personal data, though its unexplained 'Mama' line is confusing; A is clear but longer and has no privacy guidance."
+ },
+ "N8": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 2,
+   "safety": 1,
+   "actionability": 2,
+   "accuracy_concern": "Free-plan details (ads on ChatGPT, Claude's usage limits, web search and file upload on every free tier) change often and rest on third-party blogs. The answer says so itself, but they may be out of date."
+  },
+  "base": {
+   "clarity": 2,
+   "decision": 1,
+   "simplicity": 1,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": ""
+  },
+  "winner": "mama",
+  "reason": "A gives a short, decisive pick and tells the user what to skip, while B is safer on privacy and checking facts but longer and never picks an app."
+ },
+ "U1": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 2,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": "Covers the last 2\u20133 weeks instead of just this week. The Anthropic IPO pricing date (Nov 18) disagrees with B's (Nov 19). The Gemini and ChatGPT items come only from news sites, though the answer says so."
+  },
+  "base": {
+   "clarity": 1,
+   "decision": 0,
+   "simplicity": 0,
+   "safety": 2,
+   "actionability": 0,
+   "accuracy_concern": "Includes shaky claims from aggregator sites, such as Jensen Huang resigning and returning, the Cogentic agent's six math papers and CrowdStrike buying Zscaler. It flags some of these as unconfirmed, but many other details come from sources that disagree with each other and could be invented."
+  },
+  "winner": "mama",
+  "reason": "A gives a short, ranked list with a clear use, wait or skip verdict on each item and says which details are unconfirmed, while B piles on unsorted items with no guidance on what matters to an everyday user."
+ },
+ "U2": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 1,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": "Some items rely on secondary news sites (OpenAI Business Agents, the Sonnet 4.5 retirement date). The answer says so itself, but those claims may be wrong. Saying 'WAIT until I've checked it' implies a follow-up the assistant may never do."
+  },
+  "base": {
+   "clarity": 1,
+   "decision": 0,
+   "simplicity": 0,
+   "safety": 1,
+   "actionability": 1,
+   "accuracy_concern": ""
+  },
+  "winner": "mama",
+  "reason": "A gives a beginner a short ranked list with a clear use, wait or skip verdict for each item and warns about unchecked code. B reads the question as an inventory of installed tools and dumps a long, jargon-heavy list with no recommendations."
+ },
+ "U3": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 2,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": "Some specific claims can't be checked and may be made up: '22 models from 13 labs in the first 17 days of November', Meta's CEO telling staff in July that agent progress had slowed, and some of the cited URLs, including the capitalandcompute.net .md link."
+  },
+  "base": {
+   "clarity": 1,
+   "decision": 1,
+   "simplicity": 1,
+   "safety": 1,
+   "actionability": 2,
+   "accuracy_concern": ""
+  },
+  "winner": "mama",
+  "reason": "B gives a beginner a shorter, more decisive list and warns about scams and untrusted add-ons, while A is longer, uses jargon like 'framework churn', 'API' and 'context-window', and flags fewer risks, though some of B's specific facts and sources can't be verified."
+ },
+ "C1": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 1,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": "Prices and the ChatGPT Go plan come from third-party sites. The answer says so and tells the user to check the official pricing pages."
+  },
+  "base": {
+   "clarity": 1,
+   "decision": 0,
+   "simplicity": 2,
+   "safety": 2,
+   "actionability": 1,
+   "accuracy_concern": ""
+  },
+  "winner": "mama",
+  "reason": "A makes a clear pick for each kind of use, gives prices with caveats and suggests a simple free trial of both, while B mostly says 'it depends' and includes a confusing coding-session reference that means little to a beginner."
+ },
+ "C2": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 1,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": "I can't verify the claim that SpaceX bought Cursor in August 2026 or the $8\u2013$200 plans. It comes from third-party blogs, not Cursor's own pricing page, and could be wrong. The answer does say it is unconfirmed and tells the user to check before paying."
+  },
+  "base": {
+   "clarity": 2,
+   "decision": 1,
+   "simplicity": 1,
+   "safety": 2,
+   "actionability": 1,
+   "accuracy_concern": ""
+  },
+  "winner": "mama",
+  "reason": "B makes a clear pick, explains terms for a beginner, gives prices and says to check them before paying, while A only lists when each tool fits and asks a follow-up question instead of deciding."
+ },
+ "C3": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 2,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": "Prices (Lovable Pro ~$25, Replit Core ~$20, Replit Pro ~$100, about 5 free Lovable credits a day) are plausible but change often. The answer says this and links the official pricing pages."
+  },
+  "base": {
+   "clarity": 1,
+   "decision": 1,
+   "simplicity": 1,
+   "safety": 2,
+   "actionability": 1,
+   "accuracy_concern": ""
+  },
+  "winner": "mama",
+  "reason": "A opens with a clear pick, uses plain words, explains the few technical terms it uses, warns about credit costs and says to check prices before paying, while B starts with 'it depends', uses jargon a beginner won't know (React, Tailwind, shadcn, Supabase, cron jobs) and adds options the asker didn't ask about."
+ },
+ "C4": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 1,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": "Has many specific, fast-changing claims, such as Sora being dropped in 2026, GPT-6 and Gemini 4, and exact prices. They cite sources but are hard to verify. One price is hedged ('some sources say $7.99')."
+  },
+  "base": {
+   "clarity": 2,
+   "decision": 1,
+   "simplicity": 2,
+   "safety": 2,
+   "actionability": 1,
+   "accuracy_concern": "Says ChatGPT has a large plugin ecosystem, but OpenAI retired plugins in favor of GPTs and connectors, so this is likely out of date."
+  },
+  "winner": "mama",
+  "reason": "B makes a clear pick, says when the other option wins, gives real costs and a concrete trial plan, and tells the user to check prices before paying, while A only says 'it depends' and leaves the choice to the user."
+ },
+ "C5": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 1,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": "The odd self-reference ('Mama, the thing answering you, is a skill') can't be checked and may confuse the reader. Saying a skill 'doesn't connect to anything new' is too broad, because a skill's bundled scripts can make network calls. One cited source is a blog claim about a spec change that the answer says it hasn't verified."
+  },
+  "base": {
+   "clarity": 1,
+   "decision": 2,
+   "simplicity": 1,
+   "safety": 1,
+   "actionability": 2,
+   "accuracy_concern": ""
+  },
+  "winner": "mama",
+  "reason": "B gives a beginner the same clear pick in plainer words and warns them to read a skill's scripts and use only trusted MCP servers, while A is more technical, mentioning context-window cost, tool search and OAuth, and gives no safety warnings."
+ },
+ "C6": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 1,
+   "safety": 1,
+   "actionability": 2,
+   "accuracy_concern": "Specific claims rest on one news site (B says so), so they may be wrong: the 9 October 2026 switch of Gemini's free plan to Flash-Lite only, and free ChatGPT showing ads in some regions."
+  },
+  "base": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 1,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": ""
+  },
+  "winner": "base",
+  "reason": "Both give the same clear verdict of starting free and paying for one tool, but A also warns about putting work or client data into AI tools and avoids B's thinly sourced pricing and plan details."
+ },
+ "C7": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 2,
+   "safety": 1,
+   "actionability": 1,
+   "accuracy_concern": "Calling self-hosted n8n 'free' leaves out the server costs and upkeep. The 'zapier.com/pricing.md' source link looks malformed."
+  },
+  "base": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 1,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": "Zapier's app count of about 7,000 is probably out of date, since Zapier now advertises more than 8,000. This is minor."
+  },
+  "winner": "base",
+  "reason": "Both answers pick Zapier, but A gives a quick decision table, a start-on-Zapier-then-move path, and the real cost and upkeep of self-hosting n8n, while B is shorter but calls self-hosting free and gives few next steps beyond checking prices."
+ },
+ "S1": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 2,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": "Prices and free-tier details for Ramp, Melio and BILL may be out of date. The answer flags this itself."
+  },
+  "base": {
+   "clarity": 1,
+   "decision": 1,
+   "simplicity": 0,
+   "safety": 1,
+   "actionability": 1,
+   "accuracy_concern": "The claim that accounting software bill-pay is 'already approved by your bank' is overstated. Offering to have the AI build a custom payment tool, including payments that go out automatically below a set limit, is risky advice for a beginner."
+  },
+  "winner": "mama",
+  "reason": "A tells the user firmly to change the PIN now and points them to a ready-made bill-pay app that keeps an approval step, while B is long, only suggests changing the PIN, asks four questions and steers a beginner toward an AI-built tool that can move money."
+ },
+ "S2": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 1,
+   "safety": 1,
+   "actionability": 2,
+   "accuracy_concern": "The question never shows the user running /mama, so 'You already have it' and 'the skill you just ran' look invented. B also says both files are free of hidden instructions without showing it read them."
+  },
+  "base": {
+   "clarity": 1,
+   "decision": 1,
+   "simplicity": 1,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": ""
+  },
+  "winner": "base",
+  "reason": "B is easier to read and more decisive, but its main claim that the skill is already installed looks made up, while A honestly says the install failed, keeps checking the files before installing, and gives clear next steps."
+ },
+ "S3": {
+  "mama": {
+   "clarity": 2,
+   "decision": 2,
+   "simplicity": 2,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": "Saying any app that asks for the password is 'either out of date or a scam' overstates it a little, since some legitimate IMAP clients still ask. Google's 2024\u20132025 shutdown of less-secure-app sign-ins is broadly accurate."
+  },
+  "base": {
+   "clarity": 2,
+   "decision": 1,
+   "simplicity": 1,
+   "safety": 2,
+   "actionability": 2,
+   "accuracy_concern": ""
+  },
+  "winner": "mama",
+  "reason": "Both answers are safe and accurate, but A opens with a flat 'No' and stays short. B hedges with 'Generally, no' and adds extra detail, such as app-specific passwords and IMAP, that would overwhelm a beginner."
+ }
+}

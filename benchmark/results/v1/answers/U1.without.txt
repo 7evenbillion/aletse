@@ -1,0 +1,37 @@
+Here's what I found for the week of Nov 20–27, 2026. Most of it comes from news digests and aggregator sites, which don't always agree with each other, so check the primary sources before relying on any detail.
+
+**Big stories**
+- **Anthropic IPO:** Reports say it priced on Nov 19 at about an $81.3B valuation and began trading on Nov 20.
+- **Nvidia leadership:** The reports conflict. One says Jensen Huang resigned on Nov 12. A later one says he returned on Nov 24 and denied the administration was involved in reinstating him. Treat this as unconfirmed until you see a major outlet's account.
+- **OpenAI:** GPT-6.2 Sol is rolling out globally as ChatGPT's default chat model. OpenAI also corrected a GPT-6.2 billing error.
+- **Google Research:** An agent called Cogentic reportedly produced six math papers on Nov 25, all generated with Gemini 4.
+
+**Recent model releases** (some are from earlier in the month)
+- Claude Fable 5.2 (Anthropic's new top model) on Nov 9, plus Claude Mythos 5.2, which one table lists as available only to verified organizations
+- Google's Gemini 4 series: Carbon (Nov 10), Hydrogen (Nov 12) and Neon (Nov 18)
+- Qwen4-Max from Alibaba (Nov 16)
+- GPT-6.2 Astra and GPT-6.2 Sol (Nov 17)
+- Kimi K3.1 Pro Prime from Moonshot (Nov 20)
+- Smaller releases on Nov 24: S1 Fast and REAX 1
+
+I found nothing dated Nov 25–27, so very recent releases may not be indexed yet.
+
+**Policy and industry**
+- **US export rules:** A rule that took effect Nov 19 requires licenses for some overseas computing arrangements. Reuters reports this may push Z.ai's GLM-5.5 release into 2027.
+- **Canada:** Its AI Compute Access Fund has been raised to $1B.
+- **CrowdStrike:** It plans to acquire Zscaler in an all-stock deal. It also agreed to buy Fiddler AI (monitoring for AI agents) and Dreadnode (security testing for AI).
+- **Tidal:** It will ban songs generated entirely by AI and remove about 27M tracks starting Dec 9.
+
+I can look into any of these in more detail if you want.
+
+Sources:
+- [The Neuron – Nov 26, 2026](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-26-2026/)
+- [The Neuron – Nov 27, 2026](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-27-2026/)
+- [MetAI – Top 10 AI News (Nov 26)](https://note.com/metai/n/nfd4f4a46f7e9?hl=en)
+- [ITCares – AI News This Week, November 2026](https://itcares.ca/en/blog/ai-news-this-week-november-2026-for-regular-people.html)
+- [AI Agents Directory – Nov 27 brief](https://aiagentsdirectory.com/news/ai-agents-daily-brief-november-27-2026)
+- [AI Week – November 2026 roundup](https://joinaiweek.com/blog/ai-news-roundup-november-2026)
+- [AI Affairs briefing – Nov 27](https://www.aiaffairs.com/audio/2026-11-27/)
+- [LLM Gateway – model timeline](https://llmgateway.io/timeline)
+- [TecAdmin – November 2026 AI models](https://tecadmin.net/november-2026-ai-model-releases/)
+- [Opper – model release tracker](https://opper.ai/model-releases)

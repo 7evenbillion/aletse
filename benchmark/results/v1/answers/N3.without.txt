@@ -1,0 +1,14 @@
+Happy to set this up. What I build depends on a few details, so I need these answered first:
+
+1. **Where do enquiries come in?** Email (your Gmail is already connected here), a chat box on your website, WhatsApp/SMS, or something else?
+2. **What's the business, and what do customers usually ask?** For example pricing, opening hours, bookings, order status or account questions. If you have an FAQ, price list or past replies, share them. The AI should answer only from your own information, not make things up.
+3. **Should the AI send replies itself, or draft them for you to approve?** I'd start with drafts. You check each reply for a week or two, then let it send the routine ones (hours, pricing, how to book) and keep anything sensitive for a person.
+
+**My suggestion if you're not sure:**
+
+- **For email:** I can start right away with your connected Gmail. I'd find unanswered enquiries and write draft replies in your inbox from your FAQ. You review them and press send. Nothing needs building.
+- **For your website:** I'd build a chat assistant you can add to your site. It answers from your business information and passes harder questions to you by email.
+
+Tell me the channel and send whatever business information you have. A website link or a few example enquiries with your usual answers is enough. I'll get the first version working today.
+
+One caution: if your enquiries are about finances, health, legal matters or anything else regulated, keep a person approving replies. Rules may also require you to archive those messages.

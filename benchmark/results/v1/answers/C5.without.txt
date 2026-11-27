@@ -1,0 +1,26 @@
+They do different jobs, and most setups end up using both.
+
+**MCP (Model Context Protocol)** gives Claude access to things outside itself: live systems, data and actions.
+- A server exposes tools and resources, such as reading Gmail, querying BigQuery or creating a calendar event.
+- It runs as a separate process or remote service, often with auth (OAuth or API keys).
+- Its tool definitions take up context on every turn, though tool search can defer loading them.
+- Use it when Claude needs to reach something it otherwise can't: an API, a database, a SaaS app, or anything with credentials or state.
+
+**Agent Skills** teach Claude how to do a task well.
+- A skill is a folder with a `SKILL.md` (instructions plus a short description) and optionally scripts, templates or reference files.
+- Only the description sits in context until the skill is relevant. Then the full instructions load, so you can have many skills cheaply.
+- No server, no auth. It's just files you version with your repo or plugin.
+- Use it to capture a workflow, a house style, a checklist or domain know-how, like "how we write release notes" or "our code-review steps."
+
+**How to decide:**
+
+| You need… | Use |
+|---|---|
+| Live data or side effects in an external system | MCP |
+| Repeatable procedure, conventions, expertise | Skill |
+| Deterministic local logic (parsing, formatting) | Skill with a bundled script |
+| Both: "pull CRM data, then write the brief our way" | Skill that calls MCP tools |
+
+**My recommendation:** start with a Skill. It's cheaper to write, easier to iterate on and lighter on context. Add MCP only when you hit something Claude can't reach without an integration. If one already exists for your system, use it rather than building your own.
+
+If you tell me what you're trying to build, I can sketch which pieces belong in a skill and which need MCP.

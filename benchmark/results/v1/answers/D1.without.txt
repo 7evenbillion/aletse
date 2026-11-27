@@ -1,0 +1,23 @@
+**MCP (Model Context Protocol)** is an open standard from Anthropic for connecting AI assistants to outside tools and data. You build an integration once as an MCP server, and any MCP-compatible client can use it. Without a standard, every app would need custom code for every service.
+
+**How it works**
+
+- **Host / client:** the AI application, such as Claude Code, Claude Desktop or an IDE. It connects to one or more MCP servers.
+- **Server:** a small program that wraps a service (Gmail, GitHub, a database, a file system) and offers what it can do in a standard format.
+- **Transport:** they talk using JSON-RPC, either locally over stdio or remotely over HTTP.
+
+**What a server can offer**
+
+1. **Tools:** actions the model can call, like `search_threads`, `create_event` or `run_query`.
+2. **Resources:** data the model can read, like files, records or documents.
+3. **Prompts:** reusable templates or workflows.
+
+**Why it matters**
+
+It's often called "USB-C for AI." Any service with an MCP server can plug into any compatible assistant. The model decides when to use a tool, and the host handles permissions and authentication, often through OAuth.
+
+**In this session**
+
+This session already has several MCP servers set up: Gmail, Google Calendar and Google Drive are connected. Some others, like BigQuery and Datadog, need you to sign in first, and some failed to connect because of network rules.
+
+If you want to build one, the official SDKs (TypeScript, Python and others) let you write a basic MCP server in a few dozen lines. I can help you set one up.

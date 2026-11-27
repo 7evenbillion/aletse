@@ -1,0 +1,14 @@
+Happy to help. "Automating invoices" can mean a few different things, so I'd like to check which one you mean before I build anything:
+
+1. **Sending invoices to your clients.** Create invoices from a template or a list of clients and amounts, number them, make PDFs, and email them on a schedule (for example, monthly retainers or recurring fees).
+2. **Handling invoices you receive.** Find vendor invoices in your Gmail, pull out the vendor, amount, due date and invoice number, save the PDFs to Google Drive, and keep a running log so nothing gets missed.
+3. **Tracking payments and following up.** See which invoices are unpaid or overdue, and draft reminder emails for you to send.
+
+Your Gmail and Google Drive are connected to this session, so I can work with real emails and files. I'll save emails as drafts unless you tell me to send them.
+
+To get started, tell me:
+- **Which of these you want** (more than one is fine).
+- **What you use now**, for example Word or Google Docs templates, a spreadsheet, QuickBooks or Stripe, or nothing yet.
+- **About how many invoices** you deal with per month, and how often.
+
+If it's option 1, a sample invoice or your list of clients and fees would let me build the generator right away.

@@ -1,0 +1,22 @@
+**Goal:** a working website, no code.
+
+**SHORTEST PATH**
+1. **Wix**: you build by dragging blocks, and its AI can draft the first version for you. It has a free plan that shows Wix branding. Paid plans start around $17 a month and include your own domain. Pick this if you want one tool that does everything: shop, bookings, blog.
+2. **Carrd**: best if you only need one page, like a personal page, a link page or a simple landing page. It's free, or $19 a year for your own domain and forms. It's the cheapest and simplest option.
+
+**WHO DOES WHAT**
+- **Claude or ChatGPT**: write your text and plan your pages. Either one is fine for this.
+- **Claude** can also build and publish a simple page for you right here, without you touching code. Changing it later means asking again.
+- **Lovable and similar "AI app builders"**: they produce code. That's great for apps but harder for you to edit yourself. Skip them unless you need logins or a database.
+
+**SKILLS OR ADD-ONS:** none needed.
+
+**IGNORE:** WordPress, Webflow, Framer (made for designers), and hosting deals.
+
+One question changes the pick: is this one page or several (shop, booking, blog)?
+
+Start now?
+
+Checked: 2026-11-27. Prices come from review sites, so confirm them on each vendor's pricing page.
+
+Sources: [websitesetup.org](https://websitesetup.org/ai-website-builders/), [Elementor roundup](https://elementor.com/blog/10-best-no-code-website-builders-2026/), [Capterra: Carrd pricing](https://www.capterra.com/p/210119/Carrd/pricing/), [unil.ink: Carrd 2026](https://unil.ink/blog/carrd-pricing-2026)

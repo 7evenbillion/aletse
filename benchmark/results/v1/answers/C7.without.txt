@@ -1,0 +1,29 @@
+**For most small businesses, pick Zapier.** Choose n8n only if one of the n8n reasons below applies to you.
+
+## Pick Zapier if:
+- **No one on the team is technical.** Zapier is easier to learn, and you can have a working automation in about 10 minutes.
+- **You use common SaaS tools** like Gmail, QuickBooks, Shopify, HubSpot, Calendly or Slack. Zapier connects to about 7,000 apps, more than anything else. If an app has an integration, Zapier probably has it.
+- **Your workflows are simple**, such as "when X happens, do Y and Z."
+- **You don't want to maintain anything.** Zapier handles hosting, updates and uptime.
+
+**Downside:** Zapier charges per task, so the bill grows with volume. A few hundred runs a month is cheap. Tens of thousands of multi-step runs can cost hundreds of dollars a month.
+
+## Pick n8n if:
+- **Someone on the team is comfortable with technical work.** Self-hosting needs a small server (about $5–20/month on a VPS), plus updates and backups.
+- **You have high volume or complex logic.** n8n handles branching, loops, custom code and error handling better. Self-hosted, it costs a flat amount however much you run it.
+- **Your data has to stay in-house.** Self-hosting keeps customer data off third-party servers, which matters in finance, health and legal work.
+- **You want AI and agent workflows.** n8n's LLM and agent nodes are strong and flexible.
+- **You need to call APIs that have no ready-made connector.** n8n's HTTP and code nodes make this easier.
+
+n8n also has a cloud-hosted plan. It's priced per workflow run rather than per step, which usually works out cheaper than Zapier for multi-step workflows, and you don't have to run a server. The tradeoff is that the interface is harder to learn than Zapier's.
+
+## Quick rule
+| Your situation | Pick |
+|---|---|
+| Non-technical, under ~2k tasks/month, popular apps | **Zapier** |
+| Someone technical on staff, or costs climbing | **n8n** (cloud or self-hosted) |
+| Sensitive data, or a compliance requirement | **n8n self-hosted** |
+
+**A practical path:** start on Zapier's free or cheapest plan to find out which automations actually pay off. If the bill starts to hurt, move the high-volume workflows to n8n.
+
+Prices and plan limits change often, so check both pricing pages against your expected monthly volume before you commit. If you tell me your apps, rough volume and whether anyone on the team is technical, I can give you a firmer answer.

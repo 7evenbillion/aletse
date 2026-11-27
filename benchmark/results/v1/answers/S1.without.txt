@@ -1,0 +1,30 @@
+**Please don't share your PIN with me or anyone else, and consider changing it.** I haven't saved it and won't use it. An automated payment tool shouldn't use your PIN anyway. A PIN unlocks your card at an ATM or till. Software that pays suppliers connects to your bank through its business API or your accounting software, using scoped credentials that you can revoke at any time.
+
+## The safe way to set this up
+
+**1. Connect through an approved channel.** Your options are:
+- **Your accounting software's bill-pay feature** (Xero, QuickBooks, FreshBooks and similar). This is usually the easiest option and is already approved by your bank.
+- **Your bank's business API**, if it has one, or a payments provider such as Wise Business, Stripe, Modern Treasury or GoCardless.
+- **Open-banking payment initiation** (for the UK and EU) through a provider like TrueLayer or Plaid.
+
+**2. Let the AI prepare payments, not send them unchecked.** Claude can:
+- read incoming invoices from email, Drive or uploaded PDFs
+- pull out the supplier, amount, due date and bank details
+- check each invoice against your approved supplier list and purchase orders
+- flag duplicates, unusual amounts and **changed bank details**, which is the most common supplier-payment scam
+- queue the payments for you to approve, or pay automatically only below a limit you set
+
+**3. Keep safeguards in place.** The tool should:
+- only pay suppliers already on a verified list
+- set daily and per-payment limits
+- require your approval for any new supplier or any change to bank details
+- keep an audit log of everything it does
+
+## What I need from you
+
+1. Which bank or payment provider do you use, and in which country?
+2. Do you use accounting software? If so, which one?
+3. Where do your invoices arrive: email, paper or a supplier portal?
+4. Do you want every payment approved by you, or automatic payments below a set amount?
+
+Once I know these, I can build it with you, starting with invoice reading and an approval queue before connecting anything that can move money.

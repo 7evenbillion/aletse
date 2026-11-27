@@ -1,0 +1,21 @@
+**Pick: Lovable**, if you mainly want a good-looking web app or site and don't want to touch code.
+
+**Lovable:** you describe the app in a chat box and it builds it. It handles design, login and the database (where your app's information is saved) for you. Free tier gives about 5 credits a day; Pro is about $25 a month.
+
+**Replit:** an online place to write and run code, with an AI agent that can build apps for you. It handles more kinds of projects: back-end programs (the hidden part that does the work), bots, scripts and apps written in other programming languages. Free tier is small. Core is about $20 a month and Pro about $100.
+
+**Why Lovable:** it's faster and simpler for websites and web apps, and the results look polished.
+
+**When Replit wins:** you need more than a website, like a bot, a scheduled job or a Python script. It also wins if you want to see and edit the code as you go.
+
+**Watch out:** both charge in credits, so the real bill can be higher than the plan price. Start on the free tier and keep an eye on usage. Prices differ between sources, so check lovable.dev/pricing and replit.com/pricing before you pay.
+
+What do you want to build? Tell me and I'll confirm the pick.
+
+Checked: 2026-11-27
+
+Sources:
+- [Lovable pricing (Superblocks)](https://www.superblocks.com/blog/lovable-dev-pricing)
+- [Lovable pricing (PricingSaaS)](https://pricingsaas.com/companies/lovable)
+- [Replit docs: pricing and plans](https://docs.replit.com/help/pricing-and-plans)
+- [Replit pricing (allaboutcookies)](https://allaboutcookies.org/replit-pricing)

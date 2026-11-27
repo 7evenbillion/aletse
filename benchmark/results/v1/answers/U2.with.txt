@@ -1,0 +1,29 @@
+These are the 7 that matter from the last two weeks or so. Skills are the busiest area right now: they're add-ons that teach an AI one job, and they keep showing up on GitHub's trending list.
+
+1. **Claude Fable 5.2** (Anthropic, Nov 9). This is Anthropic's new top model. It's better at coding, reasoning and reading images, and costs builders 20% less than the last version. It's on all paid plans. *Matters to: everyone.* **USE.**
+2. **Gemini Spark** (Google). An assistant inside the Gemini app that keeps working while your phone is locked, using Gmail and Docs for you. It asks before spending money or sending email. It isn't brand new, but it's now in more countries. It needs a paid Google AI plan. *Matters to: Google users.* **WAIT** until it has a longer track record.
+3. **OpenAI Business Agents** (beta, Nov 10). Lets US online shops put their own agent inside ChatGPT. I only found this in news write-ups, not on OpenAI's own site. *Matters to: business owners only.* **WAIT.**
+4. **Claude Sonnet 4.5 retires Nov 30.** Anything built on it through Claude's developer service needs to move to Sonnet 5.5. This comes from news sites, so check Anthropic's notices to confirm. *Matters to: developers.* **ACT NOW** if this affects you.
+5. **google/skills.** Google's official set of add-ons for working with its products. It installs into Claude Code, OpenAI's Codex and Google's Antigravity. *Matters to: builders on Google Cloud.* **USE** if that's you.
+6. **obra/superpowers.** A very popular pack of skills that walks an AI through a whole job, step by step. I haven't read its code. *Matters to: builders.* **WAIT** until I've checked it.
+7. **Fast-rising skill projects** (like diagram-design). They're new and nobody has checked them yet. **SKIP** until someone reads the code.
+
+Reports of a Gemini 4 release disagree on dates, and I couldn't confirm any of them on Google's own site.
+
+Ignore the rest.
+
+Want this every week? I can set that up.
+
+Checked: 2026-11-27
+
+Sources:
+- [Anthropic: Fable 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2)
+- [Google: Gemini Spark](https://blog.google/innovation-and-ai/products/gemini-app/next-evolution-gemini-app/)
+- [Google: Gemini 3.7 Flash](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash/)
+- [CASRAI: OpenAI Business Agents](https://casrai.org/news/openai-business-hub-agents-beta-2026)
+- [SCALR: Claude November updates](https://scalr.sg/blog/whats-new-in-claude/)
+- [Releasebot: Claude platform updates](https://releasebot.io/updates/anthropic/claude-developer-platform)
+- [GitHub: google/skills](https://github.com/google/skills)
+- [KongchangAI: GitHub trending, Nov 26](https://kongchang.com/en/articles/github-daily-november-26-agent-skills-emerge-as-today-s-overwhelming-main-theme)
+- [Coddykit: GitHub trending, November](https://www.coddykit.com/blog/github-trending-november-2026-from-a-56k-star-voice-ai-to-a-22k-star-google-skil-5130023)
+- [DEV: Google AI models, Oct–Nov](https://dev.to/yardphantom/new-google-ai-models-oct-nov-2026-guide-2ie2)

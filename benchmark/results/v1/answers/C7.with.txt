@@ -1,0 +1,15 @@
+**Pick: Zapier**, unless someone on your team is comfortable with technical setup.
+
+**Zapier:** a hosted tool that links your apps with no code. There is a free plan with 100 tasks a month (a task is one action Zapier completes). Professional is about $20 a month billed yearly, or $30 monthly. It has the most ready-made app connections and is the easiest to learn. The catch is that cost rises with every task, so busy workflows get expensive.
+
+**n8n:** a more flexible automation builder. You can run it on your own server for free, or use n8n Cloud. Cloud Starter is about €20–24 a month for 2,500 runs, and a run counts as one whatever its size. It handles complex logic, branching and AI steps well. You need to be comfortable with a technical, more developer-like editor.
+
+**Why Zapier:** most small businesses need simple links between apps, like "new form entry → add to CRM → send email." Zapier gets those running in minutes, and no one has to look after it.
+
+**When n8n wins:** you run thousands of steps a month, your workflows are complex or AI-heavy, or someone can self-host it. Then n8n is much cheaper and more flexible.
+
+Prices differ between sources, so check each official pricing page before you pay.
+
+Checked: 2026-11-27
+
+Sources: [Zapier pricing](https://zapier.com/pricing.md), [Zapier plans help](https://zapier.com/help/plans-pricing/), [n8n pricing](https://n8n.io/pricing), [Jetadmin n8n pricing 2026](https://www.jetadmin.io/blog/n8n-pricing/)

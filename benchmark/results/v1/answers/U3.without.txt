@@ -1,0 +1,23 @@
+I'd skip most of the daily news cycle, but keep an eye on whether tools work for what you do. My knowledge ends around mid-2026, so this is about patterns rather than specific recent launches.
+
+**Safe to ignore:**
+
+- **Benchmark leaderboards.** A model topping a chart by a few points rarely changes anything in real use. Try models on your own work instead.
+- **"This changes everything" launch posts.** Most releases are small improvements. If something really matters, you'll still hear about it in a month from people who have used it.
+- **AGI-timeline arguments.** They're interesting, but they won't change what you should do this week.
+- **Prompt-hack threads and "10 prompts you need" lists.** Models have gotten good at understanding plain requests. Clear context beats tricks.
+- **Every new wrapper app.** Many are thin layers on the same few models and disappear fast. Wait for one that sticks around and has real users.
+- **Agent demos.** Short, edited demos make agents look more reliable than they are on messy real work. Judge them on your own tasks.
+- **Framework churn.** A new orchestration library comes out every month. Unless you build AI products, you don't need to follow it.
+- **Daily price and context-window changes.** These only matter if you're running large volumes through an API.
+
+**Worth your attention:**
+
+- **Whether AI handles tasks you actually do,** like writing, analysis, coding, research and admin. Run your own small tests every few months, because what models can do changes quickly.
+- **Your own workflow.** Find the one or two places where AI saves you real time and get good at those.
+- **Data and privacy.** Know where your information goes, especially for work or anything regulated.
+- **Checking the output.** Models still make confident mistakes. The useful skill is knowing when to double-check.
+
+**Rule of thumb:** If something won't change what you do in the next 90 days, you can skip it. The important developments will still be there when they become relevant.
+
+If you tell me what you use AI for, or want to use it for, I can make this specific to you.

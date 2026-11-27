@@ -1,0 +1,23 @@
+**Goal:** sell clothes online with the least setup and cost.
+
+**SHORTEST PATH**
+- **Secondhand or a few pieces:** list on **Vinted** (no seller fee) or **Depop** (seller pays only card processing, about 3.3% + $0.45 in the US). Buyers are already there and you can start today.
+- **Your own designs:** start on **Etsy**. It charges $0.20 per listing, 6.5% of each sale and about 3% + $0.25 for card processing. It already has buyers, so you don't need your own traffic yet.
+- **Later, your own brand site:** **Shopify**. It costs $39 a month (or $29 a month paid yearly), plus 2.9% + $0.30 per card sale. Only move here once you have steady sales, because you have to bring every visitor yourself.
+
+**WHO DOES WHAT**
+- **Claude or ChatGPT:** product descriptions, titles, pricing ideas, replies to buyers. Both do this well, so use whichever you have.
+- **Gemini or ChatGPT:** cleaning up product photos. They're stronger than Claude at image editing.
+- **Your phone camera with daylight:** this matters more than any AI tool.
+
+**SKILLS OR ADD-ONS:** none needed yet.
+
+**IGNORE:** dropshipping courses, "AI store builder" ads, paid ad tools, and building a custom website.
+
+The fees above come from Shopify's pricing page and third-party fee guides. Check each platform's own fee page before you sign up.
+
+Start now? Tell me whether these are secondhand or your own designs, and I'll write your first five listings.
+
+Checked: 2026-11-27
+
+Sources: [Shopify pricing](https://shopify.com/pricing) · [Etsy fees 2026](https://checkoutpage.com/blog/etsy-fees) · [Depop fees](https://plottdata.com/blogs/depop-fees-explained) · [Vinted vs Depop](https://ecomcalctools.com/blog/depop-vs-vinted/)

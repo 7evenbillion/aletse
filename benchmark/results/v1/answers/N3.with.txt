@@ -1,0 +1,21 @@
+**Goal:** have AI answer customer questions for you. Most of this guide depends on one thing: **where do the questions come in? Email, a chat box on your website, or WhatsApp/social?**
+
+**SHORTEST PATH (if mostly email, the usual case):**
+1. **One "answers sheet"**: a document with your prices, policies, opening hours and the 20 questions you get most. The AI's answers can only be as good as this sheet. Free.
+2. **Claude + Gmail (already connected here)**: I write draft replies in your Gmail and you check each one before it goes out. Free with what you have. Start here so you can see how good the answers are before any money is spent.
+3. **If the drafts are good and you get a lot of email**: a helpdesk tool with an AI agent built in.
+   - **Tidio (Lyro)**: cheapest. Has a free tier, paid plans from about $29/mo.
+   - **Intercom Fin**: most capable. About $0.99 for each solved question, plus a monthly fee per staff member.
+   - **Gorgias**: for Shopify stores.
+
+**WHO DOES WHAT:** Claude, ChatGPT and Gemini all write good replies. Pick the one already tied to your inbox. If you use Gmail, Gemini can draft replies inside Gmail. Claude can do it here today.
+
+**IGNORE:** building your own chatbot, voice agents, and "fully automatic, 100% accurate" claims. Keep a human approving replies at first.
+
+Prices change often, so check them on the vendor's site before you buy.
+
+**Start now?** If yes, tell me the channel, and I'll read your recent customer emails and draft replies for you to approve. I won't send anything myself.
+
+Checked: 2026-11-27
+
+Sources: [SupportBee](https://supportbee.com/blog/best-ai-customer-service-tools-for-small-teams), [CloudTalk](https://www.cloudtalk.io/blog/ai-customer-service/), [Google blog](https://blog.google/products-and-platforms/products/gmail/gmail-is-entering-the-gemini-era/), [Workspace Updates, Nov 2026](https://workspaceupdates.googleblog.com/2026/11/expanding-gemini-in-gmail-to-more-Google-Workspace-users.html?m=1)

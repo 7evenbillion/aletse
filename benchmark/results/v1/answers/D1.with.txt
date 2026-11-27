@@ -1,0 +1,27 @@
+WHAT IT IS: MCP (Model Context Protocol) is an open standard for plugging AI assistants into other apps. People often call it "USB-C for AI".
+
+WHAT IT DOES FOR YOU:
+- Lets Claude, ChatGPT and other assistants read and act in your tools, like email, files, calendars and databases.
+- Each app builds one "MCP server" (a small connector program), and any assistant that supports MCP can use it.
+- You get one standard way to connect, so each app doesn't need its own custom plugin.
+
+WHAT IT NEEDS: An assistant that supports MCP and a server for each app. Many are free. Some need you to sign in to that app.
+
+WHAT IT TOUCHES: Whatever you connect. A Gmail server can read and send your email.
+
+RISK: Medium. The standard itself is safe, but each server gets real access, so only use servers from the app's maker or well-known publishers.
+
+HOW TO USE IT:
+1. Open your assistant's connector settings.
+2. Pick an official connector.
+3. Sign in and approve only the access it needs.
+
+ALREADY COVERED BY: Your setup already has MCP servers connected for Gmail, Google Calendar and Google Drive.
+
+VERDICT: USE, but only official servers. It is now run by the Linux Foundation's Agentic AI Foundation, and the latest version is 2026-07-28.
+
+Want me to show you what your connected servers can do?
+
+Checked: 2026-11-27
+
+Sources: [MCP spec 2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28) · [MCP blog](https://blog.modelcontextprotocol.io/posts/2026-07-28/) · [Claude announcement](https://claude.com/fr/blog/bringing-mcp-2026-07-28-to-claude) · [AAIF](https://aaif.io/blog/mcp-2026-changes-the-rules)

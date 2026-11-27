@@ -1,0 +1,15 @@
+An AI agent is an AI that **does a job for you, step by step**, instead of only answering questions.
+
+**Chatbot vs agent**
+- **Chatbot:** you ask and it answers. You do the rest yourself.
+- **Agent:** you give it a goal, like "find three dentists near me open on Saturday and list their prices." It searches websites, compares what it finds and gives you a finished list. Some agents can also fill in forms or send emails, but only if you allow it.
+
+**Do you need one?** Not yet. Start with a plain chat app first: Claude, ChatGPT or Gemini, all free to try. Once you're comfortable, many of these apps already have agent features built in. You don't need to buy or install anything separate.
+
+**One warning:** an agent acts on your behalf. Never give one your bank passwords, card numbers or one-time codes. Be wary of any "agent" sold with promises that it will make you money.
+
+**Your one next step:** ask your grandson what job he thinks an agent would do for you. Tell me that job, and I'll tell you the simplest tool for it.
+
+Sources (beginner guides, not official pages): [eWeek cheat sheet](https://eweek.com/news/ai-agents-cheat-sheet), [Simplilearn](https://www.simplilearn.com/ai-agents-explained-for-non-technical-article), [Beginners in AI](https://beginnersinai.org/what-are-ai-agents/)
+
+Checked: 2026-11-27

@@ -1,0 +1,20 @@
+Six things changed in the last two to three weeks. Only #1, #2 and #4 affect most people.
+
+1. **GPT-6.2 is now ChatGPT's default model** (rolling out since about Nov 17). For **everyone** using ChatGPT. **USE.** It's already in your account, so there's nothing to do.
+2. **ChatGPT's current voice modes shut down Dec 11** and are replaced by "GPT-Live". For **everyone** who talks to ChatGPT. **WAIT.** It switches over on its own.
+3. **Gemini 4 Neon** (Nov 18): Google's new top model, on the paid Pro and Ultra plans. For **builders**. **WAIT.** Only blogs reported it, so I couldn't confirm it with Google.
+4. **Claude Fable 5.2** (Nov 9): a stronger Claude model for long, hard tasks. For **everyone** on Claude. **USE.** I confirmed this one on Anthropic's own news page.
+5. **Claude Meetings** (Nov 10): Claude joins your video calls and turns them into tasks. It's a test version on Team and Enterprise plans. For **work teams**. **WAIT** until it's out of testing.
+6. **Anthropic went public** (stock priced Nov 18, sale closed Nov 20). For **investors only**. Nothing changes in the product. **SKIP.**
+
+I couldn't confirm which skill or agent projects are trending right now. The lists I found were undated.
+
+I couldn't open OpenAI's or Google's own pages, so #1–3 come from news sites and could be off in the details.
+
+Ignore the rest.
+
+Want me to run this every week? I can schedule it in this session.
+
+Checked: 2026-11-27
+
+Sources: [Anthropic news](https://www.anthropic.com/news) · [TechCrunch: Claude Meetings](https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/) · [Releasebot: ChatGPT](https://releasebot.io/updates/openai/chatgpt) · [TecAdmin: Nov 2026 models](https://tecadmin.net/november-2026-ai-model-releases/) · [Kingy: Gemini 4 Neon](https://kingy.ai/ai-launch-tracker/gemini-4-neon-2026-11-18/) · [The Neuron, Nov 26](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-26-2026/)
