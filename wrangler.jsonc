@@ -1,10 +1,7 @@
-// Cloudflare config: serve the built Aletse Weekly site as static files.
+// Cloudflare Pages config. The build command (node site/build.mjs) is set in the Pages dashboard;
+// this file tells Pages which folder to publish.
 {
   "name": "aletse",
   "compatibility_date": "2026-11-01",
-  "build": { "command": "node site/build.mjs" },
-  "assets": {
-    "directory": "./site/dist",
-    "not_found_handling": "404-page"
-  }
+  "pages_build_output_dir": "./site/dist"
 }
