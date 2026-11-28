@@ -37,7 +37,7 @@ export function mdToHtml(md) {
   const out = []
   let para = []
   let list = null
-  const flushPara = () => { if (para.length) { out.push(`<p>${inline(para.join(' '))}</p>`); para = [] } }
+  const flushPara = () => { if (para.length) { out.push(`<p>${para.map(inline).join('<br>')}</p>`); para = [] } }
   const flushList = () => { if (list) { out.push(`<ul>${list.map((li) => `<li>${inline(li)}</li>`).join('')}</ul>`); list = null } }
   for (const raw of md.split('\n')) {
     const line = raw.trimEnd()
