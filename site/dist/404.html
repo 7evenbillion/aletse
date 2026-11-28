@@ -4,35 +4,57 @@
 <link rel="canonical" href="https://aletse.pages.dev/404"><link rel="alternate" type="application/rss+xml" title="Aletse Weekly" href="/feed.xml">
 <meta property="og:title" content="Not found | Aletse Weekly"><meta property="og:description" content="Page not found."><meta property="og:url" content="https://aletse.pages.dev/404"><meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f7a3d'/%3E%3Ctext x='16' y='23' font-family='system-ui' font-size='20' font-weight='800' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234b2fd0'/%3E%3Ctext x='16' y='23' font-family='system-ui' font-size='20' font-weight='800' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
 <style>
-:root{--bg:#faf9f6;--ink:#141414;--muted:#5f6368;--line:#dedad2;--card:#ffffff;--accent:#0f7a3d;--accent-ink:#ffffff;--use:#0f7a3d;--wait:#a15c00;--skip:#b3261e}
-@media (prefers-color-scheme:dark){:root{--bg:#121212;--ink:#f1f1ef;--muted:#a6a6a2;--line:#2c2c2a;--card:#1b1b1a;--accent:#3fbf74;--accent-ink:#0b1a11;--use:#4cc47f;--wait:#e5a64b;--skip:#f2766d}}
+:root{--bg:#f8f7f4;--ink:#16141f;--muted:#5d5a6b;--line:#e2dfe8;--card:#ffffff;--accent:#4b2fd0;--accent-soft:#efecfd;--accent-ink:#ffffff;--deep:#16141f;--deep-ink:#f4f2ff}
+@media (prefers-color-scheme:dark){:root{--bg:#111018;--ink:#f1eff8;--muted:#a7a3b8;--line:#2a2737;--card:#1a1824;--accent:#a596ff;--accent-soft:#25203f;--accent-ink:#130f2a;--deep:#231d45;--deep-ink:#f4f2ff}}
 *{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink)}
 body{font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
 .wrap{max-width:680px;margin:0 auto;padding:0 16px}
-header{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
-.brand{font-weight:800;text-decoration:none;letter-spacing:-.01em}.brand span{color:var(--accent)}
-nav a{color:var(--muted);text-decoration:none;font-size:15px;margin-left:16px}
-.hero{padding:40px 0 24px}.hero h1{font-size:clamp(30px,6vw,44px);line-height:1.08;letter-spacing:-.025em;margin:0 0 12px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;text-decoration:none;letter-spacing:-.01em;white-space:nowrap}.brand span{color:var(--accent)}
+nav{display:flex;gap:14px;align-items:center;font-size:15px}nav a{color:var(--muted);text-decoration:none}nav a.cta{color:var(--accent);font-weight:700}
+.hero{padding:44px 0 28px}.hero h1{font-size:clamp(32px,7vw,52px);line-height:1.04;letter-spacing:-.03em;margin:0 0 14px}
+.hero h1 em{font-style:normal;color:var(--accent)}
 .hero p{color:var(--muted);margin:0;font-size:18px}
-.sub{display:flex;gap:8px;margin:20px 0 6px;flex-wrap:wrap}
-.sub input{flex:1 1 220px;min-width:0;padding:12px 14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;font:inherit}
-.sub button,.btn{padding:12px 18px;border:0;border-radius:8px;background:var(--accent);color:var(--accent-ink);font:inherit;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
+.sub{display:flex;gap:8px;margin:22px 0 6px;flex-wrap:wrap}
+.sub input{flex:1 1 220px;min-width:0;padding:13px 14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;font:inherit}
+.btn,.sub button{padding:13px 18px;border:0;border-radius:10px;background:var(--accent);color:var(--accent-ink);font:inherit;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
 .fine{font-size:14px;color:var(--muted)}
-article{padding:8px 0 24px}article .meta{color:var(--muted);font-size:15px;margin:0 0 4px}
-article h1{font-size:30px;line-height:1.15;letter-spacing:-.02em;margin:0 0 20px}
-article h2{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:36px 0 8px;padding-top:16px;border-top:1px solid var(--line)}
-article h3{font-size:20px;margin:24px 0 6px}article p{margin:0 0 10px}article ul{padding-left:20px}article li{margin:0 0 8px}
-.v-use{color:var(--use)}.v-wait{color:var(--wait)}.v-skip{color:var(--skip)}
+article{padding:4px 0 8px}article .meta{color:var(--muted);font-size:15px;margin:0 0 6px}
+article h1{font-size:clamp(26px,5vw,32px);line-height:1.15;letter-spacing:-.02em;margin:0 0 24px}
+.sec{margin:0 0 28px}
+.sec-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 10px}
+.sec-head h2{margin:0;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.sec-head span{color:var(--muted);font-size:15px}
+.sec-skip{padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.sec-skip .sec-head h2{color:var(--muted)}
+.sec-skip ul{margin:0;padding-left:18px;font-size:16px}.sec-skip li{margin:0 0 6px}.sec-skip li:last-child{margin:0}
+.sec-worth .sec-head{padding-top:8px}.sec-worth .sec-head h2{color:var(--accent);font-size:15px}
+.sec-worth h3{font-size:21px;line-height:1.25;margin:22px 0 6px;letter-spacing:-.01em}
+.sec-worth p{margin:0 0 10px}
+.sec-try{padding:18px;border-radius:12px;background:var(--accent-soft);border-left:4px solid var(--accent)}
+.sec-try .sec-head h2{color:var(--accent)}.sec-try p{margin:0}
+.chip{display:inline-block;padding:1px 8px;border-radius:999px;font-size:13px;font-weight:800;letter-spacing:.06em;vertical-align:1px}
+.chip-use{background:var(--accent);color:var(--accent-ink)}
+.chip-wait{border:1.5px solid var(--accent);color:var(--accent)}
+.chip-skip{border:1.5px solid var(--muted);color:var(--muted)}
+.box{margin:32px 0;padding:22px;border-radius:14px}
+.box h2{margin:0 0 8px;font-size:22px;line-height:1.2;letter-spacing:-.01em}.box p{margin:0 0 14px}
+.skill{border:2px solid var(--accent);background:var(--card)}
+.skill .kicker,.help .kicker{display:block;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin:0 0 6px}
+.skill .kicker{color:var(--accent)}
+.skill code{display:block;margin:0 0 12px;padding:12px;border:1px solid var(--line);border-radius:10px;white-space:normal;word-break:break-word;font-size:14px;background:var(--bg)}
+.skill a{font-weight:700}
+.help{background:var(--deep);color:var(--deep-ink)}.help .kicker{color:#b9adff}
+.help .actions{display:flex;gap:10px;flex-wrap:wrap}
+.help .btn{flex:1 1 200px}.help .btn.alt{background:transparent;color:var(--deep-ink);border:1.5px solid rgba(255,255,255,.45)}
 .archive{list-style:none;padding:0;margin:0}.archive li{padding:14px 0;border-top:1px solid var(--line)}
 .archive a{font-weight:700;text-decoration:none}.archive span{display:block;color:var(--muted);font-size:15px}
-.skill{margin:40px 0;padding:20px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
-.skill h2{margin:0 0 6px;font-size:20px}.skill code{display:block;margin:10px 0;padding:10px 12px;border:1px solid var(--line);border-radius:8px;overflow-x:auto;white-space:nowrap;font-size:14px}
-footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer{padding:24px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 </style></head><body><div class="wrap">
-<header><a class="brand" href="/">Aletse <span>Weekly</span></a><nav><a href="/archive/">Archive</a><a href="/#skill">The skill</a></nav></header>
+<header><a class="brand" href="/">Aletse <span>Weekly</span></a><nav><a href="/archive/">Archive</a><a href="/#skill">The skill</a><a class="cta" href="#help">Get help</a></nav></header>
 <section class="hero"><h1>Page not found</h1><p><a href="/">Go to the latest issue</a></p></section>
-<footer>Aletse Weekly: What's new in AI, and what to ignore. Written with the open source <a href="https://github.com/7evenbillion/aletse">Aletse skill</a>, checked against official sources, approved by a human. Want help putting AI to work in your business? <a href="mailto:jtdnow@gmail.com">jtdnow@gmail.com</a></footer>
+<footer>Aletse Weekly. Ignore most AI news. Here's what's left. Written with the open source <a href="https://github.com/7evenbillion/aletse">Aletse skill</a>, checked against official sources, approved by a human.</footer>
 </div></body></html>

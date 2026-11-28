@@ -40,7 +40,7 @@ Or copy the `skills/aletse` folder into `~/.claude/skills/` (or your agent's ski
 
 ## Aletse Weekly
 
-Every Monday, Aletse writes a short digest: what's new in AI, a verdict on each, and what you can safely ignore. Read it and sign up at [aletse.pages.dev](https://aletse.pages.dev). Each issue is researched from official sources and approved by a human before it goes out. How it is made: `digest/PROMPT.md`.
+**Ignore most AI news. Here's what's left.** Every Monday: the hype you can safely skip, the few things worth your time, and one thing worth trying. Read it and sign up at [aletse.pages.dev](https://aletse.pages.dev). Each issue is researched from official sources and approved by a human before it goes out. How it is made: `digest/PROMPT.md`.
 
 ## Tested
 

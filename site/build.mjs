@@ -11,6 +11,24 @@ const ISSUES = join(ROOT, 'digest', 'issues')
 const DIST = join(HERE, 'dist')
 export const config = JSON.parse(readFileSync(join(HERE, 'config.json'), 'utf8'))
 
+const PROMISE = 'Every Monday: the hype you can safely skip, the few things worth your time, and one thing worth trying.'
+const SKILL_CMD = 'npx skills add 7evenbillion/aletse --skill aletse'
+const HELP_TITLE = 'Want AI doing real work in your business?'
+const HELP_TEXT = 'We set up AI tools, skills and automations that save you hours every week: customer replies, documents, reports, follow ups. Tell us what eats your time and we will show you what AI can take off your plate.'
+const waLink = () => `https://wa.me/${config.whatsapp}?text=${encodeURIComponent('Hi, I read Aletse Weekly and I want help putting AI to work in my business.')}`
+const mailLink = () => `mailto:${config.helpEmail}?subject=${encodeURIComponent('AI help for my business (from Aletse Weekly)')}`
+
+// Section headings an issue may use, mapped to their role and subtitle.
+const SECTIONS = {
+  'skip this week': { cls: 'skip', label: 'Skip this week', sub: "What you don't need to care about" },
+  'worth your time': { cls: 'worth', label: 'Worth your time', sub: 'What actually matters' },
+  'try this': { cls: 'try', label: 'Try this', sub: 'What to do about it' },
+  // Older issue headings still render sensibly.
+  'ignore this week': { cls: 'skip', label: 'Skip this week', sub: "What you don't need to care about" },
+  "what's new": { cls: 'worth', label: 'Worth your time', sub: 'What actually matters' },
+  'one thing to try': { cls: 'try', label: 'Try this', sub: 'What to do about it' },
+}
+
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
 function inline(s) {
@@ -51,6 +69,18 @@ export function mdToHtml(md) {
   return out.join('\n')
 }
 
+// Split an issue body into its "## " sections.
+export function sections(body) {
+  const parts = body.split(/^## /m).filter((p) => p.trim())
+  return parts.map((p) => {
+    const nl = p.indexOf('\n')
+    const heading = (nl < 0 ? p : p.slice(0, nl)).trim()
+    const content = nl < 0 ? '' : p.slice(nl + 1).trim()
+    const known = SECTIONS[heading.toLowerCase()]
+    return { heading, content, ...(known || { cls: 'other', label: heading, sub: '' }) }
+  })
+}
+
 export function loadIssues() {
   if (!existsSync(ISSUES)) return []
   return readdirSync(ISSUES)
@@ -62,45 +92,65 @@ export function loadIssues() {
 const niceDate = (d) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
 
 const CSS = `
-:root{--bg:#faf9f6;--ink:#141414;--muted:#5f6368;--line:#dedad2;--card:#ffffff;--accent:#0f7a3d;--accent-ink:#ffffff;--use:#0f7a3d;--wait:#a15c00;--skip:#b3261e}
-@media (prefers-color-scheme:dark){:root{--bg:#121212;--ink:#f1f1ef;--muted:#a6a6a2;--line:#2c2c2a;--card:#1b1b1a;--accent:#3fbf74;--accent-ink:#0b1a11;--use:#4cc47f;--wait:#e5a64b;--skip:#f2766d}}
+:root{--bg:#f8f7f4;--ink:#16141f;--muted:#5d5a6b;--line:#e2dfe8;--card:#ffffff;--accent:#4b2fd0;--accent-soft:#efecfd;--accent-ink:#ffffff;--deep:#16141f;--deep-ink:#f4f2ff}
+@media (prefers-color-scheme:dark){:root{--bg:#111018;--ink:#f1eff8;--muted:#a7a3b8;--line:#2a2737;--card:#1a1824;--accent:#a596ff;--accent-soft:#25203f;--accent-ink:#130f2a;--deep:#231d45;--deep-ink:#f4f2ff}}
 *{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink)}
 body{font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
 .wrap{max-width:680px;margin:0 auto;padding:0 16px}
-header{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
-.brand{font-weight:800;text-decoration:none;letter-spacing:-.01em}.brand span{color:var(--accent)}
-nav a{color:var(--muted);text-decoration:none;font-size:15px;margin-left:16px}
-.hero{padding:40px 0 24px}.hero h1{font-size:clamp(30px,6vw,44px);line-height:1.08;letter-spacing:-.025em;margin:0 0 12px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;text-decoration:none;letter-spacing:-.01em;white-space:nowrap}.brand span{color:var(--accent)}
+nav{display:flex;gap:14px;align-items:center;font-size:15px}nav a{color:var(--muted);text-decoration:none}nav a.cta{color:var(--accent);font-weight:700}
+.hero{padding:44px 0 28px}.hero h1{font-size:clamp(32px,7vw,52px);line-height:1.04;letter-spacing:-.03em;margin:0 0 14px}
+.hero h1 em{font-style:normal;color:var(--accent)}
 .hero p{color:var(--muted);margin:0;font-size:18px}
-.sub{display:flex;gap:8px;margin:20px 0 6px;flex-wrap:wrap}
-.sub input{flex:1 1 220px;min-width:0;padding:12px 14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;font:inherit}
-.sub button,.btn{padding:12px 18px;border:0;border-radius:8px;background:var(--accent);color:var(--accent-ink);font:inherit;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
+.sub{display:flex;gap:8px;margin:22px 0 6px;flex-wrap:wrap}
+.sub input{flex:1 1 220px;min-width:0;padding:13px 14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;font:inherit}
+.btn,.sub button{padding:13px 18px;border:0;border-radius:10px;background:var(--accent);color:var(--accent-ink);font:inherit;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
 .fine{font-size:14px;color:var(--muted)}
-article{padding:8px 0 24px}article .meta{color:var(--muted);font-size:15px;margin:0 0 4px}
-article h1{font-size:30px;line-height:1.15;letter-spacing:-.02em;margin:0 0 20px}
-article h2{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:36px 0 8px;padding-top:16px;border-top:1px solid var(--line)}
-article h3{font-size:20px;margin:24px 0 6px}article p{margin:0 0 10px}article ul{padding-left:20px}article li{margin:0 0 8px}
-.v-use{color:var(--use)}.v-wait{color:var(--wait)}.v-skip{color:var(--skip)}
+article{padding:4px 0 8px}article .meta{color:var(--muted);font-size:15px;margin:0 0 6px}
+article h1{font-size:clamp(26px,5vw,32px);line-height:1.15;letter-spacing:-.02em;margin:0 0 24px}
+.sec{margin:0 0 28px}
+.sec-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 10px}
+.sec-head h2{margin:0;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.sec-head span{color:var(--muted);font-size:15px}
+.sec-skip{padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.sec-skip .sec-head h2{color:var(--muted)}
+.sec-skip ul{margin:0;padding-left:18px;font-size:16px}.sec-skip li{margin:0 0 6px}.sec-skip li:last-child{margin:0}
+.sec-worth .sec-head{padding-top:8px}.sec-worth .sec-head h2{color:var(--accent);font-size:15px}
+.sec-worth h3{font-size:21px;line-height:1.25;margin:22px 0 6px;letter-spacing:-.01em}
+.sec-worth p{margin:0 0 10px}
+.sec-try{padding:18px;border-radius:12px;background:var(--accent-soft);border-left:4px solid var(--accent)}
+.sec-try .sec-head h2{color:var(--accent)}.sec-try p{margin:0}
+.chip{display:inline-block;padding:1px 8px;border-radius:999px;font-size:13px;font-weight:800;letter-spacing:.06em;vertical-align:1px}
+.chip-use{background:var(--accent);color:var(--accent-ink)}
+.chip-wait{border:1.5px solid var(--accent);color:var(--accent)}
+.chip-skip{border:1.5px solid var(--muted);color:var(--muted)}
+.box{margin:32px 0;padding:22px;border-radius:14px}
+.box h2{margin:0 0 8px;font-size:22px;line-height:1.2;letter-spacing:-.01em}.box p{margin:0 0 14px}
+.skill{border:2px solid var(--accent);background:var(--card)}
+.skill .kicker,.help .kicker{display:block;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin:0 0 6px}
+.skill .kicker{color:var(--accent)}
+.skill code{display:block;margin:0 0 12px;padding:12px;border:1px solid var(--line);border-radius:10px;white-space:normal;word-break:break-word;font-size:14px;background:var(--bg)}
+.skill a{font-weight:700}
+.help{background:var(--deep);color:var(--deep-ink)}.help .kicker{color:#b9adff}
+.help .actions{display:flex;gap:10px;flex-wrap:wrap}
+.help .btn{flex:1 1 200px}.help .btn.alt{background:transparent;color:var(--deep-ink);border:1.5px solid rgba(255,255,255,.45)}
 .archive{list-style:none;padding:0;margin:0}.archive li{padding:14px 0;border-top:1px solid var(--line)}
 .archive a{font-weight:700;text-decoration:none}.archive span{display:block;color:var(--muted);font-size:15px}
-.skill{margin:40px 0;padding:20px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
-.skill h2{margin:0 0 6px;font-size:20px}.skill code{display:block;margin:10px 0;padding:10px 12px;border:1px solid var(--line);border-radius:8px;overflow-x:auto;white-space:nowrap;font-size:14px}
-footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer{padding:24px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 `
 
-function colourVerdicts(html) {
-  return html.replace(/Verdict: (USE|WAIT|SKIP)/g, (_, v) => `Verdict: <span class="v-${v.toLowerCase()}">${v}</span>`)
+function chips(html) {
+  return html.replace(/Verdict: (USE|WAIT|SKIP)\./g, (_, v) => `Verdict: <span class="chip chip-${v.toLowerCase()}">${v}</span>`)
 }
 
-function signup() {
-  if (!config.kitFormId) {
-    return `<p class="fine">Email sign up opens soon. Until then, bookmark this page: a new issue lands every Monday.</p>`
-  }
+function signup(cta = 'Get it every Monday') {
+  if (!config.kitFormId) return `<p class="fine">Email sign up opens soon. A new issue lands every Monday.</p>`
   return `<form class="sub" action="https://app.kit.com/forms/${esc(config.kitFormId)}/subscriptions" method="post">
-<label class="fine" for="email" style="position:absolute;left:-9999px">Email</label>
+<label for="email" style="position:absolute;left:-9999px">Email</label>
 <input id="email" type="email" name="email_address" required placeholder="Your email" autocomplete="email">
-<button type="submit">Get it every Monday</button></form>
+<button type="submit">${esc(cta)}</button></form>
 <p class="fine">Free. One email a week. Unsubscribe anytime.</p>`
 }
 
@@ -112,32 +162,63 @@ function page({ title, description, path, body }) {
 <link rel="canonical" href="${esc(url)}"><link rel="alternate" type="application/rss+xml" title="${esc(config.siteName)}" href="/feed.xml">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${esc(url)}"><meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f7a3d'/%3E%3Ctext x='16' y='23' font-family='system-ui' font-size='20' font-weight='800' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234b2fd0'/%3E%3Ctext x='16' y='23' font-family='system-ui' font-size='20' font-weight='800' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
 <style>${CSS}</style></head><body><div class="wrap">
-<header><a class="brand" href="/">Aletse <span>Weekly</span></a><nav><a href="/archive/">Archive</a><a href="/#skill">The skill</a></nav></header>
+<header><a class="brand" href="/">Aletse <span>Weekly</span></a><nav><a href="/archive/">Archive</a><a href="/#skill">The skill</a><a class="cta" href="#help">Get help</a></nav></header>
 ${body}
-<footer>${esc(config.siteName)}: ${esc(config.tagline)} Written with the open source <a href="${esc(config.repoUrl)}">Aletse skill</a>, checked against official sources, approved by a human.${config.helpEmail ? ` Want help putting AI to work in your business? <a href="mailto:${esc(config.helpEmail)}">${esc(config.helpEmail)}</a>` : ''}</footer>
+<footer>${esc(config.siteName)}. ${esc(config.tagline)} Written with the open source <a href="${esc(config.repoUrl)}">Aletse skill</a>, checked against official sources, approved by a human.</footer>
 </div></body></html>`
 }
 
 function skillBox() {
-  return `<section class="skill" id="skill"><h2>Use Aletse yourself</h2>
+  return `<section class="box skill" id="skill"><span class="kicker">Free and open source</span><h2>Use Aletse yourself</h2>
 <p>Aletse is a free skill for AI assistants like Claude Code. Paste any AI tool, link or buzzword and get a plain verdict: use, wait or skip. In a blind test of 30 questions it beat the same AI without it 28 times.</p>
-<code>npx skills add 7evenbillion/aletse --skill aletse</code>
-<a class="fine" href="${esc(config.repoUrl)}">See it on GitHub</a></section>`
+<code>${SKILL_CMD}</code>
+<a href="${esc(config.repoUrl)}">See it on GitHub</a></section>`
+}
+
+function helpBox() {
+  if (!config.whatsapp && !config.helpEmail) return ''
+  const wa = config.whatsapp ? `<a class="btn" href="${esc(waLink())}" rel="noopener">Chat on WhatsApp</a>` : ''
+  const em = config.helpEmail ? `<a class="btn alt" href="${esc(mailLink())}">Send an email</a>` : ''
+  return `<section class="box help" id="help"><span class="kicker">Work with us</span><h2>${HELP_TITLE}</h2>
+<p>${HELP_TEXT}</p><div class="actions">${wa}${em}</div></section>`
 }
 
 function issueArticle(issue) {
-  return `<article><p class="meta">${niceDate(issue.date)}</p><h1>${esc(issue.title)}</h1>${colourVerdicts(mdToHtml(issue.body))}</article>`
+  const body = sections(issue.body).map((s) => `<section class="sec sec-${s.cls}"><div class="sec-head"><h2>${esc(s.label)}</h2>${s.sub ? `<span>${esc(s.sub)}</span>` : ''}</div>${chips(mdToHtml(s.content))}</section>`).join('\n')
+  return `<article><p class="meta">${niceDate(issue.date)}</p><h1>${esc(issue.title)}</h1>${body}</article>`
 }
 
 export function renderIssueEmail(issue) {
-  const html = colourVerdicts(mdToHtml(issue.body))
-    .replace(/class="v-use"/g, 'style="color:#0f7a3d"').replace(/class="v-wait"/g, 'style="color:#a15c00"').replace(/class="v-skip"/g, 'style="color:#b3261e"')
-  return `<p style="color:#5f6368">${niceDate(issue.date)} · <a href="${config.siteUrl}/issues/${issue.slug}/">Read on the web</a></p>
+  const ACC = '#4b2fd0'
+  const chip = (v) => v === 'USE'
+    ? `<span style="background:${ACC};color:#fff;border-radius:999px;padding:1px 8px;font-size:13px;font-weight:800">USE</span>`
+    : `<span style="border:1.5px solid ${v === 'WAIT' ? ACC : '#5d5a6b'};color:${v === 'WAIT' ? ACC : '#5d5a6b'};border-radius:999px;padding:1px 8px;font-size:13px;font-weight:800">${v}</span>`
+  const secs = sections(issue.body).map((s) => {
+    const inner = mdToHtml(s.content).replace(/Verdict: (USE|WAIT|SKIP)\./g, (_, v) => `Verdict: ${chip(v)}`)
+    const head = `<p style="margin:28px 0 8px;font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:${s.cls === 'skip' ? '#5d5a6b' : ACC}">${esc(s.label)} <span style="text-transform:none;letter-spacing:0;font-weight:400;color:#5d5a6b">${esc(s.sub)}</span></p>`
+    if (s.cls === 'try') return `${head}<div style="background:#efecfd;border-left:4px solid ${ACC};padding:14px 16px;border-radius:8px">${inner}</div>`
+    if (s.cls === 'skip') return `${head}<div style="border:1px solid #e2dfe8;padding:12px 16px;border-radius:8px">${inner}</div>`
+    return head + inner
+  }).join('\n')
+  const help = config.whatsapp || config.helpEmail ? `<div style="margin:32px 0 0;padding:20px;border-radius:12px;background:#16141f;color:#f4f2ff">
+<p style="margin:0 0 6px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#b9adff">Work with us</p>
+<p style="margin:0 0 8px;font-size:20px;font-weight:800">${HELP_TITLE}</p>
+<p style="margin:0 0 14px">${HELP_TEXT}</p>
+${config.whatsapp ? `<a href="${esc(waLink())}" style="display:inline-block;background:${ACC};color:#fff;padding:11px 16px;border-radius:8px;font-weight:700;text-decoration:none;margin:0 8px 8px 0">Chat on WhatsApp</a>` : ''}${config.helpEmail ? `<a href="${esc(mailLink())}" style="display:inline-block;border:1.5px solid #8c86a3;color:#f4f2ff;padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none">Send an email</a>` : ''}
+</div>` : ''
+  return `<p style="color:#5d5a6b">${niceDate(issue.date)} · <a href="${config.siteUrl}/issues/${issue.slug}/">Read on the web</a></p>
 <h1 style="font-size:24px;line-height:1.2">${esc(issue.title)}</h1>
-${html}
-<p style="margin-top:28px;color:#5f6368">You get this because you signed up at ${esc(config.siteUrl.replace(/^https?:\/\//, ''))}. Forward it to someone drowning in AI news.</p>`
+${secs}
+<div style="margin:32px 0 0;padding:18px;border:2px solid ${ACC};border-radius:12px">
+<p style="margin:0 0 6px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:${ACC}">Free and open source</p>
+<p style="margin:0 0 8px;font-size:20px;font-weight:800">Use Aletse yourself</p>
+<p style="margin:0 0 10px">Paste any AI tool, link or buzzword into your AI assistant and get a plain verdict: use, wait or skip. In a blind test it beat the same AI without it 28 times out of 30.</p>
+<p style="margin:0 0 10px;font-family:monospace;font-size:13px;background:#f8f7f4;padding:10px;border-radius:8px">${SKILL_CMD}</p>
+<a href="${config.repoUrl}" style="font-weight:700">See it on GitHub</a></div>
+${help}
+<p style="margin-top:28px;color:#5d5a6b">You get this because you signed up at ${esc(config.siteUrl.replace(/^https?:\/\//, ''))}. Forward it to someone drowning in AI news.</p>`
 }
 
 function rss(issues) {
@@ -155,22 +236,23 @@ export function build() {
   const issues = loadIssues()
   rmSync(DIST, { recursive: true, force: true })
   const latest = issues[0]
-  const hero = `<section class="hero"><h1>What's new in AI, and what to ignore.</h1><p>Every Monday: the few things that matter, a clear verdict on each, and the hype you can safely skip. Plain words, no jargon.</p>${signup()}</section>`
+  const hero = `<section class="hero"><h1>Ignore most AI news. <em>Here's what's left.</em></h1><p>${PROMISE}</p>${signup()}</section>`
+  const after = skillBox() + helpBox()
   write('index.html', page({
     title: `${config.siteName}: ${config.tagline}`,
-    description: 'Every Monday: what is new in AI, a clear verdict on each, and the hype you can safely skip.',
+    description: PROMISE,
     path: '/',
-    body: hero + (latest ? issueArticle(latest) : '<p>The first issue lands on Monday.</p>') + skillBox(),
+    body: hero + (latest ? issueArticle(latest) : '<p>The first issue lands on Monday.</p>') + after,
   }))
   for (const i of issues) {
     write(`issues/${i.slug}/index.html`, page({
       title: `${i.title} | ${config.siteName}`, description: i.summary, path: `/issues/${i.slug}/`,
-      body: issueArticle(i) + `<section class="hero" style="padding-top:8px"><p><strong>Get the next one.</strong></p>${signup()}</section>`,
+      body: issueArticle(i) + `<section class="box skill" style="border-width:1px"><h2>Get the next one</h2><p>${PROMISE}</p>${signup()}</section>` + after,
     }))
   }
   write('archive/index.html', page({
     title: `Archive | ${config.siteName}`, description: 'Every past issue of Aletse Weekly.', path: '/archive/',
-    body: `<section class="hero"><h1>Archive</h1></section><ul class="archive">${issues.map((i) => `<li><a href="/issues/${i.slug}/">${esc(i.title)}</a><span>${niceDate(i.date)} · ${esc(i.summary)}</span></li>`).join('')}</ul>`,
+    body: `<section class="hero"><h1>Archive</h1><p>${PROMISE}</p></section><ul class="archive">${issues.map((i) => `<li><a href="/issues/${i.slug}/">${esc(i.title)}</a><span>${niceDate(i.date)} · ${esc(i.summary)}</span></li>`).join('')}</ul>` + after,
   }))
   write('feed.xml', rss(issues))
   write('404.html', page({ title: `Not found | ${config.siteName}`, description: 'Page not found.', path: '/404', body: '<section class="hero"><h1>Page not found</h1><p><a href="/">Go to the latest issue</a></p></section>' }))
