@@ -18,13 +18,13 @@ Plain words for beginners, tight answers for builders. It checks live sources ev
 Easiest, in Claude Code or the Code tab of the Claude desktop app. Paste this sentence:
 
 ```
-Install this skill: https://github.com/7evenbillion/mamas-skill (the skill is in skills/aletse)
+Install this skill: https://github.com/7evenbillion/aletse (the skill is in skills/aletse)
 ```
 
 Developers:
 
 ```
-npx skills add 7evenbillion/mamas-skill --skill aletse
+npx skills add 7evenbillion/aletse --skill aletse
 ```
 
 Or copy the `skills/aletse` folder into `~/.claude/skills/` (or your agent's skills folder).
