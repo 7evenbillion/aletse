@@ -65,4 +65,4 @@ Also write `digest/social/YYYY-MM-DD.md` with three ready-to-paste posts, no lin
 
 ## Hand off
 
-Create a branch named `digest/YYYY-MM-DD`, commit both files, push, and open a pull request to `main` titled `Aletse Weekly YYYY-MM-DD: (title)`. Paste the full issue and the three social posts into the pull request description so the owner can review and copy them on a phone. Do not merge it. Merging is the owner's approval.
+Run `node site/build.mjs` to rebuild the site into `site/dist`. Create a branch named `digest/YYYY-MM-DD`, commit both files and the rebuilt `site/dist`, push, and open a pull request to `main` titled `Aletse Weekly YYYY-MM-DD: (title)`. Paste the full issue and the three social posts into the pull request description so the owner can review and copy them on a phone. Do not merge it. Merging is the owner's approval.
