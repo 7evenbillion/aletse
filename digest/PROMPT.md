@@ -57,7 +57,7 @@ summary: (one sentence, under 160 characters)
 
 ## Social posts
 
-Also write `digest/social/YYYY-MM-DD.md` with three ready-to-paste posts, no links except the site link `https://aletse.pages.dev`:
+Also write `digest/social/YYYY-MM-DD.md` with three ready-to-paste posts, no links except the site link (the `siteUrl` value in `site/config.json`):
 
 1. X: one post under 270 characters. Lead with the most surprising "ignore" item.
 2. LinkedIn: 80 to 120 words, plain, ends with the site link.

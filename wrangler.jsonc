@@ -1,0 +1,10 @@
+// Cloudflare config: serve the built Aletse Weekly site as static files.
+{
+  "name": "aletse",
+  "compatibility_date": "2026-11-01",
+  "build": { "command": "node site/build.mjs" },
+  "assets": {
+    "directory": "./site/dist",
+    "not_found_handling": "404-page"
+  }
+}
