@@ -5,6 +5,12 @@ on:
   push:
     branches: [main]
     paths: ['digest/issues/*.md']
+  # Manual button: Actions tab > Send Aletse Weekly > Run workflow.
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: 'Issue date to send, e.g. 2026-11-28'
+        required: true
 
 jobs:
   send:
@@ -20,7 +26,11 @@ jobs:
         env:
           KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
         run: |
-          NEW=$(git diff --name-only --diff-filter=A "${{ github.event.before }}" "${{ github.sha }}" -- 'digest/issues/*.md' || true)
+          if [ -n "${{ github.event.inputs.issue }}" ]; then
+            NEW="digest/issues/${{ github.event.inputs.issue }}.md"
+          else
+            NEW=$(git diff --name-only --diff-filter=A "${{ github.event.before }}" "${{ github.sha }}" -- 'digest/issues/*.md' || true)
+          fi
           if [ -z "$NEW" ]; then echo "No new issue files."; exit 0; fi
           if [ -z "$KIT_API_KEY" ]; then echo "::warning::KIT_API_KEY secret is not set, so no email was sent."; fi
           for f in $NEW; do node site/send-email.mjs "$f"; done
