@@ -1,0 +1,24 @@
+**VERDICT: SKIP for now.** A small shop rarely needs it. The regular Claude app already handles most shop tasks.
+
+**WHAT IT IS:** Claude Code is a version of Claude that works directly inside your computer's files and programs. It was built mainly for writing software.
+
+**WHAT IT DOES FOR YOU:**
+- Builds or fixes a website or app
+- Writes small programs that do tasks for you, like renaming files or moving data between spreadsheets
+- Handles chores across many files at once
+
+**WHAT IT NEEDS:** Any paid Claude plan. Pro, the cheapest, costs $20 a month or $17 a month if you pay yearly. You also need some comfort with a computer, and setup takes a little technical effort.
+
+**WHAT IT TOUCHES:** Your files. It can also run commands on your computer, which means it can make changes there, not just read.
+
+**RISK:** Medium. It asks before making changes, but a wrong "yes" can change or delete files.
+
+**HOW TO USE IT:** You don't need to yet. Start with the normal Claude app or website for emails, product descriptions, pricing questions and spreadsheets.
+
+**ALREADY COVERED BY:** The regular Claude app (claude.ai), which is free to start.
+
+It's worth another look if you decide to build your own online store or automate a repetitive task. Tell me the task and I'll say what to use.
+
+Checked: 2026-11-27
+
+Sources: [Claude Code](https://claude.com/product/claude-code) · [Plans & pricing](https://claude.com/pricing)

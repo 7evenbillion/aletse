@@ -1,0 +1,21 @@
+VERDICT: SKIP for now. You only need Cursor if you write or edit code. You already have a coding assistant here.
+
+WHAT IT IS: A code editor (an app for writing software) with AI built in.
+
+WHAT IT DOES FOR YOU: You describe a change in plain words, and its AI writes or fixes the code across your project.
+
+WHAT IT NEEDS: A desktop install and an account. There's a free tier with limited use (unverified). Search results show paid plans from about $8 to $200 a month (unverified), and they say these now come bundled with X and Grok (unverified). That bundle surprised me, so check the pricing page before you pay.
+
+WHAT IT TOUCHES: Your project files, commands it runs on your computer, and the internet. Your code goes to AI servers.
+
+RISK: Low if you review its changes. Medium if you let it run commands without checking.
+
+HOW TO USE IT: 1) Download it from cursor.com. 2) Open a project folder. 3) Ask the AI chat for a change.
+
+ALREADY COVERED BY: Claude Code, the tool you're using now. It also reads, writes and runs code. Cursor mostly adds a visual editor where you click through files.
+
+If you tell me what you want to build, I'll tell you whether Cursor would actually help.
+
+Not checked live. Confirm prices and dates before you pay.
+
+Sources: [Cursor pricing](https://cursor.com/pricing) · [Cursor pricing docs](https://cursor.com/docs/account/pricing)

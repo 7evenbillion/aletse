@@ -1,0 +1,20 @@
+Use a marketplace first, then add your own shop once clothes are selling. You need two tools, and most of the AI writing work is free.
+
+**SHORTEST PATH**
+1. **Etsy**, if you make or upcycle clothes, or sell vintage. Buyers are already there. It costs $0.20 per listing, a 6.5% fee on each sale, and about 3% + $0.25 for payment processing. If you resell used clothes that aren't vintage, use Vinted or Depop instead.
+2. **Shopify Basic**, once you have steady sales and want your own brand. It's $39/month, or $29/month if you pay yearly, and most new stores pay $1/month for the first 3 months.
+3. **Your phone camera** for photos: shoot on a plain wall in daylight.
+
+**WHO DOES WHAT**
+- **Claude:** writes product descriptions, size charts, shop policies and replies to customers. Pick this one for the writing.
+- **ChatGPT:** good at the same writing, and stronger at cleaning up photos (backgrounds, lighting).
+- **Gemini:** useful if you already work in Google Sheets to track stock.
+
+**SKILLS OR ADD-ONS WORTH INSTALLING:** none. Basic AI chat covers everything above.
+
+**IGNORE:** building a custom website, "AI dropshipping" courses, paid ads before your first 20 sales, and apps that promise guaranteed income.
+
+Are you selling new, handmade or secondhand clothes? Tell me and I'll start by writing your first 5 listings.
+
+Checked: 2026-11-27
+Sources: [Shopify pricing](https://www.shopify.com/pricing) · [Etsy fees](https://www.etsy.com/legal/fees/)

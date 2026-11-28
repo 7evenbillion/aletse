@@ -1,0 +1,17 @@
+**Pick: Claude.**
+
+**Why:** For writing, working through long documents and coding, Claude usually gives the cleaner, more careful answer. Those are the jobs most people use an AI chat for.
+
+**When ChatGPT wins:** You want everything in one app, like making images, talking out loud with voice, and handling lots of everyday small tasks. ChatGPT does more of those things in one place.
+
+**Quick look at each:**
+- **Claude:** best for writing, editing, reading long files and coding. It is more limited on images and similar extras.
+- **ChatGPT:** an all-rounder with image creation, a strong voice mode and the most add-ons.
+
+**Cost:** both have a free plan. The main paid plan for each is about $20 a month (unverified). Try both for free on one real task from your week before you pay.
+
+To be fair, I'm Claude, so test them side by side rather than taking my word for it.
+
+Sources: [claude.com/pricing](https://claude.com/pricing), [openai.com/chatgpt/pricing](https://openai.com/chatgpt/pricing)
+
+Not checked live. Confirm prices and dates before you pay.

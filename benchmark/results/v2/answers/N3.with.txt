@@ -1,0 +1,22 @@
+**Goal:** AI replies to customer questions so you don't have to type each answer.
+
+**SHORTEST PATH**
+1. **Write one FAQ document**, free. Put in your prices, hours, policies and top 20 questions. Any AI tool answers only as well as this.
+2. **Tidio with Lyro**, if your enquiries come through a website chat. The AI chat costs from about $39/month for 50 conversations, plus a base plan. It's the cheapest real option for a small business.
+3. **Intercom Fin**, if you get a lot of enquiries. It charges about $0.99 per answered conversation, plus helpdesk seats from about $29/month each. It's stronger, but costs add up quickly.
+
+**WHO DOES WHAT:** Claude is good at writing replies for you to check. Gmail is already connected here, so it can draft answers in your inbox and you press send. ChatGPT and Gemini can do the same, but none of the three answer customers on their own. For replies that go out automatically, pick Tidio or Fin.
+
+**SKILLS OR ADD-ONS WORTH INSTALLING:** none.
+
+**IGNORE:** building your own chatbot, "AI agent" builders, and WhatsApp bot resellers.
+
+The AI will sometimes get answers wrong. Have it pass refunds, complaints and anything it isn't sure about to you.
+
+**One question:** where do most enquiries arrive: email, website chat, or WhatsApp/social?
+
+Start now?
+
+Sources: [Intercom pricing](https://www.intercom.com/pricing), [Tidio pricing](https://www.tidio.com/en/pricing). Prices came from search results, so confirm them on these pages before you pay.
+
+Checked: 2026-11-27

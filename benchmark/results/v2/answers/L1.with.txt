@@ -1,0 +1,19 @@
+**VERDICT: WAIT.** You don't need one yet. Start with an ordinary AI chat first.
+
+**WHAT IT IS:** An AI agent is an AI helper that can carry out a whole task for you, step by step. A normal AI chat only answers your questions.
+
+**WHAT IT DOES FOR YOU:**
+- A chat: "What should I write to the plumber?" It writes the message, and you send it.
+- An agent: "Book the plumber for Tuesday." It opens your email, finds a time, writes the message and sends it.
+- Agents save time on chores you repeat, but they need access to your accounts to do them.
+
+**HOW TO USE IT:**
+1. Get comfortable with a free AI chat first, such as Claude, ChatGPT or Gemini.
+2. Use it to write emails, explain letters or plan trips.
+3. Once that feels easy, ask your grandson to show you one agent doing one small, low-stakes task.
+
+**ALREADY COVERED BY:** A free AI chat covers most of what a beginner needs.
+
+**One safety rule:** Never give any AI your passwords, bank details or one-time codes. Before an agent sends, pays or deletes anything, it should ask you first.
+
+Do you want to try your first AI chat now? Tell me one small task, like a note to a friend, and I'll do it with you.

@@ -1,0 +1,17 @@
+**Pick: ChatGPT.**
+
+It's the better all-round default. It does writing, research, files, images and voice well, and has the largest set of add-ons and how-to guides.
+
+**Gemini wins if** you already use Gmail, Google Docs, Drive or an Android phone. It works inside those apps, and the paid plan includes 5 TB of Google storage.
+
+**Cost (US, monthly):**
+- **ChatGPT:** Free and Go ($8) may show ads. Plus ($20) has no ads. Pro tiers cost $100 to $500.
+- **Gemini:** Free. Google AI Pro is $19.99 and includes the 5 TB storage. Ultra starts at $99.99. US college students can get AI Pro free for a year if they sign up by Dec 31, 2026. It renews at $19.99 after that.
+
+At the $20 level the price is about the same. The real difference is the storage, and whether you live in Google's apps.
+
+**Try both free for a week before paying.** Give each one the same three tasks from your real work and keep the one you open without thinking.
+
+Sources: [ChatGPT pricing](https://chatgpt.com/pricing/) · [Google AI plans](https://gemini.google/subscriptions/)
+
+Checked: 2026-11-28

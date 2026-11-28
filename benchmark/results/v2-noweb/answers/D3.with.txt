@@ -1,0 +1,20 @@
+VERDICT: USE. It's Anthropic's own official collection of skills, and you already have several of them.
+
+WHAT IT IS: A public GitHub folder of ready-made "skills". A skill is a set of instructions, sometimes with small scripts, that teaches Claude one job.
+
+WHAT IT DOES FOR YOU:
+- Makes and edits Word, PDF, PowerPoint and Excel files.
+- Handles design and art tasks, and helps you build web pages.
+- Includes a "skill-creator" that helps you write your own skills.
+
+WHAT IT NEEDS: Claude Code, or a paid Claude plan (unverified). Free to download. In Claude Code, one command adds it.
+
+WHAT IT TOUCHES: Your files. Some skills run small scripts on your computer.
+
+RISK: Low. Anthropic publishes it. The repo itself says the skills are examples for learning and may not behave exactly like what ships in Claude (unverified).
+
+HOW TO USE IT: 1) In Claude Code, run `/plugin marketplace add anthropics/skills`. 2) Pick a skill to install. 3) Ask for the task, like "make me a slide deck."
+
+ALREADY COVERED BY: Your setup. The docx, pdf, pptx, xlsx, canvas-design and skill-creator skills from this collection are already installed here, so you don't need to add the repo.
+
+Not checked live. Confirm prices and dates before you pay.

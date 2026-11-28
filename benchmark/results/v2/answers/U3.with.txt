@@ -1,0 +1,19 @@
+**Ignore most of it.** About 15 notable AI releases shipped in November alone. Very few change anything for a normal user.
+
+**Safe to ignore:**
+
+1. **Small model upgrades.** A new ".1" or ".2" version every few weeks is not a reason to switch apps. Stay with the one you use until it stops doing your job.
+2. **Benchmark scores.** These are test results the makers report about their own models. Your own tasks are a better test.
+3. **"Fully autonomous agents"** (AI that works alone, with no checks, for hours). Most real business use is still AI working alongside a person, not replacing one.
+4. **Paid "prompt packs" and secret prompt courses.** Plain, clear instructions work just as well.
+5. **AI trading bots and "passive income with AI."** Skip these by default.
+6. **Weekly lists of 50 new tools.** Most of these tools are wrappers, meaning a new screen over the same few models.
+7. **Skills, add-ons or repos you can't read before installing.** Skip anything that asks for your passwords, keys or full access to your files.
+
+**Worth noticing:** only changes to the app you already use, such as new features, price changes or limits.
+
+Most of my search results were blogs and roundup sites, not the makers' own pages. So I have not confirmed which specific new models matter.
+
+Release list (a roundup site, not an official source): [ThursdAI, November 2026](https://thursdai.news/releases/2026-11)
+
+Checked: 2026-11-27

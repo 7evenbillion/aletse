@@ -1,0 +1,17 @@
+Three big new models came out this month: one each from OpenAI, Google and Anthropic. There are also two privacy and voice changes worth knowing about.
+
+1. **GPT-6.2 Astra and Sol (OpenAI, Nov 17).** Astra is the top model for hard work and Sol is the cheaper everyday one. They're in ChatGPT, Codex and the API. *For:* everyone. **USE**
+2. **Gemini 4 Neon (Google, Nov 18).** A fast, cheap top-tier model at $3 / $15 per million tokens (words in / out). It's in the Gemini app for Pro and Ultra subscribers. *For:* builders. **USE**
+3. **Claude Fable 5.2 and Mythos 5.2 (Anthropic, Nov 9).** Up to 30% faster than 5.1 and cheaper, at $8 / $40 per million tokens. *For:* everyone. **USE**
+4. **Gemini app privacy control (Nov 16).** You can now keep your chat history and still opt out of model training. *For:* everyone. **USE**: check your settings.
+5. **ChatGPT voice change.** The old Advanced and Standard voice modes go away on December 11. *For:* voice users. **WAIT**: just be aware.
+6. **ChatGPT Wallet (Nov 13).** ChatGPT can buy things for you. It's rolling out slowly, only to U.S. Pro subscribers. *For:* only them. **WAIT**: it's new and spends real money.
+7. **Matt Pocock's "skills" repo (a collection of coding add-ons).** It was reported trending on GitHub. *For:* developers only. Unconfirmed, because I only found it in an AI-written news summary. **WAIT**
+
+Ignore the rest.
+
+Want the full source list, or this same check every week?
+
+Sources: [openai.com/news](https://openai.com/news/product-releases/) · [Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)
+
+Checked: 2026-11-27

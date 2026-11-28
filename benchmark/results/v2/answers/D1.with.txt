@@ -1,0 +1,18 @@
+**VERDICT:** USE. It's the standard way AI apps connect to your other tools, so it's worth understanding.
+
+**WHAT IT IS:** MCP (Model Context Protocol) is an open standard, made by Anthropic, that lets an AI assistant plug into outside apps and data.
+
+**WHAT IT DOES FOR YOU:**
+- Lets Claude (and other AI apps) read and act in tools like Gmail, Google Drive, Slack or GitHub.
+- One plug works across many AI apps, so tool makers build it once.
+- Think of it as a USB port for AI.
+
+**HOW TO USE IT:** 1) Pick a tool you want the AI to reach. 2) Add its MCP server, meaning the small connector program for that tool, or turn on a built-in connector. 3) Ask the AI to use it.
+
+**ALREADY COVERED BY:** You already have some MCP connectors set up here, such as Gmail, Google Calendar and Google Drive.
+
+**One caution:** each connector gets whatever access you give it. Only add connectors from makers you trust, and give them as little access as the job needs.
+
+Source: https://modelcontextprotocol.io
+
+Want me to set it up?

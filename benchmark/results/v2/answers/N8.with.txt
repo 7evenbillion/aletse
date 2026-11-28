@@ -1,0 +1,24 @@
+You can start today for free. Pick one AI chat app, use it for one real task this week, and skip everything else for now.
+
+**SHORTEST PATH**
+1. **One chat app, free plan.** Try Claude (claude.ai) or ChatGPT (chatgpt.com). Both are free to start, with daily limits on how much you can use them.
+2. **One real task.** Use it on something from your own week, like an email, a hard letter, a recipe or a question you've been putting off.
+3. **Pay only if you keep hitting the limit.** The paid plan for either app is about $20 a month.
+
+**WHO DOES WHAT**
+- **Claude:** good at writing, careful reasoning and long documents.
+- **ChatGPT:** good all-rounder with the most features, like voice and images.
+- **Gemini:** best if you already live in Gmail and Google Docs.
+
+Any of the three will work, so just pick one. Don't run all three.
+
+**SKILLS OR ADD-ONS WORTH INSTALLING:** none yet.
+
+**IGNORE:** agents, add-ons that connect AI to other apps, coding tools, "AI income" courses and paid prompt packs.
+
+One safety rule: never type passwords, card numbers or ID numbers into a chat.
+
+Start now? Tell me one thing you'd like help with this week, and we'll do it together right here.
+
+Checked: 2026-11-27
+Sources: [Claude plans](https://claude.com/pricing) · [ChatGPT plans](https://chatgpt.com/pricing/)

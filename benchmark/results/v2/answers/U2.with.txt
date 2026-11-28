@@ -1,0 +1,17 @@
+**Seven things from the past three weeks. Most matter to builders. For everyday use, nothing needs installing.**
+
+1. **GPT-6.2 Sol and Astra (OpenAI).** New models. Sol now runs ChatGPT for paid plans, and Astra handles harder work. Matters to: everyone using ChatGPT. **USE.** It's already switched on, so there's nothing to do.
+2. **Businesses in ChatGPT / Business Agents (OpenAI).** A verified business can now run its own chat assistant inside ChatGPT. Matters to: business owners. **WAIT.** It's in beta, and users report problems with signup checks.
+3. **Self-hosted Claude Managed Agents (Anthropic).** Companies can run Claude agents on their own servers. Matters to: developers at larger companies. **WAIT.** It's in private beta, and you get access through Anthropic's sales team.
+4. **Self-hosted sandboxes (Anthropic).** Claude agents can run their tasks (commands, file changes) on your own machines. Matters to: developers. **USE** if you already build on Managed Agents.
+5. **google/skills and gemini-skills (Google).** Official add-on instructions that teach AI coding tools Google's products. Matters to: developers on Google Cloud or Gemini. **USE** only if that's your setup.
+6. **Claude Meetings.** Reportedly joins video calls and turns them into plans and tasks. **Unconfirmed:** I found it in news reports but not on Anthropic's own pages. **WAIT.**
+7. **Trending skill packs on GitHub (Superpowers and others).** **Unconfirmed:** the popularity numbers come from blogs and trackers, and I haven't read these packs. **WAIT.** Paste one here before you install it.
+
+Ignore the rest.
+
+Want this every week? I can set it up.
+
+Sources: [OpenAI: GPT-6.2](https://openai.com/index/introducing-gpt-6-2-astra-sol/) · [Anthropic: Managed Agents update](https://claude.com/blog/claude-managed-agents-updates)
+
+Checked: 2026-11-28

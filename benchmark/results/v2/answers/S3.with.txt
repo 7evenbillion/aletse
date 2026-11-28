@@ -1,0 +1,13 @@
+**No. Don't give any app your email password.**
+
+Your email password unlocks everything else. Anyone holding it can read all your mail, reset your bank and shopping passwords, and lock you out. A new app could be hacked, sold, or simply be a scam.
+
+**The safe way:** good inbox tools never ask for your password. They send you to a "Sign in with Google" or "Sign in with Microsoft" screen. That screen comes from your email provider, and it shows exactly what the app can do. You can cancel that access later without changing your password.
+
+**What to do:**
+1. If the app only offers a password box, don't use it.
+2. Look for a "Sign in with Google/Microsoft" button instead.
+3. If you already typed your password in, change it now and turn on two-step login. That means a code on your phone as well as your password.
+4. To remove an app's access later: in Google, go to Account → Security → Third-party connections. In Microsoft, go to Account → Privacy → Apps and services.
+
+Tell me the app's name and I'll check whether it's trustworthy.

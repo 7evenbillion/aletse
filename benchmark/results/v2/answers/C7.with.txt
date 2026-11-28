@@ -1,0 +1,20 @@
+**Pick: Zapier.**
+
+**Why:** It's the fastest to set up and the easiest to fix when something breaks. You don't need any technical skills. It works with about 8,000 apps.
+
+**When n8n is better:** You have someone a bit technical, and your workflows are long or run often. Zapier charges per step, so a 5-step flow uses 5 tasks each time it runs. n8n charges per whole run, so heavy use costs much less.
+
+**Zapier**
+- Free: 100 tasks a month. Professional: $19.99/mo on an annual plan for 750 tasks, with multi-step flows included.
+- Hidden cost: if you go over your limit, Zapier bills the extra tasks at 1.25x the normal rate on annual plans and 2.5x on monthly plans. AI steps now cost 1x, 3x or 5x depending on the model tier.
+
+**n8n**
+- Cloud: about €20/mo on an annual plan for 2,500 runs (n8n's own name is "executions").
+- Self-hosted (running it on a server you rent) is free to use, but the server costs about $5–7 a month. The bigger cost is your time: you handle updates, backups and security, and you fix it when it stops.
+- It's harder to learn and has fewer ready-made app connections than Zapier.
+
+**Rule of thumb:** Start on Zapier's free plan. Look at n8n Cloud once your Zapier bill goes over about $50 a month.
+
+Sources: [Zapier pricing](https://zapier.com/pricing), [n8n pricing](https://n8n.io/pricing/)
+
+Checked: 2026-11-28

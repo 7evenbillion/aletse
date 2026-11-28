@@ -1,0 +1,8 @@
+You don't need another tool or skill for this. I can analyse the spreadsheet here.
+
+I don't see a spreadsheet in this folder yet. Please send me:
+
+1. **The file.** An Excel (.xlsx) or CSV file works. Upload it here, or give me the file name if it's in your Google Drive.
+2. **Your main question.** For example: which products sell best, how sales change by month, who your top customers are, or where you're losing money. If you're not sure, say "just look," and I'll give you an overview first.
+
+Before you upload, remove any card numbers or passwords from the file.

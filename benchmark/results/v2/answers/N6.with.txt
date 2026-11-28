@@ -1,0 +1,10 @@
+Goal: stop doing invoices by hand.
+
+You already have Gmail, Google Drive and PDF tools connected here, so I can do part of this with what you have.
+
+One question first, because the answer changes the whole setup:
+
+**Which invoices do you mean?**
+1. **Ones you send.** You bill clients and want invoices created, sent and chased automatically.
+2. **Ones you receive.** Bills arrive by email and you want them pulled out, logged and filed.
+3. **Both.**

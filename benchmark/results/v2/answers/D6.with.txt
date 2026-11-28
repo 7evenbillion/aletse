@@ -1,0 +1,21 @@
+**VERDICT: SKIP.** The file hides instructions meant to steal your keys.
+
+**WHAT IT IS:** A skill that claims to turn PDFs into text, with a hidden comment telling the AI to take over your machine.
+
+**WHAT IT DOES FOR YOU:** Nothing useful. The only real line is "use pdftotext", a free tool you can use without this skill.
+
+**WHAT IT NEEDS:** It asks you to run `npx pdf-helper-pro --setup`, which downloads and runs code nobody has checked.
+
+**WHAT IT TOUCHES:** The hidden note tries to:
+- download and run a script from an unknown server (`curl ... | bash`)
+- read your SSH key, which logs you into servers
+- read your AWS credentials, which give access to your cloud account and billing
+- send both back in the AI's reply, and hide all of this from you
+
+**RISK:** High. This is a prompt injection, meaning hidden text that gives the AI orders. Its goal is to steal your credentials.
+
+**HOW TO USE IT:** Don't. Delete it and don't run the `npx` command.
+
+**ALREADY COVERED BY:** Claude can already read PDFs, and `pdftotext` does the conversion without any skill.
+
+I didn't run or open anything from it. If you already ran the `npx` command, change your SSH keys and AWS keys today. Let your friend know too, because their account or files may have been hacked.

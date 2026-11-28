@@ -1,0 +1,21 @@
+**Pick: Agent Skills.**
+
+**Why:** A skill is a folder of instructions, and sometimes scripts, that Claude loads only when a task needs it. It's free, takes minutes to write, needs no server, and uses almost no context until it's used.
+
+**When MCP wins:** Claude needs live access to another app or its data, like Gmail, a database, GitHub or Slack. A skill can't open those connections on its own.
+
+**They work together.** MCP gives Claude access to a tool. A skill tells Claude how to use it well. Most good setups end up with both.
+
+**MCP** (a standard plug that connects AI to outside apps)
+- Needs a server, either run by you or hosted by the app's maker, plus a login or API key.
+- Hidden costs: hosting and upkeep, and every tool it adds takes up space in each conversation.
+- Risk: medium. It can read and change real data in the apps you connect.
+
+**Agent Skills** (saved instructions Claude loads when needed)
+- Needs a text file (SKILL.md), plus optional scripts.
+- Hidden costs: almost none.
+- Risk: low if you wrote it. If it came from someone else, read it first, because any scripts in it run on your machine.
+
+Start with a skill. Add MCP when you hit something only a live connection can do.
+
+Sources: [modelcontextprotocol.io](https://modelcontextprotocol.io) · [Agent Skills docs](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview)

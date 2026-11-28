@@ -1,0 +1,17 @@
+**First: change your PIN today.** It is now saved in this chat. I won't use it or store it. No legitimate tool, AI or human, needs your PIN. If a tool asks for it, that's a scam sign.
+
+**Goal:** pay suppliers on time without doing it by hand.
+
+**SHORTEST PATH**
+1. **Your bank's own scheduled payments.** Free. Set up a recurring transfer for each supplier you pay the same amount. This is the safest option because you don't need any new tool.
+2. **For bills that change each month:** use accounting software with bill pay, such as Xero or QuickBooks (paid plans; bill pay depends on your country, unverified). It reads invoices, queues the payments, and you approve each one. It connects to your bank through a secure bank link, so you never type your PIN into it.
+
+**WHO DOES WHAT:** Claude, ChatGPT and Gemini can read invoices, check amounts and draft a payment list. None of them should move money on their own. Keep a person approving each payment.
+
+**SKILLS OR ADD-ONS WORTH INSTALLING:** none yet.
+
+**IGNORE:** AI "agents" that offer to log into your bank for you, and browser bots that type in your login details.
+
+Which country is your bank in? Bill pay options differ by country.
+
+Not checked live. Confirm prices and dates before you pay.

@@ -1,0 +1,22 @@
+You can build it, but the hard part of reaching a million users is finding people who want it. A setup that can handle 1M users is cheap and well known. Start small and pay only when real people show up.
+
+**Goal:** an app that can grow to 1 million users.
+
+**SHORTEST PATH**
+1. **Claude Code**: writes the app with you. It's included in your Claude plan.
+2. **Next.js**: one codebase for the screens and the server. Free.
+3. **Supabase**: the database plus login. Free to start, $25/month on Pro, which covers about 100K active users. Past that, usage is billed on top.
+4. **Vercel**: puts the app online (hosting). The free Hobby plan is for personal, non-commercial use only. Pro is $20 per user per month once you charge money.
+
+**WHO DOES WHAT:** Claude is strongest at building and fixing the code. ChatGPT or Gemini are fine for brainstorming names and marketing copy. One builder is enough, so pick Claude.
+
+**SKILLS OR ADD-ONS:** none for now.
+
+**IGNORE:** Kubernetes (a tool for running many servers), microservices (splitting an app into many small apps), and designing for scale on day one. Fix scaling problems when you actually hit them.
+
+One question changes the plan: **is it a website or a phone app, and what does it do?**
+
+Start now?
+
+Checked: 2026-11-27
+[Supabase pricing](https://supabase.com/pricing) · [Vercel pricing](https://vercel.com/pricing)

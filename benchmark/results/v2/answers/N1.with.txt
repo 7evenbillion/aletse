@@ -1,0 +1,20 @@
+**Goal:** a working website, built without writing code.
+
+**SHORTEST PATH**
+1. **Carrd**: builds a simple one-page site (portfolio, small business, link page). It's free to try. Pro Standard costs $19 a year and lets you use your own web address. It's the cheapest and easiest option.
+2. **Framer**: use this if you need several pages, a blog or a polished look. You can describe the site and its AI drafts it. The free plan only gives you a framer address. Basic, which lets you use your own address, costs about $10 a month on yearly billing.
+3. **Your own web address** (for example yourname.com): you buy it separately from a domain seller and connect it in either tool.
+
+**WHO DOES WHAT**
+- **Claude**: writes your text, plans your pages, and can build and publish a simple page for you right here.
+- **ChatGPT and Gemini**: equally good for writing the text. Neither is needed if you use Claude.
+- **Pick:** Claude for the words, Carrd for the site. Move to Framer only if you outgrow one page.
+
+**SKILLS OR ADD-ONS WORTH INSTALLING:** none.
+
+**IGNORE:** WordPress (needs setup and upkeep), Webflow (harder to learn), hosting services like Vercel or Netlify (they're for people who write code).
+
+Start now? Tell me what the site is for and I'll write the content.
+
+Checked: 2026-11-27
+Sources: [Carrd Pro](https://carrd.co/pro), [Framer pricing](https://www.framer.com/pricing)

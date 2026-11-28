@@ -1,0 +1,22 @@
+**VERDICT:** SKIP as an install. It's a set of example servers, and Claude Code already does most of what they do.
+
+**WHAT IT IS:** The official sample collection of MCP servers. MCP is a standard plug that lets an AI use outside tools.
+
+**WHAT IT DOES FOR YOU:** Each server gives an AI one skill:
+- Filesystem: read and write files in folders you pick
+- Git, Fetch (read web pages), Time
+- Memory (a simple knowledge store) and Sequential Thinking (step-by-step reasoning) (unverified)
+
+**WHAT IT NEEDS:** Free. Each server runs with one `npx` or `uvx` command added to your AI app's config file. No account is needed for the core ones.
+
+**WHAT IT TOUCHES:** Your files, your git repos and the internet, depending on which server you turn on.
+
+**RISK:** Low for the code itself, since the MCP project maintains it. The real risk is giving Filesystem access to too many folders.
+
+**HOW TO USE IT:** 1. Pick one server. 2. Add its line to your app's MCP config. 3. Restart the app.
+
+**ALREADY COVERED BY:** Claude Code, which already reads files, runs git and fetches web pages. It's more useful in Claude Desktop, which can't do those things on its own.
+
+The project says these are reference code for learning, not production-ready. Many older servers were moved to an archive repo, and there is now a separate official MCP Registry for finding servers (unverified).
+
+Not checked live: GitHub refused the page fetch and the GitHub CLI call needed approval I didn't have. Confirm the current server list before you rely on it.

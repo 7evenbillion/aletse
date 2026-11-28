@@ -1,0 +1,21 @@
+**Pick: Lovable.**
+
+**Why:** If you want a working website or web app without coding, Lovable gets you there faster. You describe it, it builds a clean front end, and logins and a database come built in.
+
+**When Replit wins:** You want real code control. That means a custom backend (the hidden server side of an app), bots, scripts, or languages beyond web apps, like Python.
+
+**Lovable**
+- Free: 5 credits a day, up to 30 a month. Only a lovable.app web address.
+- Pro: from $25/month for 100 credits, your own domain, and code download.
+- Hidden cost: big edits use up credits fast, and hosting uses separate Cloud credits.
+
+**Replit**
+- Free Starter: limited agent use and 1 published project.
+- Core: about $17–20/month and includes $20 of AI usage.
+- Hidden cost: the AI agent charges more for harder tasks. Heavy building and hosting can push you past what's included.
+
+**Shared catch:** Neither one is truly free once you build seriously. Expect to pay for extra credits.
+
+Sources: [Lovable pricing](https://lovable.dev/pricing) · [Replit pricing](https://replit.com/pricing)
+
+Checked: 2026-11-27

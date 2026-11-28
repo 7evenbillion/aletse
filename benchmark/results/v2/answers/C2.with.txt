@@ -1,0 +1,15 @@
+**Pick: Claude Code.**
+
+**Why:** It's better at handing off a whole task, like "build this feature" or "fix these failing tests", and letting it work through many steps on its own. It's included in Claude Pro at $20/month, the same limits cover your Claude chats, and it runs in your terminal, in VS Code or JetBrains, on the desktop and on the web.
+
+**When Cursor wins:** You want an editor first, with fast autocomplete as you type and side-by-side views of each change, and you mostly write the code yourself with AI helping.
+
+**Costs to know:**
+- **Claude Code:** Pro is $20/month. Max is $100 for 5x the usage, and Ultra is $200 with no 5-hour limit for verified accounts. Heavy daily use usually ends up on Max.
+- **Cursor:** The pricing page now shows Free, then Plus at $8, Premium at $30, Super at $100 and Ultra at $200. It's now sold as part of "The X Subscription" together with Grok and X. On Premium and above, outside models such as Claude are billed at API rates from prepaid credit, and the base tier doesn't include them at all. That makes the real cost harder to predict. This is a big recent change and Cursor's own pages disagree, so check the pricing page before you pay.
+
+**Ignore:** You don't need both. Claude Code also runs inside Cursor's terminal if you ever want the two together.
+
+Sources: [Claude pricing](https://claude.com/pricing) · [Cursor pricing](https://cursor.com/pricing)
+
+Checked: 2026-11-27

@@ -1,0 +1,17 @@
+**Pick: ChatGPT.**
+
+**Why:** It's the better all-rounder for most people. It does chat, voice, image making and web search all in one app, and it has a cheaper paid plan to start on.
+
+**When Claude wins:** Claude is the better pick if most of your work is writing, long documents or code. Its writing sounds more natural and it handles big files and careful reasoning well.
+
+**Costs, both checked today:**
+- **ChatGPT:** Free, Go about $8 a month, Plus $20 a month, Pro from $100 a month.
+- **Claude:** Free, Pro $20 a month ($17 a month if you pay yearly), Max $100 a month, Ultra $200 a month.
+
+**Easiest next step:** Both free plans are good. Give the same real task to each one for a week, then pay only for the one you kept going back to. At $20 a month they cost the same, so pick the one you like using.
+
+**Ignore:** speed rankings and leaderboards. They change every month and won't matter for everyday use.
+
+Sources: [ChatGPT pricing](https://chatgpt.com/pricing/), [Claude pricing](https://claude.com/pricing)
+
+Checked: 2026-11-27

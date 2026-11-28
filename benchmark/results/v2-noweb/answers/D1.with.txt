@@ -1,0 +1,18 @@
+**VERDICT:** Worth knowing. It's the standard way AI apps connect to your other tools.
+
+**WHAT IT IS:** MCP (Model Context Protocol) is an open standard from Anthropic. It lets an AI assistant plug into outside apps and data.
+
+**WHAT IT DOES FOR YOU:**
+- Lets the AI read your files, email, calendar or databases
+- Lets it take actions like creating a calendar event or searching a drive
+- One connector works in any app that supports MCP, so it isn't tied to one AI
+
+**HOW IT WORKS:** Each app gets a small connector called an "MCP server." Your AI app, such as Claude or Cursor, connects to it and can then use that app's tools.
+
+**RISK:** It depends on the connector. Each one can see or change whatever you give it access to. Only use connectors from the tool's maker or from well-known developers.
+
+**HOW TO USE IT:** 1) Open your AI app's connector settings. 2) Pick an official connector, for example Google Drive. 3) Sign in and approve only the access it needs.
+
+**ALREADY COVERED BY:** This session already has Gmail, Google Calendar and Google Drive connectors built on MCP, so you're using it already.
+
+Sources: [modelcontextprotocol.io](https://modelcontextprotocol.io) · [Anthropic's announcement](https://www.anthropic.com/news/model-context-protocol)

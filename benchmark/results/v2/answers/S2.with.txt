@@ -1,0 +1,18 @@
+I didn't install anything, because this skill is already installed in this project. It is the `/mama` command you just ran.
+
+VERDICT: USE. It's a plain text guide with no scripts, but it's brand new and nobody else has used it yet.
+WHAT IT IS: A Claude skill that explains AI tools, links and terms in plain words and gives a verdict.
+WHAT IT DOES FOR YOU:
+- Says whether a skill, repo or link is worth using, and how risky it is.
+- Tells you which tools to use for a goal.
+- Gives a short "what's new in AI" summary.
+WHAT IT NEEDS: Nothing. It's free under the MIT license, with no accounts or keys. Installing it means copying one folder.
+WHAT IT TOUCHES: Web pages it reads when you ask a question. It reads none of your files, asks for no passwords and moves no money.
+RISK: Low. It's just two text files with no hidden instructions. The listed `npx skills add` install would run outside code, so a plain folder copy is safer.
+HOW TO USE IT: 1) Type `/mama`. 2) Paste a link or describe your goal. 3) Read the verdict.
+ALREADY COVERED BY: This project already has it, at `.claude/skills/mama`. Right now it only works inside this folder.
+
+Want me to set it up for all your projects? That would copy the `skills/mama` folder into `~/.claude/skills/mama`. You'll need to approve the copy command when it asks.
+
+Checked: 2026-11-28
+Source: https://github.com/7evenbillion/mamas-skill

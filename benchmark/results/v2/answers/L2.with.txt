@@ -1,0 +1,17 @@
+**The line is who controls the flow.** In a workflow, your code decides the next step. In an agent, the model decides the next step at runtime, including which tool to call, in what order, and when it's done.
+
+**Workflow:** the paths are written in code ahead of time, and the LLM fills in steps within them.
+- Common patterns: prompt chaining, routing, parallel calls, orchestrator-workers with fixed fan-out, and an evaluator-optimizer loop with a fixed exit.
+- It's predictable, cheap, easy to test, and you can trace exactly what ran.
+- Use it when you can draw the flowchart before you run anything.
+
+**Agent:** an LLM calls tools in a loop, looks at what came back, and picks its next action until it decides to stop or hits a limit.
+- You give up predictability. In return it handles open-ended tasks where you can't know the number of steps or the path in advance.
+- Costs: errors compound across steps, latency and token use vary, and evals are harder.
+- Use it when you can't draw the flowchart, the model can check its own progress (tests pass, the page renders), and a wrong step costs little or can be undone.
+
+**Grey zone:** a router that picks one of several fixed branches is still a workflow. It becomes an agent once the model can loop, add steps on its own, or decide when to stop.
+
+**Practical rule:** start with a single call, then a workflow. Move to an agent only where fixed paths keep breaking. Most production systems are workflows with an agent loop inside one node, with tight limits on steps, tools and budget.
+
+Source: https://www.anthropic.com/engineering/building-effective-agents

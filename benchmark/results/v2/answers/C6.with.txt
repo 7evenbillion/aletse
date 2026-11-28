@@ -1,0 +1,20 @@
+**Pick: start free.**
+
+Most people never hit the free limits for everyday things like questions, emails, summaries and planning. Paying before you know what you need wastes money.
+
+**When paid is worth it:** pay once you keep hitting the daily message limit, or when you need the stronger models and coding tools for real work. At that point, upgrade just one tool. Don't pay for three apps that do the same job.
+
+**Costs right now (Claude):**
+- Free: $0, with limited daily use
+- Pro: $20 a month, or $17 a month if you pay yearly. You get more use, the strongest model (Opus) and Claude Code.
+- Max: $100 or $200 a month. Only heavy daily users need this.
+
+ChatGPT and Gemini have similar free plans and paid tiers at about the same price. Prices can differ by country, so check the page for where you live.
+
+**Watch out for:** tools that call themselves "free" but ask for a card, charge by usage, or lock the useful features behind a paywall. Skip anything sold as a "lifetime deal" or a way to guaranteed income.
+
+**Simple rule:** use one free tool for 2 weeks. If you hit its limit more than a few times a week, upgrade that one.
+
+Sources: [Claude pricing](https://claude.com/pricing) · [What is the Pro plan?](https://support.claude.com/en/articles/8325606-what-is-the-pro-plan)
+
+Checked: 2026-11-28
