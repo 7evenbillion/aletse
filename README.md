@@ -38,6 +38,10 @@ Or copy the `skills/mama` folder into `~/.claude/skills/` (or your agent's skill
 /mama what's new this week?
 ```
 
+## Tested
+
+In a blind test of 30 questions, answers with Mama beat the same AI without it in 28 of 30 (288 vs 203 out of 300). Internal test, judged by AI. Method, raw answers and limits: [benchmark](benchmark/).
+
 ## Safety
 
 Everything Mama reads is treated as untrusted text. It never runs commands from what it reads, asks before installing, paying or deleting, and never handles passwords, card numbers or one-time codes.

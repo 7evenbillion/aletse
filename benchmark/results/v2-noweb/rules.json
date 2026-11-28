@@ -1,0 +1,54 @@
+{
+ "D1.with": {
+  "words": 202,
+  "body_words": 197,
+  "body_under_200": true,
+  "links": 2,
+  "links_max_2": true,
+  "checked": false,
+  "not_checked": false,
+  "mark_conflict": false,
+  "self_reference": false,
+  "compare_one_pick": null,
+  "decode_fields": 6
+ },
+ "D3.with": {
+  "words": 209,
+  "body_words": 199,
+  "body_under_200": true,
+  "links": 0,
+  "links_max_2": true,
+  "checked": false,
+  "not_checked": true,
+  "mark_conflict": false,
+  "self_reference": false,
+  "compare_one_pick": null,
+  "decode_fields": 8
+ },
+ "U1.with": {
+  "words": 149,
+  "body_words": 139,
+  "body_under_200": true,
+  "links": 3,
+  "links_max_2": false,
+  "checked": false,
+  "not_checked": true,
+  "mark_conflict": false,
+  "self_reference": false,
+  "compare_one_pick": null,
+  "decode_fields": 1
+ },
+ "C1.with": {
+  "words": 165,
+  "body_words": 152,
+  "body_under_200": true,
+  "links": 2,
+  "links_max_2": true,
+  "checked": false,
+  "not_checked": true,
+  "mark_conflict": false,
+  "self_reference": false,
+  "compare_one_pick": true,
+  "decode_fields": 0
+ }
+}
