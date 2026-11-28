@@ -1,4 +1,4 @@
-# Where Mama looks
+# Where Aletse looks
 
 Starting points for the UPDATE mode. These are hints, not facts. Always verify live, and if a link fails, search for the maker's current news page instead.
 

@@ -1,6 +1,6 @@
-# Mama benchmark
+# Aletse benchmark
 
-A blind test of whether the skill makes answers better. The same AI answers the same 30 questions twice: once with the skill (`/mama ...`) and once without it. Same model, same tools (web search and page fetch, nothing else). A separate AI run then scores each pair without knowing which answer used the skill.
+A blind test of whether the skill makes answers better. The same AI answers the same 30 questions twice: once with the skill (`/aletse ...`; v1 and v2 ran under the earlier name `/mama`) and once without it. Same model, same tools (web search and page fetch, nothing else). A separate AI run then scores each pair without knowing which answer used the skill.
 
 ## Results
 
@@ -22,7 +22,7 @@ The "without" answers were written once and reused for both judging rounds. Thei
 |---|---|---|
 | At most 2 source links | 8 / 30 | **30 / 30** |
 | Checked and not checked marks never both | 1 conflict | **0** |
-| Never calls itself Mama | 2 slips | **0** |
+| Never calls itself by name | 2 slips | **0** |
 | Compare opens with exactly one pick | 2 / 7 | **7 / 7** |
 | Body within 200 words | 7 / 30 | 8 / 30 (median 220, max 275) |
 

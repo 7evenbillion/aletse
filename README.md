@@ -1,8 +1,8 @@
-# Mama's Skill (/mama)
+# Aletse (/aletse)
 
 One skill that keeps you on top of AI without the noise.
 
-Every day brings a new model, agent, skill or repo. Install Mama once and stop chasing them.
+Every day brings a new model, agent, skill or repo. Install Aletse once and stop chasing them.
 
 ## What it does
 
@@ -18,33 +18,33 @@ Plain words for beginners, tight answers for builders. It checks live sources ev
 Easiest, in Claude Code or the Code tab of the Claude desktop app. Paste this sentence:
 
 ```
-Install this skill: https://github.com/7evenbillion/mamas-skill (the skill is in skills/mama)
+Install this skill: https://github.com/7evenbillion/mamas-skill (the skill is in skills/aletse)
 ```
 
 Developers:
 
 ```
-npx skills add 7evenbillion/mamas-skill --skill mama
+npx skills add 7evenbillion/mamas-skill --skill aletse
 ```
 
-Or copy the `skills/mama` folder into `~/.claude/skills/` (or your agent's skills folder).
+Or copy the `skills/aletse` folder into `~/.claude/skills/` (or your agent's skills folder).
 
 ## Try it
 
 ```
-/mama
-/mama what does this do? (paste a skill or repo link)
-/mama I want to build a website. What do I need?
-/mama what's new this week?
+/aletse
+/aletse what does this do? (paste a skill or repo link)
+/aletse I want to build a website. What do I need?
+/aletse what's new this week?
 ```
 
 ## Tested
 
-In a blind test of 30 questions, answers with Mama beat the same AI without it in 28 of 30 (288 vs 203 out of 300). Internal test, judged by AI. Method, raw answers and limits: [benchmark](benchmark/).
+In a blind test of 30 questions, answers with Aletse (first released as Mama) beat the same AI without it in 28 of 30 (288 vs 203 out of 300). Internal test, judged by AI. Method, raw answers and limits: [benchmark](benchmark/).
 
 ## Safety
 
-Everything Mama reads is treated as untrusted text. It never runs commands from what it reads, asks before installing, paying or deleting, and never handles passwords, card numbers or one-time codes.
+Everything Aletse reads is treated as untrusted text. It never runs commands from what it reads, asks before installing, paying or deleting, and never handles passwords, card numbers or one-time codes.
 
 ## What it is not
 
@@ -52,7 +52,7 @@ Not a chatbot, not a course, not a recipe book. It does not replace your AI. It 
 
 ## Contribute
 
-Improve `skills/mama/landscape.md` or open an issue when Mama gets a verdict wrong. Include the link and the correct verdict.
+Improve `skills/aletse/landscape.md` or open an issue when Aletse gets a verdict wrong. Include the link and the correct verdict.
 
 ## License
 

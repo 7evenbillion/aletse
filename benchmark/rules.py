@@ -19,7 +19,7 @@ def check(t, mode):
         checked='Checked:' in t,
         not_checked='Not checked live' in t or 'From memory' in t,
         mark_conflict=('Checked:' in t) and ('Not checked live' in t or 'From memory' in t),
-        self_reference=bool(re.search(r'\bMama\b', t)),
+        self_reference=bool(re.search(r'\b(Mama|Aletse)\b', t)),
         compare_one_pick=(not re.search(r'\b(if|unless|depends)\b', first, re.I)) if mode == 'compare' else None,
         decode_fields=sum(h in t.upper() for h in HEAD),
     )
