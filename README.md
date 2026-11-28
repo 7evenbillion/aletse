@@ -38,6 +38,10 @@ Or copy the `skills/aletse` folder into `~/.claude/skills/` (or your agent's ski
 /aletse what's new this week?
 ```
 
+## Aletse Weekly
+
+Every Monday, Aletse writes a short digest: what's new in AI, a verdict on each, and what you can safely ignore. Read it and sign up at [aletse.pages.dev](https://aletse.pages.dev). Each issue is researched from official sources and approved by a human before it goes out. How it is made: `digest/PROMPT.md`.
+
 ## Tested
 
 In a blind test of 30 questions, answers with Aletse (first released as Mama) beat the same AI without it in 28 of 30 (288 vs 203 out of 300). Internal test, judged by AI. Method, raw answers and limits: [benchmark](benchmark/).

@@ -1,0 +1,26 @@
+name: Send Aletse Weekly
+
+# Runs when an approved issue (a merged pull request) lands on main.
+on:
+  push:
+    branches: [main]
+    paths: ['digest/issues/*.md']
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Send each new issue
+        env:
+          KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
+        run: |
+          NEW=$(git diff --name-only --diff-filter=A "${{ github.event.before }}" "${{ github.sha }}" -- 'digest/issues/*.md' || true)
+          if [ -z "$NEW" ]; then echo "No new issue files."; exit 0; fi
+          if [ -z "$KIT_API_KEY" ]; then echo "::warning::KIT_API_KEY secret is not set, so no email was sent."; fi
+          for f in $NEW; do node site/send-email.mjs "$f"; done
