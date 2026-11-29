@@ -1,0 +1,12 @@
+name: Idea
+description: Something Aletse should do or judge
+title: "Idea: "
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What should Aletse do, and who would it help?
+    validations:
+      required: true

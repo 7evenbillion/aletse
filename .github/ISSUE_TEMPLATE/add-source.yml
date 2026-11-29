@@ -1,0 +1,35 @@
+name: Suggest a source
+description: A lab, site or community Aletse should check every week
+title: "Source: "
+labels: ["sources"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Source name
+      placeholder: e.g. a lab's news page, a subreddit, a newsletter
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link
+    validations:
+      required: true
+  - type: dropdown
+    id: layer
+    attributes:
+      label: Which layer does it belong to?
+      options:
+        - "1: What people are talking about"
+        - "2: Big labs"
+        - "3: Labs outside the usual three"
+        - "4: AI that does work (agents, automation, creative, coding)"
+        - "5: AI in real sectors"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
+      description: What would Aletse miss without it?

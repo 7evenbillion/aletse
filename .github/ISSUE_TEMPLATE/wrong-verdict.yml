@@ -1,0 +1,34 @@
+name: Wrong verdict
+description: Aletse got a verdict, fact or recommendation wrong
+title: "Wrong verdict: "
+labels: ["wrong verdict"]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you. Wrong verdicts are the fastest way Aletse gets better.
+  - type: textarea
+    id: asked
+    attributes:
+      label: What you asked
+      description: Paste your exact message to Aletse, including any link.
+    validations:
+      required: true
+  - type: textarea
+    id: got
+    attributes:
+      label: What Aletse answered
+      description: Paste the answer, or the part that was wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What it should have said
+      description: The verdict or fact you expected, and a source if you have one.
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Which AI tool were you using?
+      placeholder: Claude Code, Cursor, Codex, other

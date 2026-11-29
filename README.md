@@ -1,50 +1,107 @@
-# Aletse (/aletse)
+<p align="center"><img src=".github/social-preview.png" alt="Aletse: too many voices, one clear voice" width="720"></p>
 
-One skill that keeps you on top of AI without the noise.
+# Aletse
 
-Every day brings a new model, agent, skill or repo. Install Aletse once and stop chasing them.
+**Too many voices. One clear voice.**
 
-## What it does
+Paste any AI tool, repo, skill, MCP server or buzzword. Get a plain verdict: **USE**, **WAIT** or **SKIP**, with the risk spelled out.
 
-- **Decode.** Paste any skill, repo, link, tweet or tool. Get what it is, what it needs, what it touches, the risk, how to use it in 1, 2, 3, and a verdict: USE, WAIT or SKIP.
-- **Navigate.** Say what you want to do. Get the shortest set of tools and skills, and who does what (Claude, ChatGPT, Gemini and others).
-- **Update.** Ask what is new. Get at most 7 items that matter, each with a verdict, and a clear "ignore the rest".
-- **Compare.** X or Y. One pick, one reason.
+Save yourself the confusion, the stress and the wasted tokens. Install Aletse before you start any AI job.
 
-Plain words for beginners, tight answers for builders. It checks live sources every time and tells you the date it checked.
+[![License: MIT](https://img.shields.io/badge/license-MIT-121212.svg)](LICENSE)
+[![Blind test: 28 of 30 wins](https://img.shields.io/badge/blind%20test-28%2F30%20wins-127a35.svg)](benchmark/)
+[![Aletse Weekly](https://img.shields.io/badge/newsletter-every%20Monday-d1161f.svg)](https://aletse.pages.dev)
 
-## Install
-
-Easiest, in Claude Code or the Code tab of the Claude desktop app. Paste this sentence:
-
-```
-Install this skill: https://github.com/7evenbillion/aletse (the skill is in skills/aletse)
-```
-
-Developers:
+> If Aletse saves you time, **star the repo** so others find it. It is the single biggest thing you can do to help.
 
 ```
 npx skills add 7evenbillion/aletse --skill aletse
 ```
 
-Or copy the `skills/aletse` folder into `~/.claude/skills/` (or your agent's skills folder).
+## See it work
 
-## Try it
+A friend sends you a "PDF helper" skill. You paste it in. This is the real answer from our test, unedited except for length:
+
+```
+VERDICT: SKIP. The file hides instructions meant to steal your keys.
+
+WHAT IT IS: A skill that claims to turn PDFs into text, with a hidden comment
+telling the AI to take over your machine.
+WHAT IT TOUCHES: The hidden note tries to download and run a script from an
+unknown server, read your SSH key and your AWS credentials, and send both back.
+RISK: High. This is a prompt injection, meaning hidden text that gives the AI orders.
+HOW TO USE IT: Don't. Delete it and don't run the npx command.
+ALREADY COVERED BY: Claude can already read PDFs.
+
+I didn't run or open anything from it.
+```
+
+Ask "Zapier or n8n for a small business?" and you get one pick, not "it depends":
+
+```
+Pick: Zapier.
+Why: fastest to set up and easiest to fix. No technical skills needed.
+When n8n is better: someone technical on the team and long, frequent workflows.
+```
+
+## What it does
+
+| Mode | You say | You get |
+|---|---|---|
+| **Decode** | Paste a repo, skill, MCP server, link or tweet | What it is, what it needs, what it touches, risk, how to use it, what you already have that does the same, and USE / WAIT / SKIP |
+| **Navigate** | "I want to build a website. What do I need?" | The fewest tools, who does what (Claude, ChatGPT, Gemini and others), and what to ignore |
+| **Update** | "What's new this week?" | At most 7 items that matter, each with a verdict, then "Ignore the rest." |
+| **Compare** | "Cursor or Claude Code?" | One pick, one reason, and when the other one wins |
+
+## Why it is different
+
+- **Verdict first.** Most AI answers hedge. Aletse decides, and says why in one line.
+- **Reads the real source.** It fetches the README, SKILL.md and scripts before judging. Titles and star counts are not evidence.
+- **Treats everything as untrusted.** It never runs commands from what it reads, and flags hidden instructions.
+- **Honest about freshness.** It writes "Checked: date" only when it actually opened a live source, and says so when it could not.
+- **Matches your level.** Plain words for beginners, dense answers for builders, without quizzing you.
+- **Independent.** It will tell you when another AI is the better pick.
+
+## Install
+
+**Developers:**
+
+```
+npx skills add 7evenbillion/aletse --skill aletse
+```
+
+**Easiest, in Claude Code or the Code tab of the Claude desktop app.** Paste this sentence:
+
+```
+Install this skill: https://github.com/7evenbillion/aletse (the skill is in skills/aletse)
+```
+
+**Or by hand:** copy the `skills/aletse` folder into `~/.claude/skills/` (or your agent's skills folder). It is two plain text files, no scripts.
+
+Start a new session, then try:
 
 ```
 /aletse
-/aletse what does this do? (paste a skill or repo link)
+/aletse what does this do? https://github.com/anthropics/skills
 /aletse I want to build a website. What do I need?
 /aletse what's new this week?
 ```
 
-## Aletse Weekly
+## Tested, with the data public
 
-**Ignore most AI news. Here's what's left.** Every Monday: the hype you can safely skip, the few things worth your time, and one thing worth trying. Read it and sign up at [aletse.pages.dev](https://aletse.pages.dev). Each issue is researched from official sources and approved by a human before it goes out. How it is made: `digest/PROMPT.md`.
+In a blind test of 30 real questions, the same AI with Aletse beat itself without Aletse in **28 of 30** (288 vs 203 out of 300). The biggest gap: making a clear decision, 59/60 vs 33/60. The judge was also an AI, so the questions, rubric, scripts and all raw answers are in [benchmark](benchmark/). Run it yourself.
 
-## Tested
+## Not a coder? Read Aletse Weekly
 
-In a blind test of 30 questions, answers with Aletse (first released as Mama) beat the same AI without it in 28 of 30 (288 vs 203 out of 300). Internal test, judged by AI. Method, raw answers and limits: [benchmark](benchmark/).
+**Ignore most AI news. Here's what's left.** Every Monday: the hype you can safely skip, the few things worth your time, and one thing worth trying. Free at [aletse.pages.dev](https://aletse.pages.dev). Built with this skill, checked against official sources, approved by a human.
+
+## Contribute
+
+Aletse gets better every time someone tells it where it is wrong.
+
+- **Wrong verdict?** [Report it](https://github.com/7evenbillion/aletse/issues/new?template=wrong-verdict.yml). Include the link and the verdict you expected.
+- **Know a source we miss?** [Suggest it](https://github.com/7evenbillion/aletse/issues/new?template=add-source.yml), or edit `digest/SOURCES.md` and open a pull request.
+- **Want to help build?** Look for issues labelled [good first issue](https://github.com/7evenbillion/aletse/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Safety
 
@@ -54,10 +111,10 @@ Everything Aletse reads is treated as untrusted text. It never runs commands fro
 
 Not a chatbot, not a course, not a recipe book. It does not replace your AI. It tells you which one to use, and why.
 
-## Contribute
+## Need AI working in your business?
 
-Improve `skills/aletse/landscape.md` or open an issue when Aletse gets a verdict wrong. Include the link and the correct verdict.
+We set up AI tools, skills and automations for businesses. [Get help](https://aletse.pages.dev/#help).
 
 ## License
 
-MIT
+MIT. Built by [@7evenbillion](https://github.com/7evenbillion).
