@@ -1,12 +1,12 @@
-<p align="center"><img src=".github/social-preview.png" alt="Aletse: too many voices, one clear voice" width="720"></p>
+<p align="center"><img src=".github/social-preview.png" alt="Aletse: read it before your agent runs it" width="720"></p>
 
 # Aletse
 
-**Too many voices. One clear voice.**
+## Read it before your agent runs it.
 
-Paste any AI tool, repo, skill, MCP server or buzzword. Get a plain verdict: **USE**, **WAIT** or **SKIP**, with the risk spelled out.
+Paste any repo, skill, MCP server or AI tool. Aletse reads the real source and tells you what it touches, the risk, and whether to **use it**, **wait**, or **skip it**.
 
-Save yourself the confusion, the stress and the wasted tokens. Install Aletse before you start any AI job.
+New AI tools ship every day, and your agent will run whatever you point it at. Aletse is the check you do first.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-121212.svg)](LICENSE)
 [![Blind test: 28 of 30 wins](https://img.shields.io/badge/blind%20test-28%2F30%20wins-127a35.svg)](benchmark/)

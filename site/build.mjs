@@ -264,8 +264,8 @@ function skillHelpScreen() {
   const em = config.helpEmail ? `<a class="btn btn-mail" href="${esc(mailLink())}">${I.mail} Send an email ${I.arrow}</a>` : ''
   return `<section class="screen" id="help">
 <div class="skill" id="skill"><span class="kicker b-green">${I.code} Free and open source</span>
-<h2>Use Aletse yourself</h2>
-<p>A free skill for AI assistants like Claude Code. Paste any AI tool, link or buzzword and get a plain verdict: use, wait or skip. In a blind test of 30 questions it beat the same AI without it 28 times.</p>
+<h2>Read it before your agent runs it.</h2>
+<p>Aletse is a free skill for Claude Code. Paste any repo, skill, MCP server or AI tool and it reads the real source, then tells you what it touches, the risk, and whether to use it, wait, or skip it. In a blind test of 30 questions it beat the same AI without it 28 times.</p>
 <div class="cmd">${I.code}<span>${SKILL_CMD}</span></div>
 <a class="btn b-green" href="${esc(config.repoUrl)}" rel="noopener">Use it ${I.arrow}</a></div>
 ${wa || em ? `<div class="help"><span class="kicker b-red">Get help</span><h2>${HELP_TITLE}</h2><p>${HELP_TEXT}</p><p class="note">${HELP_NOTE}</p><div class="actions">${wa}${em}</div></div>` : ''}
@@ -317,8 +317,8 @@ ${head(GREEN, 'Worth your time', `${plural(p.worth.length, 'development', 'devel
 ${t ? head(PURPLE, 'Try this', 'A practical action you can do this week.') + tryHtml : ''}
 <div style="margin:28px 0 0;padding:18px;border:2px solid ${GREEN};border-radius:12px">
 <span style="background:${GREEN};color:#fff;padding:4px 8px;border-radius:5px;font:800 11px Arial;letter-spacing:.14em">FREE AND OPEN SOURCE</span>
-<p style="margin:12px 0 6px;font:800 22px Georgia,serif">Use Aletse yourself</p>
-<p style="margin:0 0 10px">Paste any AI tool, link or buzzword into your AI assistant and get a plain verdict: use, wait or skip. In a blind test it beat the same AI without it 28 times out of 30.</p>
+<p style="margin:12px 0 6px;font:800 22px Georgia,serif">Read it before your agent runs it.</p>
+<p style="margin:0 0 10px">Aletse is a free skill for Claude Code. Paste any repo, skill or AI tool and it tells you what it touches, the risk, and whether to use it, wait, or skip it. In a blind test it beat the same AI without it 28 times out of 30.</p>
 <p style="margin:0 0 10px;font-family:monospace;font-size:13px;background:#fbf8f3;padding:10px;border-radius:8px">${SKILL_CMD}</p>
 <a href="${config.repoUrl}" style="display:inline-block;background:${GREEN};color:#fff;padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none">Use it</a></div>
 ${help}
