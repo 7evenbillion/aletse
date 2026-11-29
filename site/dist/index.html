@@ -3,75 +3,117 @@
 <title>Aletse Weekly: Ignore most AI news. Here's what's left.</title><meta name="description" content="Every Monday: the hype you can safely skip, the few things worth your time, and one thing worth trying.">
 <link rel="canonical" href="https://aletse.pages.dev/"><link rel="alternate" type="application/rss+xml" title="Aletse Weekly" href="/feed.xml">
 <meta property="og:title" content="Aletse Weekly: Ignore most AI news. Here's what's left."><meta property="og:description" content="Every Monday: the hype you can safely skip, the few things worth your time, and one thing worth trying."><meta property="og:url" content="https://aletse.pages.dev/"><meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234b2fd0'/%3E%3Ctext x='16' y='23' font-family='system-ui' font-size='20' font-weight='800' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<meta name="twitter:card" content="summary"><meta name="theme-color" content="#fbf8f3">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,700;0,8..60,800;1,8..60,700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23d1161f'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='21' font-weight='800' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
 <style>
-:root{--bg:#f8f7f4;--ink:#16141f;--muted:#5d5a6b;--line:#e2dfe8;--card:#ffffff;--accent:#4b2fd0;--accent-soft:#efecfd;--accent-ink:#ffffff;--deep:#16141f;--deep-ink:#f4f2ff}
-@media (prefers-color-scheme:dark){:root{--bg:#111018;--ink:#f1eff8;--muted:#a7a3b8;--line:#2a2737;--card:#1a1824;--accent:#a596ff;--accent-soft:#25203f;--accent-ink:#130f2a;--deep:#231d45;--deep-ink:#f4f2ff}}
-*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink)}
-body{font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
-.wrap{max-width:680px;margin:0 auto;padding:0 16px}
-header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
-.brand{font-weight:800;text-decoration:none;letter-spacing:-.01em;white-space:nowrap}.brand span{color:var(--accent)}
-nav{display:flex;gap:14px;align-items:center;font-size:15px}nav a{color:var(--muted);text-decoration:none}nav a.cta{color:var(--accent);font-weight:700}
-.hero{padding:44px 0 28px}.hero h1{font-size:clamp(32px,7vw,52px);line-height:1.04;letter-spacing:-.03em;margin:0 0 14px}
-.hero h1 em{font-style:normal;color:var(--accent)}
-.hero p{color:var(--muted);margin:0;font-size:18px}
-.sub{display:flex;gap:8px;margin:22px 0 6px;flex-wrap:wrap}
-.sub input{flex:1 1 220px;min-width:0;padding:13px 14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;font:inherit}
-.btn,.sub button{padding:13px 18px;border:0;border-radius:10px;background:var(--accent);color:var(--accent-ink);font:inherit;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
-.fine{font-size:14px;color:var(--muted)}
-article{padding:4px 0 8px}article .meta{color:var(--muted);font-size:15px;margin:0 0 6px}
-article h1{font-size:clamp(26px,5vw,32px);line-height:1.15;letter-spacing:-.02em;margin:0 0 24px}
-.sec{margin:0 0 28px}
-.sec-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 10px}
-.sec-head h2{margin:0;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
-.sec-head span{color:var(--muted);font-size:15px}
-.sec-skip{padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
-.sec-skip .sec-head h2{color:var(--muted)}
-.sec-skip ul{margin:0;padding-left:18px;font-size:16px}.sec-skip li{margin:0 0 6px}.sec-skip li:last-child{margin:0}
-.sec-worth .sec-head{padding-top:8px}.sec-worth .sec-head h2{color:var(--accent);font-size:15px}
-.sec-worth h3{font-size:21px;line-height:1.25;margin:22px 0 6px;letter-spacing:-.01em}
-.sec-worth p{margin:0 0 10px}
-.sec-try{padding:18px;border-radius:12px;background:var(--accent-soft);border-left:4px solid var(--accent)}
-.sec-try .sec-head h2{color:var(--accent)}.sec-try p{margin:0}
-.chip{display:inline-block;padding:1px 8px;border-radius:999px;font-size:13px;font-weight:800;letter-spacing:.06em;vertical-align:1px}
-.chip-use{background:var(--accent);color:var(--accent-ink)}
-.chip-wait{border:1.5px solid var(--accent);color:var(--accent)}
-.chip-skip{border:1.5px solid var(--muted);color:var(--muted)}
-.box{margin:32px 0;padding:22px;border-radius:14px}
-.box h2{margin:0 0 8px;font-size:22px;line-height:1.2;letter-spacing:-.01em}.box p{margin:0 0 14px}
-.skill{border:2px solid var(--accent);background:var(--card)}
-.skill .kicker,.help .kicker{display:block;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin:0 0 6px}
-.skill .kicker{color:var(--accent)}
-.skill code{display:block;margin:0 0 12px;padding:12px;border:1px solid var(--line);border-radius:10px;white-space:normal;word-break:break-word;font-size:14px;background:var(--bg)}
-.skill a{font-weight:700}
-.help{background:var(--deep);color:var(--deep-ink)}.help .kicker{color:#b9adff}
-.help .actions{display:flex;gap:10px;flex-wrap:wrap}
-.help .btn{flex:1 1 200px}.help .btn.alt{background:transparent;color:var(--deep-ink);border:1.5px solid rgba(255,255,255,.45)}
-.archive{list-style:none;padding:0;margin:0}.archive li{padding:14px 0;border-top:1px solid var(--line)}
-.archive a{font-weight:700;text-decoration:none}.archive span{display:block;color:var(--muted);font-size:15px}
-footer{padding:24px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+:root{--bg:#fbf8f3;--paper:#ffffff;--ink:#121212;--muted:#5f5b55;--line:#e7e0d5;
+--red:#d1161f;--red-soft:#fdecec;--green:#127a35;--green-soft:#e8f5ec;--purple:#5b21b6;--purple-soft:#f1ebfb;--dark:#141414;
+--serif:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}svg{width:1em;height:1em;flex:none}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0 14px;border-bottom:1px solid var(--line)}
+.mark{text-decoration:none;display:inline-flex;flex-direction:column;line-height:1}
+.mark b{font:800 34px/1 var(--serif);letter-spacing:-.03em}
+.mark i{font:600 11px/1 var(--sans);font-style:normal;letter-spacing:.42em;margin-top:5px;padding-left:2px}
+.top nav{display:flex;gap:18px;font-size:15px;font-weight:600}.top nav a{text-decoration:none;color:var(--muted)}.top nav a.hot{color:var(--red)}
+.screen{padding:40px 0 44px;scroll-margin-top:0}
+@media (max-width:720px){.screen{min-height:100svh;padding-top:28px}}
+h1,h2,h3{font-family:var(--serif);letter-spacing:-.02em;margin:0}
+.hero h1{font-size:clamp(40px,10.6vw,74px);line-height:1;font-weight:800}
+.hero h1 span{display:inline-block;margin-top:12px;background:var(--red);color:#fff;font-style:italic;font-weight:700;padding:4px 14px 8px;border-radius:6px;line-height:1.05;white-space:nowrap;font-size:.92em}
+.promise{margin:22px 0 0;padding-left:14px;border-left:3px solid var(--red);font-size:18px;line-height:1.5}
+.join{display:flex;margin:26px 0 8px;border:1.5px solid var(--ink);border-radius:10px;overflow:hidden;background:var(--paper)}
+.join label{display:flex;align-items:center;padding-left:14px;color:var(--muted)}
+.join input{flex:1;min-width:0;border:0;padding:15px 12px;font:inherit;background:transparent;color:var(--ink);outline:none}
+.join button{border:0;background:var(--red);color:#fff;font:700 16px var(--sans);padding:0 18px;display:flex;align-items:center;gap:8px;cursor:pointer;white-space:nowrap}
+@media (max-width:480px){.join{flex-direction:column;border:0;background:transparent;gap:8px;overflow:visible}.join label{display:none}.join input{border:1.5px solid var(--ink);border-radius:10px;background:var(--paper);padding:15px 14px}.join button{justify-content:center;padding:15px;border-radius:10px}}
+.fine{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);text-align:center;margin:8px 0 0}
+.filter{margin-top:34px}
+.filter-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:10px;border-bottom:2px solid var(--ink)}
+.filter-head b{font-size:13px;letter-spacing:.18em;text-transform:uppercase}
+.pill{font:700 13px var(--sans);background:var(--red);color:#fff;padding:5px 10px;border-radius:6px;letter-spacing:.04em}
+.row{display:flex;align-items:center;gap:16px;padding:16px 2px;border-bottom:1px solid var(--line);text-decoration:none}
+.dot{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:22px;flex:none}
+.row div{flex:1}.row strong{display:block;font-size:15px;letter-spacing:.08em;text-transform:uppercase}.row span{color:var(--muted);font-size:15px;line-height:1.35}
+.row .dot{color:#fff;font-size:22px}.row>span:last-child{font-size:22px}
+.c-red{color:var(--red)}.c-green{color:var(--green)}.c-purple{color:var(--purple)}
+.b-red{background:var(--red)}.b-green{background:var(--green)}.b-purple{background:var(--purple)}
+.btn{display:flex;justify-content:center;align-items:center;gap:10px;width:100%;padding:16px 20px;border-radius:12px;border:0;font:700 17px var(--sans);text-decoration:none;cursor:pointer;color:#fff}
+.band{display:flex;align-items:center;gap:14px;color:#fff;padding:16px 18px;border-radius:12px}
+.band .dot{background:rgba(255,255,255,.18);width:42px;height:42px;font-size:21px}
+.band h2{font:800 24px/1.1 var(--sans);letter-spacing:.01em;text-transform:uppercase}.band p{margin:2px 0 0;font-size:15px;opacity:.9}
+.issue-title{font-size:clamp(28px,6.5vw,40px);line-height:1.08;font-weight:800;margin:6px 0 0}
+.meta{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.skips{list-style:none;margin:18px 0 0;padding:0}
+.skips li{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:start;padding:16px 0;border-bottom:1px solid var(--line)}
+.skips .n{font:800 22px/1.2 var(--serif);color:var(--red)}
+.skips h3{font:700 18px/1.3 var(--sans);letter-spacing:-.01em}.skips p{margin:3px 0 0;color:var(--muted);font-size:15.5px;line-height:1.45}
+.tag{font:800 12px var(--sans);letter-spacing:.08em;padding:4px 10px;border-radius:999px;border:1.5px solid currentColor;white-space:nowrap}
+.worths{margin:18px 0 0}
+.worth{padding:18px 0;border-bottom:1px solid var(--line)}
+.worth h3{font-size:22px;line-height:1.2;font-weight:800}.worth p{margin:8px 0 0;font-size:16px}
+.verdict{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:10px;font-size:15px}
+.v{font:800 12px var(--sans);letter-spacing:.08em;padding:4px 10px;border-radius:999px}
+.v-USE{background:var(--green);color:#fff}.v-WAIT{border:1.5px solid var(--purple);color:var(--purple)}.v-SKIP{border:1.5px solid var(--red);color:var(--red)}
+.who{color:var(--muted)}
+.src{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-weight:700;font-size:15px;color:var(--green);text-decoration:none}
+.trycard{margin-top:22px;padding:22px;border-radius:14px;background:var(--purple-soft);border-left:4px solid var(--purple)}
+.trycard h3{font-size:clamp(28px,7vw,38px);line-height:1.08;font-weight:800}
+.trycard p{margin:12px 0 0}
+.trymeta{display:flex;align-items:center;gap:8px;margin:16px 0 18px;font:800 14px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
+.trymeta svg{font-size:20px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font:800 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;padding:6px 10px;border-radius:6px;color:#fff}
+.skill h2,.help h2{font-size:clamp(30px,7vw,40px);line-height:1.06;font-weight:800;margin:14px 0 0}
+.skill p{margin:12px 0 0}
+.cmd{display:flex;align-items:center;gap:10px;margin:16px 0;padding:12px 14px;border-radius:10px;background:var(--paper);border:1px solid var(--line);font:14px/1.4 ui-monospace,Menlo,monospace;word-break:break-word}
+.cmd svg{color:var(--green);font-size:18px}
+.help{margin-top:30px;background:var(--dark);color:#fff;border-radius:16px;padding:26px 22px}
+.help p{margin:12px 0 0;color:#e8e5df}.help .note{padding-left:12px;border-left:3px solid var(--red);color:#fff}
+.help .actions{display:grid;gap:10px;margin-top:22px}
+.btn-wa{background:#1fa855}.btn-mail{background:#fff;color:var(--ink)}
+.btn svg{font-size:22px}
+footer{text-align:center;padding:30px 0 44px}
+footer .mark{align-items:center}footer nav{display:flex;justify-content:center;gap:18px;margin-top:14px;font-size:15px;font-weight:600}
+footer nav a{text-decoration:none}footer small{display:block;margin-top:14px;color:var(--muted);font-size:13px;line-height:1.5}
+.archive{list-style:none;padding:0;margin:20px 0 0}.archive li{padding:16px 0;border-bottom:1px solid var(--line)}
+.archive a{font:800 20px/1.25 var(--serif);text-decoration:none}.archive span{display:block;margin-top:4px;color:var(--muted);font-size:15px}
 </style></head><body><div class="wrap">
-<header><a class="brand" href="/">Aletse <span>Weekly</span></a><nav><a href="/archive/">Archive</a><a href="/#skill">The skill</a><a class="cta" href="#help">Get help</a></nav></header>
-<section class="hero"><h1>Ignore most AI news. <em>Here's what's left.</em></h1><p>Every Monday: the hype you can safely skip, the few things worth your time, and one thing worth trying.</p><form class="sub" action="https://app.kit.com/forms/10256810/subscriptions" method="post">
-<label for="email" style="position:absolute;left:-9999px">Email</label>
-<input id="email" type="email" name="email_address" required placeholder="Your email" autocomplete="email">
-<button type="submit">Get it every Monday</button></form>
-<p class="fine">Free. One email a week. Unsubscribe anytime.</p></section><article><p class="meta">28 November 2026</p><h1>Skip the AI stock hype. Flip this Gemini privacy switch.</h1><section class="sec sec-skip"><div class="sec-head"><h2>Skip this week</h2><span>What you don't need to care about</span></div><ul><li><strong>Anthropic's stock market debut:</strong> the share price changes nothing about which AI you should use.</li><li><strong>GPT-6.2 test scores:</strong> a higher number on an image test says little about your own tasks. Try it on yours instead.</li><li><strong>&quot;Claude Ship&quot; for code reviews:</strong> reported by tech press, not found on Anthropic's own news page yet, and only for software teams. Unconfirmed.</li><li><strong>Leaked Gemini Live features:</strong> a Tasks tab spotted in app code is not a launch. Wait until Google ships it.</li></ul></section>
-<section class="sec sec-worth"><div class="sec-head"><h2>Worth your time</h2><span>What actually matters</span></div><h3>Gemini: keep your history, stop the training</h3>
-<p>Gemini used to make you choose between saving your chats and keeping them out of Google's AI training. A new Gemini History setting splits the two, and it is now reaching accounts worldwide.<br><strong>Who it's for:</strong> everyone<br><strong>Verdict: <span class="chip chip-use">USE</span></strong> Keep History on and untick the box about your chats helping train models. The box starts ticked, so change it yourself.<br><a href="https://blog.google/innovation-and-ai/products/gemini-app/updated-controls/" rel="noopener">Official source</a></p>
-<h3>GPT-6.2 arrives in ChatGPT chat</h3>
-<p>A newer model tuned for everyday chat is rolling out to Plus, Pro, Business and Enterprise plans. OpenAI says it follows detailed instructions better, searches the web better and reads images better.<br><strong>Who it's for:</strong> everyone on a paid plan<br><strong>Verdict: <span class="chip chip-use">USE</span></strong> Nothing to install or switch on. Just keep using ChatGPT as usual.<br><a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" rel="noopener">Official source</a></p>
-<h3>Claude's monthly recap leaves beta</h3>
-<p>Claude can now show you a short monthly summary of what you used it for, under Settings, then Reflect. It works on all personal plans, including Free, and you can delete stored recaps.<br><strong>Who it's for:</strong> everyone<br><strong>Verdict: <span class="chip chip-use">USE</span></strong> A free two minute look at where AI actually saves you time.<br><a href="https://support.claude.com/en/articles/12138966-release-notes" rel="noopener">Official source</a></p>
-<h3>Meta's Muse agent can now shop at Walmart</h3>
-<p>Muse, Meta's AI assistant, can find items, fill a basket and pay on Walmart's online store. You set a spending limit and can require approval before each purchase.<br><strong>Who it's for:</strong> everyone, where Walmart sells online<br><strong>Verdict: <span class="chip chip-wait">WAIT</span></strong> AI agents that spend your money are brand new and untested at holiday scale. If you try it, keep approval switched on.<br><a href="https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse" rel="noopener">Official source</a></p></section>
-<section class="sec sec-try"><div class="sec-head"><h2>Try this</h2><span>What to do about it</span></div><p>Spend ten minutes on privacy. Open the AI chat you use most, go to Settings, and find the option about using your chats to train or improve the model. In ChatGPT it sits under Data controls. In Gemini it is the new Gemini History item at the bottom of Settings. Decide on purpose whether it stays on, instead of leaving it to the default.</p></section></article><section class="box skill" id="skill"><span class="kicker">Free and open source</span><h2>Use Aletse yourself</h2>
-<p>Aletse is a free skill for AI assistants like Claude Code. Paste any AI tool, link or buzzword and get a plain verdict: use, wait or skip. In a blind test of 30 questions it beat the same AI without it 28 times.</p>
-<code>npx skills add 7evenbillion/aletse --skill aletse</code>
-<a href="https://github.com/7evenbillion/aletse">See it on GitHub</a></section><section class="box help" id="help"><span class="kicker">Work with us</span><h2>Want AI doing real work in your business?</h2>
-<p>We set up AI tools, skills and automations that save you hours every week: customer replies, documents, reports, follow ups. Tell us what eats your time and we will show you what AI can take off your plate.</p><div class="actions"><a class="btn" href="https://wa.me/233243222058?text=Hi%2C%20I%20read%20Aletse%20Weekly%20and%20I%20want%20help%20putting%20AI%20to%20work%20in%20my%20business." rel="noopener">Chat on WhatsApp</a><a class="btn alt" href="mailto:info@cedimaker.com?subject=AI%20help%20for%20my%20business%20(from%20Aletse%20Weekly)">Send an email</a></div></section>
-<footer>Aletse Weekly. Ignore most AI news. Here's what's left. Written with the open source <a href="https://github.com/7evenbillion/aletse">Aletse skill</a>, checked against official sources, approved by a human.</footer>
+<header class="top"><a class="mark" href="/" aria-label="Aletse Weekly home"><b>Aletse</b><i>WEEKLY</i></a><nav><a href="/archive/">Archive</a><a class="hot" href="/#help">Get help</a></nav></header>
+<section class="screen hero"><h1>Ignore most AI news.<br><span>Here's what's left.</span></h1>
+<p class="promise">Every Monday: the hype you can safely skip, the few things worth your time, and one thing worth trying.</p><form class="join" id="join" action="https://app.kit.com/forms/10256810/subscriptions" method="post">
+<label for="join-email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="2"/></svg><span style="position:absolute;left:-9999px">Email</span></label>
+<input id="join-email" type="email" name="email_address" required placeholder="Your email address" autocomplete="email">
+<button type="submit">Get it every Monday <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></form>
+<p class="fine">Free. One email a week. Unsubscribe anytime.</p><div class="filter"><div class="filter-head"><b>This week's filter</b><span class="pill">28 NOV 2026</span></div>
+<a class="row" href="#skip"><span class="dot b-red"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></span><div><strong class="c-red">Skip this week</strong><span>4 AI stories you don't need to waste time on.</span></div><span class="c-red"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="row" href="#worth"><span class="dot b-green"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong class="c-green">Worth your time</strong><span>4 developments that actually matter.</span></div><span class="c-green"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="row" href="#try"><span class="dot b-purple"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" fill="currentColor"/></svg></span><div><strong class="c-purple">One thing to try</strong><span>A 10 minute action you can do today.</span></div><span class="c-purple"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div></section><section class="screen" id="skip"><div class="band b-red"><span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></span><div><h2>Skip this week</h2><p>4 AI stories you can safely ignore.</p></div></div>
+<ol class="skips"><li><span class="n">01</span><div><h3>Anthropic's stock market debut</h3><p>The share price changes nothing about which AI you should use.</p></div><span class="tag c-red">SKIP</span></li><li><span class="n">02</span><div><h3>GPT-6.2 test scores</h3><p>A higher number on an image test says little about your own tasks. Try it on yours instead.</p></div><span class="tag c-red">SKIP</span></li><li><span class="n">03</span><div><h3>&quot;Claude Ship&quot; for code reviews</h3><p>Reported by tech press, not found on Anthropic's own news page yet, and only for software teams. Unconfirmed.</p></div><span class="tag c-red">SKIP</span></li><li><span class="n">04</span><div><h3>Leaked Gemini Live features</h3><p>A Tasks tab spotted in app code is not a launch. Wait until Google ships it.</p></div><span class="tag c-red">SKIP</span></li></ol></section><section class="screen" id="worth"><div class="band b-green"><span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h2>Worth your time</h2><p>4 developments that actually matter.</p></div></div>
+<div class="worths"><div class="worth"><h3>Gemini: keep your history, stop the training</h3><p>Gemini used to make you choose between saving your chats and keeping them out of Google's AI training. A new Gemini History setting splits the two, and it is now reaching accounts worldwide.</p>
+<div class="verdict"><span class="v v-USE">USE</span><span>Keep History on and untick the box about your chats helping train models. The box starts ticked, so change it yourself.</span></div>
+<div class="verdict who">For: everyone</div>
+<a class="src" href="https://blog.google/innovation-and-ai/products/gemini-app/updated-controls/" rel="noopener">Official source <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div><div class="worth"><h3>GPT-6.2 arrives in ChatGPT chat</h3><p>A newer model tuned for everyday chat is rolling out to Plus, Pro, Business and Enterprise plans. OpenAI says it follows detailed instructions better, searches the web better and reads images better.</p>
+<div class="verdict"><span class="v v-USE">USE</span><span>Nothing to install or switch on. Just keep using ChatGPT as usual.</span></div>
+<div class="verdict who">For: everyone on a paid plan</div>
+<a class="src" href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" rel="noopener">Official source <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div><div class="worth"><h3>Claude's monthly recap leaves beta</h3><p>Claude can now show you a short monthly summary of what you used it for, under Settings, then Reflect. It works on all personal plans, including Free, and you can delete stored recaps.</p>
+<div class="verdict"><span class="v v-USE">USE</span><span>A free two minute look at where AI actually saves you time.</span></div>
+<div class="verdict who">For: everyone</div>
+<a class="src" href="https://support.claude.com/en/articles/12138966-release-notes" rel="noopener">Official source <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div><div class="worth"><h3>Meta's Muse agent can now shop at Walmart</h3><p>Muse, Meta's AI assistant, can find items, fill a basket and pay on Walmart's online store. You set a spending limit and can require approval before each purchase.</p>
+<div class="verdict"><span class="v v-WAIT">WAIT</span><span>AI agents that spend your money are brand new and untested at holiday scale. If you try it, keep approval switched on.</span></div>
+<div class="verdict who">For: everyone, where Walmart sells online</div>
+<a class="src" href="https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse" rel="noopener">Official source <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div></section><section class="screen" id="try"><div class="band b-purple"><span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" fill="currentColor"/></svg></span><div><h2>Try this</h2><p>A practical action you can do this week.</p></div></div>
+<div class="trycard"><h3>Check who trains on your AI chats</h3><p>Most AI apps use your chats to improve their models unless you say no. Open the AI chat you use most, go to Settings, and find the option about training or improving the model. In ChatGPT it sits under Data controls. In Gemini it is the new Gemini History item. Decide on purpose instead of leaving it to the default.</p>
+<div class="trymeta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> 10 minutes</div>
+<a class="btn b-purple" href="https://blog.google/innovation-and-ai/products/gemini-app/updated-controls/" rel="noopener">Do it now <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></section><section class="screen" id="help">
+<div class="skill" id="skill"><span class="kicker b-green"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Free and open source</span>
+<h2>Use Aletse yourself</h2>
+<p>A free skill for AI assistants like Claude Code. Paste any AI tool, link or buzzword and get a plain verdict: use, wait or skip. In a blind test of 30 questions it beat the same AI without it 28 times.</p>
+<div class="cmd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>npx skills add 7evenbillion/aletse --skill aletse</span></div>
+<a class="btn b-green" href="https://github.com/7evenbillion/aletse" rel="noopener">Use it <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="help"><span class="kicker b-red">Get help</span><h2>Want AI doing real work in your business?</h2><p>We set up AI tools, skills and automations that save you hours every week: customer replies, documents, reports, follow ups.</p><p class="note">Tell us what eats your time and we'll show you what AI can take off your plate.</p><div class="actions"><a class="btn btn-wa" href="https://wa.me/233243222058?text=Hi%2C%20I%20read%20Aletse%20Weekly%20and%20I%20want%20help%20putting%20AI%20to%20work%20in%20my%20business." rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3z"/></svg> Chat on WhatsApp <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn btn-mail" href="mailto:info@cedimaker.com?subject=AI%20help%20for%20my%20business%20(from%20Aletse%20Weekly)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="2"/></svg> Send an email <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div>
+</section>
+<footer><a class="mark" href="/" aria-label="Aletse Weekly home"><b>Aletse</b><i>WEEKLY</i></a><nav><a href="/archive/">Archive</a><a href="https://github.com/7evenbillion/aletse">The skill</a><a class="c-red" href="/#help">Help</a></nav>
+<small>Ignore most AI news. Here's what's left. Written with the open source Aletse skill, checked against official sources, approved by a human.</small></footer>
 </div></body></html>

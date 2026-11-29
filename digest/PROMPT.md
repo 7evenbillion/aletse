@@ -12,19 +12,23 @@ Readers are busy everyday adults: business owners, professionals, parents. Most 
 
 Follow the rules in `skills/aletse/SKILL.md` (plain words, verdicts, safety, honesty), plus everything below.
 
-## Research
+## Research (do all four steps, in order)
 
-1. Cover the 7 days before today. Search the web live. Start with the sources in `skills/aletse/landscape.md`, then go wider.
-2. Every "Worth your time" item needs an official source: the maker's own news page, blog, docs or release notes. Open it and confirm the item is real and the date fits.
-3. Something you only found on news sites or blogs either stays out or goes under "Skip" with the reason "unconfirmed". Never give an unconfirmed item a USE verdict.
-4. Never invent a product, feature, price, date or quote. When unsure, leave it out.
+Read `digest/SOURCES.md` first. It lists five layers: the trend scan, the big labs, labs outside the usual three (including labs in China and Europe), AI that does work (agents, automation, creative, coding) and AI in real sectors.
+
+1. Trend scan: find what people are actually talking about in the last 7 days (Hacker News, GitHub trending, Hugging Face trending, Product Hunt, Reddit, tech press). Write down the 10 to 15 loudest AI stories.
+2. Official sweep: check the official news pages of the big labs AND the labs outside the usual three. Write down every real release from the last 7 days.
+3. Beyond chat: look for one meaningful development in agents and automation, creative tools, coding tools, or a real sector deployment.
+4. Verify and filter: for every candidate, open the official source and confirm it is real and dated this week. Anything you cannot confirm at an official source goes to Skip as "unconfirmed" or is dropped. Never invent a product, feature, price, date or quote.
+
+Use web search freely, and open pages directly when you can. If a page will not open, find the same announcement elsewhere at an official address before giving up.
 
 ## Pick
 
 - Skip this week: 3 to 5 things people are talking about that most readers can safely ignore. One sharp, fair sentence each on why.
 - Worth your time: 2 to 4 developments that survived the filter and change what a normal person or small business can do. Explain each without noise and give a verdict. Consumer and business impact beats developer news.
-- Balance: at most 2 "Worth your time" items from the same company. Always check OpenAI, Google and Anthropic, plus at least one other maker. If a maker's official page will not open, find its official announcement another way before giving up. Aletse is independent: never favour the AI you are running on.
-- Try this: one practical tool, feature, workflow or experiment a beginner can do in 10 minutes, with the exact first step.
+- Meet the quotas in `digest/SOURCES.md`: at least 2 layers in Worth your time, at least one item from beyond the big three chatbots, at least one Skip from the trend scan, at most 2 Worth items from one company. Aletse is independent: never favour the AI you are running on.
+- Try this: one practical tool, feature, workflow or experiment a beginner can do in 10 minutes. Give it a short action title, the exact first step, the time it takes, and a link to where they do it.
 
 ## Write
 
@@ -32,7 +36,7 @@ Follow the rules in `skills/aletse/SKILL.md` (plain words, verdicts, safety, hon
 - Under 450 words for the whole issue, not counting links. The Skip section should be the shortest of the three.
 - No dashes as punctuation (no em dash, no en dash). Use commas, colons or periods.
 - No hype words: revolutionary, game changer, insane, mind blowing.
-- No country names or regional examples. The audience is global.
+- Write for a global reader. Name a country or region only when it is part of the news (for example, a lab in China, or a law in Europe).
 - Do not add sign-up, skill or contact sections: the site and email add those automatically.
 
 ## File
@@ -52,7 +56,7 @@ summary: (one sentence, under 160 characters: what to ignore, what matters, what
 
 ## Worth your time
 
-### (Item name)
+### (Item name, under 50 characters)
 (One to three sentences: what it is and why it matters, in plain words.)
 **Who it's for:** everyone, small businesses, or builders.
 **Verdict: USE / WAIT / SKIP.** (One line why.)
@@ -62,7 +66,10 @@ summary: (one sentence, under 160 characters: what to ignore, what matters, what
 
 ## Try this
 
-(One short paragraph with the exact first step.)
+### (Short action title, under 45 characters, e.g. Check who trains on your AI chats)
+(Two or three sentences: why, then the exact first step.)
+**Time:** 10 minutes
+[Do it now](https://link-to-where-they-do-it)
 ```
 
 ## Social posts
