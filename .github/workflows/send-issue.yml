@@ -1,0 +1,23 @@
+name: Send issue to Kit
+
+# Manual trigger: pick an issue file, it is scheduled as a Kit broadcast 10 minutes later.
+on:
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: "Issue file, e.g. digest/issues/2026-11-28.md"
+        required: true
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Send broadcast
+        env:
+          KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
+          ISSUE: ${{ inputs.issue }}
+        run: node site/send-email.mjs "$ISSUE"
