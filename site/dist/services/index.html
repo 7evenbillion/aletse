@@ -19,7 +19,7 @@ a{color:inherit}svg{width:1em;height:1em;flex:none}
 .mark{text-decoration:none;display:inline-flex;flex-direction:column;line-height:1}
 .mark b{font:800 34px/1 var(--serif);letter-spacing:-.03em}
 .mark i{font:600 11px/1 var(--sans);font-style:normal;letter-spacing:.42em;margin-top:5px;padding-left:2px}
-.top nav{display:flex;gap:18px;font-size:15px;font-weight:600}.top nav a{text-decoration:none;color:var(--muted)}.top nav a.hot{color:var(--red)}
+.top nav{display:flex;gap:16px;font-size:15px;font-weight:600}@media (max-width:380px){.top nav{gap:12px;font-size:14px}}.top nav a{text-decoration:none;color:var(--muted)}.top nav a.hot{color:var(--red)}
 .screen{padding:40px 0 44px;scroll-margin-top:0}
 @media (max-width:720px){.screen{min-height:100svh;padding-top:28px}}
 h1,h2,h3{font-family:var(--serif);letter-spacing:-.02em;margin:0}
@@ -61,7 +61,7 @@ h1,h2,h3{font-family:var(--serif);letter-spacing:-.02em;margin:0}
 .v-USE{background:var(--green);color:#fff}.v-WAIT{border:1.5px solid var(--purple);color:var(--purple)}.v-SKIP{border:1.5px solid var(--red);color:var(--red)}
 .who{color:var(--muted)}
 .src{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-weight:700;font-size:15px;color:var(--green);text-decoration:none}
-.trycard{margin-top:22px;padding:22px;border-radius:14px;background:var(--purple-soft);border-left:4px solid var(--purple)}
+.trycard{margin-top:22px;padding:22px 0 0;border-top:1px solid var(--line)}
 .trycard h3{font-size:clamp(28px,7vw,38px);line-height:1.08;font-weight:800}
 .trycard p{margin:12px 0 0}
 .trymeta{display:flex;align-items:center;gap:8px;margin:16px 0 18px;font:800 14px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
@@ -112,11 +112,13 @@ footer nav a{text-decoration:none}footer small{display:block;margin-top:14px;col
 .gains div{padding:14px;border-radius:12px;background:var(--paper);border:1px solid var(--line);font-weight:600;font-size:15px;line-height:1.35}
 .gains div::before{content:"✓";display:block;color:var(--green);font-weight:800;margin-bottom:4px}
 .trust{list-style:none;padding:0;margin:18px 0 0}.trust li{padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}.trust b{display:block}
+@media (max-width:720px){.flow .screen{min-height:0}}
+.flow .screen{padding:30px 0}
 [data-cur="usd"] .ghs,[data-cur="ghs"] .usd,:root:not([data-cur]) .usd{display:none}
 @media (min-width:721px){.plans{grid-template-columns:1fr 1fr}}
 </style></head><body><div class="wrap">
-<header class="top"><a class="mark" href="/" aria-label="Aletse Weekly home"><b>Aletse</b><i>WEEKLY</i></a><nav><a href="/archive/">Archive</a><a class="hot" href="/services/">Get help</a></nav></header>
-
+<header class="top"><a class="mark" href="/" aria-label="Aletse Weekly home"><b>Aletse</b><i>WEEKLY</i></a><nav><a href="/">Home</a><a href="/archive/">Archive</a><a class="hot" href="/services/">Get help</a></nav></header>
+<div class="flow">
 <section class="screen svc-hero"><span class="eyebrow">Aletse for business</span><h1>Automate the work.<br><span>Keep the life.</span></h1>
 <p class="lead">You should not spend your best hours on repetitive work. We find the work eating your time, fix what can be fixed, build the system for you, and measure the result.</p>
 <p class="promise">You don't have to learn technology. We build and run it with you.</p>
@@ -155,7 +157,7 @@ footer nav a{text-decoration:none}footer small{display:block;margin-top:14px;col
 <div class="actions"><a class="btn btn-wa" href="https://wa.me/233243222058?text=Hi%2C%20I%20want%20to%20book%20the%20Aletse%205-Day%20Time%20Audit." rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3z"/></svg> Book on WhatsApp <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 <a class="btn btn-mail" href="mailto:info@cedimaker.com?subject=Booking%20the%20Aletse%205-Day%20Time%20Audit"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="2"/></svg> Book by email <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div></section>
 <script>(function(){var r=document.documentElement,b=document.querySelectorAll('.cur button');function set(c){r.setAttribute('data-cur',c);b.forEach(function(x){x.setAttribute('aria-pressed',String(x.dataset.set===c))})}
-var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}set(tz==='Africa/Accra'?'ghs':'usd');b.forEach(function(x){x.addEventListener('click',function(){set(x.dataset.set)})})})();</script>
-<footer><a class="mark" href="/" aria-label="Aletse Weekly home"><b>Aletse</b><i>WEEKLY</i></a><nav><a href="/archive/">Archive</a><a href="https://github.com/7evenbillion/aletse">The skill</a><a class="c-red" href="/services/">Services</a></nav>
+var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}set(tz==='Africa/Accra'?'ghs':'usd');b.forEach(function(x){x.addEventListener('click',function(){set(x.dataset.set)})})})();</script></div>
+<footer><a class="mark" href="/" aria-label="Aletse Weekly home"><b>Aletse</b><i>WEEKLY</i></a><nav><a href="/">Home</a><a href="/archive/">Archive</a><a href="https://github.com/7evenbillion/aletse">The skill</a><a class="c-red" href="/services/">Services</a></nav>
 <small>Ignore most AI news. Here's what's left. Written with the open source Aletse skill, checked against official sources, approved by a human.</small></footer>
 </div></body></html>

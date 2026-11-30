@@ -141,7 +141,7 @@ a{color:inherit}svg{width:1em;height:1em;flex:none}
 .mark{text-decoration:none;display:inline-flex;flex-direction:column;line-height:1}
 .mark b{font:800 34px/1 var(--serif);letter-spacing:-.03em}
 .mark i{font:600 11px/1 var(--sans);font-style:normal;letter-spacing:.42em;margin-top:5px;padding-left:2px}
-.top nav{display:flex;gap:18px;font-size:15px;font-weight:600}.top nav a{text-decoration:none;color:var(--muted)}.top nav a.hot{color:var(--red)}
+.top nav{display:flex;gap:16px;font-size:15px;font-weight:600}@media (max-width:380px){.top nav{gap:12px;font-size:14px}}.top nav a{text-decoration:none;color:var(--muted)}.top nav a.hot{color:var(--red)}
 .screen{padding:40px 0 44px;scroll-margin-top:0}
 @media (max-width:720px){.screen{min-height:100svh;padding-top:28px}}
 h1,h2,h3{font-family:var(--serif);letter-spacing:-.02em;margin:0}
@@ -183,7 +183,7 @@ h1,h2,h3{font-family:var(--serif);letter-spacing:-.02em;margin:0}
 .v-USE{background:var(--green);color:#fff}.v-WAIT{border:1.5px solid var(--purple);color:var(--purple)}.v-SKIP{border:1.5px solid var(--red);color:var(--red)}
 .who{color:var(--muted)}
 .src{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-weight:700;font-size:15px;color:var(--green);text-decoration:none}
-.trycard{margin-top:22px;padding:22px;border-radius:14px;background:var(--purple-soft);border-left:4px solid var(--purple)}
+.trycard{margin-top:22px;padding:22px 0 0;border-top:1px solid var(--line)}
 .trycard h3{font-size:clamp(28px,7vw,38px);line-height:1.08;font-weight:800}
 .trycard p{margin:12px 0 0}
 .trymeta{display:flex;align-items:center;gap:8px;margin:16px 0 18px;font:800 14px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--purple)}
@@ -234,6 +234,8 @@ footer nav a{text-decoration:none}footer small{display:block;margin-top:14px;col
 .gains div{padding:14px;border-radius:12px;background:var(--paper);border:1px solid var(--line);font-weight:600;font-size:15px;line-height:1.35}
 .gains div::before{content:"✓";display:block;color:var(--green);font-weight:800;margin-bottom:4px}
 .trust{list-style:none;padding:0;margin:18px 0 0}.trust li{padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}.trust b{display:block}
+@media (max-width:720px){.flow .screen{min-height:0}}
+.flow .screen{padding:30px 0}
 [data-cur="usd"] .ghs,[data-cur="ghs"] .usd,:root:not([data-cur]) .usd{display:none}
 @media (min-width:721px){.plans{grid-template-columns:1fr 1fr}}
 `
@@ -317,9 +319,9 @@ function page({ title, description, path, body }) {
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,700;0,8..60,800;1,8..60,700&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23d1161f'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='21' font-weight='800' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
 <style>${CSS}</style></head><body><div class="wrap">
-<header class="top">${mark()}<nav><a href="/archive/">Archive</a><a class="hot" href="/services/">Get help</a></nav></header>
+<header class="top">${mark()}<nav><a href="/">Home</a><a href="/archive/">Archive</a><a class="hot" href="/services/">Get help</a></nav></header>
 ${body}
-<footer>${mark()}<nav><a href="/archive/">Archive</a><a href="${esc(config.repoUrl)}">The skill</a><a class="c-red" href="/services/">Services</a></nav>
+<footer>${mark()}<nav><a href="/">Home</a><a href="/archive/">Archive</a><a href="${esc(config.repoUrl)}">The skill</a><a class="c-red" href="/services/">Services</a></nav>
 <small>${esc(config.tagline)} Written with the open source Aletse skill, checked against official sources, approved by a human.</small></footer>
 </div></body></html>`
 }
@@ -397,7 +399,7 @@ function servicesPage() {
 <a class="btn ${p.main ? 'b-red' : 'btn-line'}" href="${esc(waLink(p.msg))}" rel="noopener">${esc(p.cta)} ${I.arrow}</a></div>`).join('')
   const steps = JOURNEY.map(([when, h, p, tags]) => `<li><span class="when">${when}</span><h3>${h}</h3><p>${p}</p>${tags.length ? `<div class="tags">${tags.map((x) => `<span>${x}</span>`).join('')}</div>` : ''}</li>`).join('')
   const gains = ['Less repetitive work', 'Faster processes', 'Fewer forgotten follow ups', 'Fewer copy and paste mistakes', 'Less admin pressure', 'More output from the same team', 'More time for customers and growth', 'More time outside work']
-  const body = `
+  const body = `<div class="flow">
 <section class="screen svc-hero"><span class="eyebrow">Aletse for business</span><h1>Automate the work.<br><span>Keep the life.</span></h1>
 <p class="lead">You should not spend your best hours on repetitive work. We find the work eating your time, fix what can be fixed, build the system for you, and measure the result.</p>
 <p class="promise">You don't have to learn technology. We build and run it with you.</p>
@@ -428,7 +430,7 @@ function servicesPage() {
 <div class="actions"><a class="btn btn-wa" href="${esc(waLink('Hi, I want to book the Aletse 5-Day Time Audit.'))}" rel="noopener">${I.wa} Book on WhatsApp ${I.arrow}</a>
 <a class="btn btn-mail" href="${esc(mailLink('Booking the Aletse 5-Day Time Audit'))}">${I.mail} Book by email ${I.arrow}</a></div></div></section>
 <script>(function(){var r=document.documentElement,b=document.querySelectorAll('.cur button');function set(c){r.setAttribute('data-cur',c);b.forEach(function(x){x.setAttribute('aria-pressed',String(x.dataset.set===c))})}
-var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}set(tz==='Africa/Accra'?'ghs':'usd');b.forEach(function(x){x.addEventListener('click',function(){set(x.dataset.set)})})})();</script>`
+var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}set(tz==='Africa/Accra'?'ghs':'usd');b.forEach(function(x){x.addEventListener('click',function(){set(x.dataset.set)})})})();</script></div>`
   return page({ title: `Aletse for business: Automate the work. Keep the life.`, description: 'We find the work you should skip, then automate what is left. 5-Day Time Audit, 30-day Personal and Business packages, and Aletse Care.', path: '/services/', body })
 }
 
