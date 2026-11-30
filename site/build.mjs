@@ -16,8 +16,8 @@ const SKILL_CMD = 'npx skills add 7evenbillion/aletse --skill aletse'
 const HELP_TITLE = 'Want AI doing real work in your business?'
 const HELP_TEXT = 'We set up AI tools, skills and automations that save you hours every week: customer replies, documents, reports, follow ups.'
 const HELP_NOTE = "Tell us what eats your time and we'll show you what AI can take off your plate."
-const waLink = () => `https://wa.me/${config.whatsapp}?text=${encodeURIComponent('Hi, I read Aletse Weekly and I want help putting AI to work in my business.')}`
-const mailLink = () => `mailto:${config.helpEmail}?subject=${encodeURIComponent('AI help for my business (from Aletse Weekly)')}`
+const waLink = (msg = 'Hi, I read Aletse Weekly and I want help putting AI to work in my business.') => `https://wa.me/${config.whatsapp}?text=${encodeURIComponent(msg)}`
+const mailLink = (subject = 'AI help for my business (from Aletse Weekly)') => `mailto:${config.helpEmail}?subject=${encodeURIComponent(subject)}`
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 const cap = (s) => s ? s[0].toUpperCase() + s.slice(1) : s
@@ -203,6 +203,39 @@ footer .mark{align-items:center}footer nav{display:flex;justify-content:center;g
 footer nav a{text-decoration:none}footer small{display:block;margin-top:14px;color:var(--muted);font-size:13px;line-height:1.5}
 .archive{list-style:none;padding:0;margin:20px 0 0}.archive li{padding:16px 0;border-bottom:1px solid var(--line)}
 .archive a{font:800 20px/1.25 var(--serif);text-decoration:none}.archive span{display:block;margin-top:4px;color:var(--muted);font-size:15px}
+
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+.svc-hero h1{font-size:clamp(44px,11vw,72px);line-height:1;font-weight:800}
+.svc-hero h1 span{display:inline-block;margin-top:12px;background:var(--red);color:#fff;font-style:italic;font-weight:700;padding:4px 14px 8px;border-radius:6px;font-size:.9em}
+.lead{font-size:19px;line-height:1.55;margin:22px 0 0}
+.svc-h{font-size:clamp(30px,7vw,42px);line-height:1.06;font-weight:800;margin:0 0 14px}
+.eyebrow{display:block;font:800 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+.steps{list-style:none;margin:22px 0 0;padding:0;counter-reset:s}
+.steps li{position:relative;padding:0 0 22px 58px;border-left:2px solid var(--line);margin-left:20px}
+.steps li:last-child{border-left-color:transparent;padding-bottom:0}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:-21px;top:-2px;width:40px;height:40px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font:800 16px var(--sans)}
+.steps .when{font:800 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.steps h3{font-size:22px;margin:2px 0 6px}.steps p{margin:0;font-size:16px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.tags span{font-size:13px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;background:var(--paper)}
+.cur{display:inline-flex;border:1.5px solid var(--ink);border-radius:999px;padding:3px;margin:6px 0 18px}
+.cur button{border:0;background:transparent;font:700 14px var(--sans);padding:8px 16px;border-radius:999px;cursor:pointer;color:var(--ink)}
+.cur button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.plans{display:grid;gap:14px}
+.plan{border:1.5px solid var(--line);border-radius:14px;padding:20px;background:var(--paper)}
+.plan.main{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.plan .who{font-size:14px;color:var(--muted)}
+.plan h3{font-size:24px;line-height:1.15;margin:4px 0 8px}
+.plan .price{font:800 15px var(--sans);margin:12px 0 14px}.plan .price b{font-size:28px;letter-spacing:-.02em}
+.plan ul{margin:0 0 16px;padding-left:18px;font-size:15.5px}.plan li{margin:0 0 5px}
+.plan .credit{font-size:14px;background:var(--green-soft);color:var(--green);padding:8px 12px;border-radius:8px;margin:0 0 14px;font-weight:600}
+.btn-line{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.fineprint{font-size:14px;color:var(--muted);margin-top:14px}
+.gains{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.gains div{padding:14px;border-radius:12px;background:var(--paper);border:1px solid var(--line);font-weight:600;font-size:15px;line-height:1.35}
+.gains div::before{content:"✓";display:block;color:var(--green);font-weight:800;margin-bottom:4px}
+.trust{list-style:none;padding:0;margin:18px 0 0}.trust li{padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}.trust b{display:block}
+[data-cur="usd"] .ghs,[data-cur="ghs"] .usd,:root:not([data-cur]) .usd{display:none}
+@media (min-width:721px){.plans{grid-template-columns:1fr 1fr}}
 `
 
 /* ---------- Building blocks ---------- */
@@ -268,7 +301,7 @@ function skillHelpScreen() {
 <p>Aletse is a free skill for Claude Code. Paste any repo, skill, MCP server or AI tool and it reads the real source, then tells you what it touches, the risk, and whether to use it, wait, or skip it. In a blind test of 30 questions it beat the same AI without it 28 times.</p>
 <div class="cmd">${I.code}<span>${SKILL_CMD}</span></div>
 <a class="btn b-green" href="${esc(config.repoUrl)}" rel="noopener">Use it ${I.arrow}</a></div>
-${wa || em ? `<div class="help"><span class="kicker b-red">Get help</span><h2>${HELP_TITLE}</h2><p>${HELP_TEXT}</p><p class="note">${HELP_NOTE}</p><div class="actions">${wa}${em}</div></div>` : ''}
+${wa || em ? `<div class="help"><span class="kicker b-red">Get help</span><h2>${HELP_TITLE}</h2><p>${HELP_TEXT}</p><p class="note">${HELP_NOTE}</p><div class="actions">${wa}${em}<a class="btn btn-ghost" href="/services/">See packages and prices ${I.arrow}</a></div></div>` : ''}
 </section>`
 }
 
@@ -284,9 +317,9 @@ function page({ title, description, path, body }) {
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,700;0,8..60,800;1,8..60,700&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23d1161f'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='21' font-weight='800' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
 <style>${CSS}</style></head><body><div class="wrap">
-<header class="top">${mark()}<nav><a href="/archive/">Archive</a><a class="hot" href="/#help">Get help</a></nav></header>
+<header class="top">${mark()}<nav><a href="/archive/">Archive</a><a class="hot" href="/services/">Get help</a></nav></header>
 ${body}
-<footer>${mark()}<nav><a href="/archive/">Archive</a><a href="${esc(config.repoUrl)}">The skill</a><a class="c-red" href="/#help">Help</a></nav>
+<footer>${mark()}<nav><a href="/archive/">Archive</a><a href="${esc(config.repoUrl)}">The skill</a><a class="c-red" href="/services/">Services</a></nav>
 <small>${esc(config.tagline)} Written with the open source Aletse skill, checked against official sources, approved by a human.</small></footer>
 </div></body></html>`
 }
@@ -309,7 +342,7 @@ export function renderIssueEmail(issue) {
   const help = config.whatsapp || config.helpEmail ? `<div style="margin:24px 0 0;padding:20px;border-radius:12px;background:#141414;color:#fff">
 <span style="background:${RED};color:#fff;padding:4px 8px;border-radius:5px;font:800 11px Arial;letter-spacing:.14em">GET HELP</span>
 <p style="margin:12px 0 8px;font:800 22px Georgia,serif">${HELP_TITLE}</p><p style="margin:0 0 8px;color:#e8e5df">${HELP_TEXT} ${HELP_NOTE}</p>
-${config.whatsapp ? `<a href="${esc(waLink())}" style="display:inline-block;background:#1fa855;color:#fff;padding:11px 16px;border-radius:8px;font-weight:700;text-decoration:none;margin:6px 8px 0 0">Chat on WhatsApp</a>` : ''}${config.helpEmail ? `<a href="${esc(mailLink())}" style="display:inline-block;background:#fff;color:#121212;padding:11px 16px;border-radius:8px;font-weight:700;text-decoration:none;margin-top:6px">Send an email</a>` : ''}</div>` : ''
+${config.whatsapp ? `<a href="${esc(waLink())}" style="display:inline-block;background:#1fa855;color:#fff;padding:11px 16px;border-radius:8px;font-weight:700;text-decoration:none;margin:6px 8px 0 0">Chat on WhatsApp</a>` : ''}${config.helpEmail ? `<a href="${esc(mailLink())}" style="display:inline-block;background:#fff;color:#121212;padding:11px 16px;border-radius:8px;font-weight:700;text-decoration:none;margin-top:6px">Send an email</a>` : ''}<p style="margin:12px 0 0"><a href="${config.siteUrl}/services/" style="color:#fff;font-weight:700">See packages and prices</a></p></div>` : ''
   return `<p style="color:${MUTED};font-size:13px;letter-spacing:.1em">${shortDate(issue.date)} · <a href="${config.siteUrl}/issues/${issue.slug}/" style="color:${MUTED}">Read on the web</a></p>
 <h1 style="font:800 28px/1.1 Georgia,serif;margin:6px 0 0">${esc(issue.title)}</h1>
 ${head(RED, 'Skip this week', `${plural(p.skip.length, 'AI story', 'AI stories')} you can safely ignore.`)}${skips}
@@ -323,6 +356,80 @@ ${t ? head(PURPLE, 'Try this', 'A practical action you can do this week.') + try
 <a href="${config.repoUrl}" style="display:inline-block;background:${GREEN};color:#fff;padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none">Use it</a></div>
 ${help}
 <p style="margin-top:24px;color:${MUTED};font-size:13px">You get this because you signed up at ${esc(config.siteUrl.replace(/^https?:\/\//, ''))}. Forward it to someone drowning in AI news.</p>`
+}
+
+
+/* ---------- Services ---------- */
+
+const PLANS = [
+  { id: 'audit', who: 'Individuals, founders, professionals, small businesses', name: '5-Day Time Audit',
+    ghs: 'GHS 2,500', usd: '$350', unit: '',
+    items: ['We review how you or your team work today', 'We find your biggest time leaks', 'We tell you what to eliminate, simplify or automate', 'You get a time and money savings estimate'],
+    credit: '100% of the audit fee is credited if you go ahead with a 30-day package.',
+    cta: 'Book the 5-Day Time Audit', msg: 'Hi, I want to book the Aletse 5-Day Time Audit.' },
+  { id: 'personal', main: true, who: 'Founders, executives, busy professionals', name: 'Aletse Personal: 30-Day Time Recovery',
+    ghs: 'GHS 10,000', usd: '$1,200', unit: '',
+    items: ['Up to 3 high-impact workflows eliminated, simplified or automated', 'Admin, follow ups, scheduling, reporting, research, communication', 'Built, tested and handed over with training', 'Before and After report on day 30'],
+    cta: 'Start Aletse Personal', msg: 'Hi, I am interested in Aletse Personal: 30-Day Time Recovery.' },
+  { id: 'business', main: true, who: 'SMEs, clinics, schools, agencies and teams', name: 'Aletse Business: 30-Day Team Time Recovery',
+    ghs: 'GHS 25,000', usd: '$3,000', unit: '',
+    items: ['Up to 3 high-impact team workflows automated', 'Client onboarding, invoicing, reporting, data entry, follow ups, internal admin', 'Staff training, monitoring and refinement', 'Efficiency report with hours recovered and value'],
+    cta: 'Start Aletse Business', msg: 'Hi, I am interested in Aletse Business: 30-Day Team Time Recovery for my organisation.' },
+  { id: 'care', who: 'Existing Aletse clients', name: 'Aletse Care',
+    ghs: 'GHS 2,000', usd: '$300', unit: '/month',
+    items: ['Monitoring and maintenance', 'Fixes and updates when your tools change', '1 minor workflow improvement every month'],
+    cta: 'Ask about Aletse Care', msg: 'Hi, I am an Aletse client and I want to ask about Aletse Care.' },
+]
+
+const JOURNEY = [
+  ['Days 1 to 5', 'Find where your time goes', 'We look at what you or your team actually do to hit your targets, and spot the waste.', ['Repetitive work', 'Unnecessary steps', 'Manual data entry', 'Follow ups', 'Reporting', 'Admin', 'Communication']],
+  ['Days 6 and 7', 'Your time saving plan', 'What you do now, what is wasting time, what we will change, and how much time you get back. You approve the plan before we build anything.', []],
+  ['Days 8 to 20', 'We build your system', 'Around the tools you already use. Where it matters, important actions wait for your approval before the system completes them.', ['Email', 'WhatsApp', 'Spreadsheets', 'Forms', 'Calendars', 'Accounting', 'CRM', 'Customer records', 'Reporting']],
+  ['Days 21 to 27', 'Test, run and improve', 'We put it into real use, watch it, fix problems and refine it until it works in your actual environment.', []],
+  ['Days 28 to 30', 'Handover and training', 'We train you or your team, with simple instructions on how to use it and what to do if something needs attention.', []],
+  ['Day 30', 'Before and After report', 'Time before, time after, hours recovered, faster processes, errors reduced, estimated yearly time recovered and, where measurable, its money value.', []],
+]
+
+function servicesPage() {
+  const price = (p) => `<p class="price">From <b class="ghs">${p.ghs}</b><b class="usd">${p.usd}</b>${p.unit}</p>`
+  const plans = PLANS.map((p) => `<div class="plan${p.main ? ' main' : ''}" id="${p.id}"><span class="who">${esc(p.who)}</span><h3>${esc(p.name)}</h3>${price(p)}
+<ul>${p.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>${p.credit ? `<p class="credit">${esc(p.credit)}</p>` : ''}
+<a class="btn ${p.main ? 'b-red' : 'btn-line'}" href="${esc(waLink(p.msg))}" rel="noopener">${esc(p.cta)} ${I.arrow}</a></div>`).join('')
+  const steps = JOURNEY.map(([when, h, p, tags]) => `<li><span class="when">${when}</span><h3>${h}</h3><p>${p}</p>${tags.length ? `<div class="tags">${tags.map((x) => `<span>${x}</span>`).join('')}</div>` : ''}</li>`).join('')
+  const gains = ['Less repetitive work', 'Faster processes', 'Fewer forgotten follow ups', 'Fewer copy and paste mistakes', 'Less admin pressure', 'More output from the same team', 'More time for customers and growth', 'More time outside work']
+  const body = `
+<section class="screen svc-hero"><span class="eyebrow">Aletse for business</span><h1>Automate the work.<br><span>Keep the life.</span></h1>
+<p class="lead">You should not spend your best hours on repetitive work. We find the work eating your time, fix what can be fixed, build the system for you, and measure the result.</p>
+<p class="promise">You don't have to learn technology. We build and run it with you.</p>
+<div class="actions" style="display:grid;gap:10px;margin-top:26px"><a class="btn b-red" href="#plans">See packages and prices ${I.arrow}</a>
+<a class="btn btn-wa" href="${esc(waLink('Hi, I want to talk about Aletse for my business.'))}" rel="noopener">${I.wa} Talk to us on WhatsApp</a></div></section>
+
+<section class="screen"><span class="eyebrow">How we think</span><h2 class="svc-h">We find the work you should skip. Then we automate what's left.</h2>
+<p class="lead">You are spending time every week on things that could be done faster or not at all. We find those tasks, redesign them, and build systems to handle them. Aletse does not automate for the sake of automation: first we eliminate and simplify, then we automate.</p>
+<div class="tags" style="margin-top:18px"><span>Find the waste</span><span>Fix the process</span><span>Automate the work</span><span>Measure the result</span></div></section>
+
+<section class="screen"><span class="eyebrow">Your 30 days</span><h2 class="svc-h">What happens, day by day</h2><ol class="steps">${steps}</ol></section>
+
+<section class="screen" id="plans"><span class="eyebrow">Packages</span><h2 class="svc-h">Choose where to start</h2>
+<div class="cur" role="group" aria-label="Currency"><button type="button" data-set="ghs" aria-pressed="true">Ghana (GHS)</button><button type="button" data-set="usd" aria-pressed="false">International (USD)</button></div>
+<div class="plans">${plans}</div>
+<p class="fineprint">Prices are starting points. Your final price depends on the number and complexity of workflows, the tools involved and how much we implement. You get a fixed quote before any work starts. Payment by mobile money, bank transfer or card.</p></section>
+
+<section class="screen"><span class="eyebrow">The result</span><h2 class="svc-h">What you should notice</h2><div class="gains">${gains.map((g) => `<div>${g}</div>`).join('')}</div></section>
+
+<section class="screen"><span class="eyebrow">Trust</span><h2 class="svc-h">Your business stays yours</h2><ul class="trust">
+<li><b>You approve before we build.</b>Nothing is built until you sign off the plan.</li>
+<li><b>Important actions wait for you.</b>Where it matters, the system asks for your approval before it sends, pays or deletes.</li>
+<li><b>Your data stays in your accounts.</b>We build on the tools you already use, and you own everything we build. NDA available.</li>
+<li><b>Measured, not promised.</b>Day 30 ends with a Before and After report, so you see the hours recovered in numbers.</li></ul></section>
+
+<section class="screen" style="min-height:auto"><div class="help" style="margin-top:0"><span class="kicker b-red">Ready?</span><h2>Get your time back.</h2>
+<p>Start with the 5-Day Time Audit. We find your biggest time leaks and show you what can be fixed. If you go ahead with a 30-day package, the audit fee is credited in full.</p>
+<div class="actions"><a class="btn btn-wa" href="${esc(waLink('Hi, I want to book the Aletse 5-Day Time Audit.'))}" rel="noopener">${I.wa} Book on WhatsApp ${I.arrow}</a>
+<a class="btn btn-mail" href="${esc(mailLink('Booking the Aletse 5-Day Time Audit'))}">${I.mail} Book by email ${I.arrow}</a></div></div></section>
+<script>(function(){var r=document.documentElement,b=document.querySelectorAll('.cur button');function set(c){r.setAttribute('data-cur',c);b.forEach(function(x){x.setAttribute('aria-pressed',String(x.dataset.set===c))})}
+var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}set(tz==='Africa/Accra'?'ghs':'usd');b.forEach(function(x){x.addEventListener('click',function(){set(x.dataset.set)})})})();</script>`
+  return page({ title: `Aletse for business: Automate the work. Keep the life.`, description: 'We find the work you should skip, then automate what is left. 5-Day Time Audit, 30-day Personal and Business packages, and Aletse Care.', path: '/services/', body })
 }
 
 /* ---------- Pages ---------- */
@@ -359,6 +466,7 @@ export function build() {
     title: `Archive | ${config.siteName}`, description: 'Every past issue of Aletse Weekly.', path: '/archive/',
     body: `<section class="screen" style="min-height:auto"><h1 style="font-size:44px">Archive</h1><p class="promise">${PROMISE}</p><ul class="archive">${issues.map((i) => `<li><a href="/issues/${i.slug}/">${esc(i.title)}</a><span>${niceDate(i.date)} · ${esc(i.summary)}</span></li>`).join('')}</ul></section>` + skillHelpScreen(),
   }))
+  write('services/index.html', servicesPage())
   write('feed.xml', rss(issues))
   write('404.html', page({ title: `Not found | ${config.siteName}`, description: 'Page not found.', path: '/404', body: '<section class="screen" style="min-height:auto"><h1 style="font-size:40px">Page not found</h1><p><a href="/">Go to the latest issue</a></p></section>' }))
   console.log(`Built ${issues.length} issue(s) into site/dist`)

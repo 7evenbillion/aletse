@@ -81,8 +81,41 @@ footer .mark{align-items:center}footer nav{display:flex;justify-content:center;g
 footer nav a{text-decoration:none}footer small{display:block;margin-top:14px;color:var(--muted);font-size:13px;line-height:1.5}
 .archive{list-style:none;padding:0;margin:20px 0 0}.archive li{padding:16px 0;border-bottom:1px solid var(--line)}
 .archive a{font:800 20px/1.25 var(--serif);text-decoration:none}.archive span{display:block;margin-top:4px;color:var(--muted);font-size:15px}
+
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+.svc-hero h1{font-size:clamp(44px,11vw,72px);line-height:1;font-weight:800}
+.svc-hero h1 span{display:inline-block;margin-top:12px;background:var(--red);color:#fff;font-style:italic;font-weight:700;padding:4px 14px 8px;border-radius:6px;font-size:.9em}
+.lead{font-size:19px;line-height:1.55;margin:22px 0 0}
+.svc-h{font-size:clamp(30px,7vw,42px);line-height:1.06;font-weight:800;margin:0 0 14px}
+.eyebrow{display:block;font:800 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+.steps{list-style:none;margin:22px 0 0;padding:0;counter-reset:s}
+.steps li{position:relative;padding:0 0 22px 58px;border-left:2px solid var(--line);margin-left:20px}
+.steps li:last-child{border-left-color:transparent;padding-bottom:0}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:-21px;top:-2px;width:40px;height:40px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font:800 16px var(--sans)}
+.steps .when{font:800 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.steps h3{font-size:22px;margin:2px 0 6px}.steps p{margin:0;font-size:16px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.tags span{font-size:13px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;background:var(--paper)}
+.cur{display:inline-flex;border:1.5px solid var(--ink);border-radius:999px;padding:3px;margin:6px 0 18px}
+.cur button{border:0;background:transparent;font:700 14px var(--sans);padding:8px 16px;border-radius:999px;cursor:pointer;color:var(--ink)}
+.cur button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.plans{display:grid;gap:14px}
+.plan{border:1.5px solid var(--line);border-radius:14px;padding:20px;background:var(--paper)}
+.plan.main{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.plan .who{font-size:14px;color:var(--muted)}
+.plan h3{font-size:24px;line-height:1.15;margin:4px 0 8px}
+.plan .price{font:800 15px var(--sans);margin:12px 0 14px}.plan .price b{font-size:28px;letter-spacing:-.02em}
+.plan ul{margin:0 0 16px;padding-left:18px;font-size:15.5px}.plan li{margin:0 0 5px}
+.plan .credit{font-size:14px;background:var(--green-soft);color:var(--green);padding:8px 12px;border-radius:8px;margin:0 0 14px;font-weight:600}
+.btn-line{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.fineprint{font-size:14px;color:var(--muted);margin-top:14px}
+.gains{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.gains div{padding:14px;border-radius:12px;background:var(--paper);border:1px solid var(--line);font-weight:600;font-size:15px;line-height:1.35}
+.gains div::before{content:"✓";display:block;color:var(--green);font-weight:800;margin-bottom:4px}
+.trust{list-style:none;padding:0;margin:18px 0 0}.trust li{padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}.trust b{display:block}
+[data-cur="usd"] .ghs,[data-cur="ghs"] .usd,:root:not([data-cur]) .usd{display:none}
+@media (min-width:721px){.plans{grid-template-columns:1fr 1fr}}
 </style></head><body><div class="wrap">
-<header class="top"><a class="mark" href="/" aria-label="Aletse Weekly home"><b>Aletse</b><i>WEEKLY</i></a><nav><a href="/archive/">Archive</a><a class="hot" href="/#help">Get help</a></nav></header>
+<header class="top"><a class="mark" href="/" aria-label="Aletse Weekly home"><b>Aletse</b><i>WEEKLY</i></a><nav><a href="/archive/">Archive</a><a class="hot" href="/services/">Get help</a></nav></header>
 <section class="screen hero"><h1>Ignore most AI news.<br><span>Here's what's left.</span></h1>
 <p class="promise">Every Monday: the hype you can safely skip, the few things worth your time, and one thing worth trying.</p><form class="join" id="join" action="https://app.kit.com/forms/10256810/subscriptions" method="post">
 <label for="join-email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="2"/></svg><span style="position:absolute;left:-9999px">Email</span></label>
@@ -112,8 +145,8 @@ footer nav a{text-decoration:none}footer small{display:block;margin-top:14px;col
 <p>Aletse is a free skill for Claude Code. Paste any repo, skill, MCP server or AI tool and it reads the real source, then tells you what it touches, the risk, and whether to use it, wait, or skip it. In a blind test of 30 questions it beat the same AI without it 28 times.</p>
 <div class="cmd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>npx skills add 7evenbillion/aletse --skill aletse</span></div>
 <a class="btn b-green" href="https://github.com/7evenbillion/aletse" rel="noopener">Use it <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-<div class="help"><span class="kicker b-red">Get help</span><h2>Want AI doing real work in your business?</h2><p>We set up AI tools, skills and automations that save you hours every week: customer replies, documents, reports, follow ups.</p><p class="note">Tell us what eats your time and we'll show you what AI can take off your plate.</p><div class="actions"><a class="btn btn-wa" href="https://wa.me/233243222058?text=Hi%2C%20I%20read%20Aletse%20Weekly%20and%20I%20want%20help%20putting%20AI%20to%20work%20in%20my%20business." rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3z"/></svg> Chat on WhatsApp <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn btn-mail" href="mailto:info@cedimaker.com?subject=AI%20help%20for%20my%20business%20(from%20Aletse%20Weekly)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="2"/></svg> Send an email <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div>
+<div class="help"><span class="kicker b-red">Get help</span><h2>Want AI doing real work in your business?</h2><p>We set up AI tools, skills and automations that save you hours every week: customer replies, documents, reports, follow ups.</p><p class="note">Tell us what eats your time and we'll show you what AI can take off your plate.</p><div class="actions"><a class="btn btn-wa" href="https://wa.me/233243222058?text=Hi%2C%20I%20read%20Aletse%20Weekly%20and%20I%20want%20help%20putting%20AI%20to%20work%20in%20my%20business." rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3z"/></svg> Chat on WhatsApp <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn btn-mail" href="mailto:info@cedimaker.com?subject=AI%20help%20for%20my%20business%20(from%20Aletse%20Weekly)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="2"/></svg> Send an email <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn btn-ghost" href="/services/">See packages and prices <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div>
 </section>
-<footer><a class="mark" href="/" aria-label="Aletse Weekly home"><b>Aletse</b><i>WEEKLY</i></a><nav><a href="/archive/">Archive</a><a href="https://github.com/7evenbillion/aletse">The skill</a><a class="c-red" href="/#help">Help</a></nav>
+<footer><a class="mark" href="/" aria-label="Aletse Weekly home"><b>Aletse</b><i>WEEKLY</i></a><nav><a href="/archive/">Archive</a><a href="https://github.com/7evenbillion/aletse">The skill</a><a class="c-red" href="/services/">Services</a></nav>
 <small>Ignore most AI news. Here's what's left. Written with the open source Aletse skill, checked against official sources, approved by a human.</small></footer>
 </div></body></html>
