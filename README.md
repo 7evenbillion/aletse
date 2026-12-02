@@ -118,3 +118,7 @@ We set up AI tools, skills and automations for businesses. [Get help](https://al
 ## License
 
 MIT. Built by [@7evenbillion](https://github.com/7evenbillion).
+
+## Translations
+
+- [Bahasa Indonesia](README.id.md)
