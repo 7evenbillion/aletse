@@ -25,17 +25,45 @@ if (mode === 'issue') {
   messages.push(arg || 'Aletse alert')
 } else { console.error('Usage: issue <file> | alert <text>'); process.exit(1) }
 
-if (!key) {
-  console.log('CALLMEBOT_APIKEY not set: dry run, nothing sent.\n')
+const tgToken = process.env.TELEGRAM_BOT_TOKEN
+if (!key && !tgToken) {
+  console.log('Neither CALLMEBOT_APIKEY nor TELEGRAM_BOT_TOKEN set: dry run, nothing sent.\n')
   for (const m of messages) console.log(m.slice(0, 400) + '\n---')
   process.exit(0)
 }
 let failed = false
-for (const m of messages) {
-  const url = `https://api.callmebot.com/whatsapp.php?phone=${encodeURIComponent(phone)}&apikey=${encodeURIComponent(key)}&text=${encodeURIComponent(m.slice(0, 3800))}`
-  const res = await fetch(url)
-  console.log(`WhatsApp ${res.status}: ${(await res.text()).replace(/<[^>]+>/g, ' ').slice(0, 120)}`)
-  if (!res.ok) failed = true
-  await new Promise((r) => setTimeout(r, 4000))
+const pause = () => new Promise((r) => setTimeout(r, 4000))
+
+// Telegram: needs a token from @BotFather. The chat id is found automatically
+// from the latest message you sent to the bot (send it /start once).
+async function telegram() {
+  let chat = process.env.TELEGRAM_CHAT_ID
+  if (!chat) {
+    const u = await (await fetch(`https://api.telegram.org/bot${tgToken}/getUpdates`)).json()
+    const hit = [...(u.result || [])].reverse().find((x) => x.message && x.message.chat)
+    chat = hit && hit.message.chat.id
+  }
+  if (!chat) { console.error('Telegram: no chat found. Open the bot and send it /start, then rerun.'); failed = true; return }
+  for (const m of messages) {
+    const res = await fetch(`https://api.telegram.org/bot${tgToken}/sendMessage`, {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ chat_id: chat, text: m.slice(0, 4000), disable_web_page_preview: true }),
+    })
+    console.log(`Telegram ${res.status}`)
+    if (!res.ok) failed = true
+  }
 }
+
+async function whatsapp() {
+  for (const m of messages) {
+    const url = `https://api.callmebot.com/whatsapp.php?phone=${encodeURIComponent(phone)}&apikey=${encodeURIComponent(key)}&text=${encodeURIComponent(m.slice(0, 3800))}`
+    const res = await fetch(url)
+    console.log(`WhatsApp ${res.status}: ${(await res.text()).replace(/<[^>]+>/g, ' ').slice(0, 120)}`)
+    if (!res.ok) failed = true
+    await pause()
+  }
+}
+
+if (tgToken) await telegram()
+if (key) await whatsapp()
 process.exit(failed ? 1 : 0)
