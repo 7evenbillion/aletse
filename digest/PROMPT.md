@@ -74,11 +74,14 @@ summary: (one sentence, under 160 characters: what to ignore, what matters, what
 
 ## Social posts
 
-Also write `digest/social/YYYY-MM-DD.md` with three ready-to-paste posts. Each leads with a skip, then gives the one thing worth doing. No links except the site link (the `siteUrl` value in `site/config.json`):
+Also write `digest/social/YYYY-MM-DD.md` with four ready-to-paste posts. Each leads with a skip, then gives the one thing worth doing. No links except the site link (the `siteUrl` value in `site/config.json`):
 
 1. X: one post under 270 characters.
 2. LinkedIn: 80 to 120 words, plain, ends with the site link.
 3. WhatsApp Status: 3 short lines and the site link.
+4. Discord (for AI community servers): 2 to 4 short lines in a casual voice, written as something useful to chat about, not an ad. Lead with the one surprising fact or the Skip, ask a question at the end, and put the site link last. Never use @everyone or @here. The owner posts it only where the server's rules allow self-promotion.
+
+Hacker News is NOT part of the weekly set: HN flags repeat self-promotion. Do not write an HN post unless an issue contains a story that is genuinely HN-worthy; in that case add a section '5. Hacker News (optional)' with a title of the primary source article (not Aletse), and say why it deserves HN. The one-time Show HN launch post lives in `digest/social/hn-launch.md`.
 
 ## Hand off
 
