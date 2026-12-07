@@ -17,6 +17,7 @@ jobs:
       - name: Alert if today's issue is missing
         env:
           CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: |
           TODAY=$(date -u +%F)
           if [ -f "digest/issues/$TODAY.md" ]; then echo "Issue $TODAY exists."; exit 0; fi

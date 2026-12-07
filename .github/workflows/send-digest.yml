@@ -38,6 +38,7 @@ jobs:
         if: always()
         env:
           CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: |
           if [ -n "${{ github.event.inputs.issue }}" ]; then
             NEW="digest/issues/${{ github.event.inputs.issue }}.md"
