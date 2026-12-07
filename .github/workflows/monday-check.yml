@@ -1,0 +1,23 @@
+name: Monday issue check
+
+# Safety net: if no issue exists for today by 08:30 UTC on Monday, WhatsApp the owner.
+on:
+  schedule:
+    - cron: '30 8 * * 1'
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Alert if today's issue is missing
+        env:
+          CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
+        run: |
+          TODAY=$(date -u +%F)
+          if [ -f "digest/issues/$TODAY.md" ]; then echo "Issue $TODAY exists."; exit 0; fi
+          node site/notify-whatsapp.mjs alert "Aletse Weekly: no issue for $TODAY was merged by 08:30 UTC. The Monday automation failed. Open your Claude session and say: run the Aletse Weekly job now."
