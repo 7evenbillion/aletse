@@ -79,7 +79,7 @@ Also write `digest/social/YYYY-MM-DD.md` with four ready-to-paste posts. Each le
 1. X: one post under 270 characters.
 2. LinkedIn: 80 to 120 words, plain, ends with the site link.
 3. WhatsApp Status: 3 short lines and the site link.
-4. Discord (for AI community servers): 2 to 4 short lines in a casual voice, written as something useful to chat about, not an ad. Lead with the one surprising fact or the Skip, ask a question at the end, and put the site link last. Never use @everyone or @here. The owner posts it only where the server's rules allow self-promotion.
+4. Discord, weekly, for the #ai-discussion channel of the Claude Official server: 2 to 4 short lines in a casual voice, written as something useful to chat about, not an ad. Lead with the one surprising fact or the Skip, ask a question at the end. NO LINKS AND NO MENTION OF Aletse, the newsletter, the skill or any services: that server removes project links outside its Projects channels and bans selling services. Never use @everyone or @here. Check every factual claim is stated precisely (for example, quantum computers exist; say 'far bigger than anything built', not 'does not exist').
 
 Hacker News is NOT part of the weekly set: HN flags repeat self-promotion. Do not write an HN post unless an issue contains a story that is genuinely HN-worthy; in that case add a section '5. Hacker News (optional)' with a title of the primary source article (not Aletse), and say why it deserves HN. The one-time Show HN launch post lives in `digest/social/hn-launch.md`.
 
