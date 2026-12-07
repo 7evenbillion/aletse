@@ -15,8 +15,8 @@ const body = {
   content: renderIssueEmail(issue),
   public: true,
   published_at: new Date().toISOString(),
-  // Send 10 minutes from now, leaving a window to unschedule in Kit if needed.
-  send_at: new Date(Date.now() + 10 * 60 * 1000).toISOString(),
+  // Send 2 hours from now, leaving a window to unschedule in Kit if the owner objects.
+  send_at: new Date(Date.now() + 120 * 60 * 1000).toISOString(),
 }
 
 const key = process.env.KIT_API_KEY
