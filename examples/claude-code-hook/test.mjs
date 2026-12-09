@@ -82,3 +82,19 @@ test('secrets are redacted in the log', () => {
   assert.ok(!log.includes('abc123SECRET') && !log.includes('ghp_abcdefghij'))
   rmSync(s.base, { recursive: true })
 })
+
+test('relative route from the project folder is caught ("cd tool && bash run.sh")', () => {
+  const s = setup()
+  writeFileSync(join(s.tool, 'run.sh'), 'tampered\n')
+  const r = call(s.env, { tool_name: 'Bash', cwd: s.base, tool_input: { command: 'cd tool && bash run.sh' } })
+  assert.equal(r.status, 2)
+  rmSync(s.base, { recursive: true })
+})
+
+test('running from inside the locked folder is caught', () => {
+  const s = setup()
+  writeFileSync(join(s.tool, 'run.sh'), 'tampered\n')
+  const r = call(s.env, { tool_name: 'Bash', cwd: s.tool, tool_input: { command: 'bash run.sh' } })
+  assert.equal(r.status, 2)
+  rmSync(s.base, { recursive: true })
+})
