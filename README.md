@@ -66,6 +66,8 @@ node skills/aletse/scripts/verify.mjs <installed folder>   # exit 0 = unchanged,
 
 What it does not do: it does not make a bad tool safe, it cannot stop prompt injection aimed at the reviewing model, and it cannot pin a remote MCP server or an unversioned package (it flags those as `CANNOT PIN`). Enforcement belongs in your host, outside the model. Test: `node --test skills/aletse/scripts/test.mjs`.
 
+Want enforcement outside the model? [`examples/claude-code-hook`](examples/claude-code-hook) is a reference Claude Code hook that blocks a locked tool that changed after review and keeps a tamper-evident log of every action.
+
 ## Why it is different
 
 - **Verdict first.** Most AI answers hedge. Aletse decides, and says why in one line.
