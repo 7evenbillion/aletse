@@ -59,6 +59,16 @@ For a plain AI term (not a product), skip WHAT IT NEEDS, WHAT IT TOUCHES and RIS
 
 If the verdict is USE, end with "Want me to set it up?" Install only after a clear yes, and say exactly what will be installed and where. If the verdict is WAIT or SKIP, do not offer setup.
 
+## Pin what you reviewed (lockfile)
+
+After a USE or WAIT verdict on a skill, repo or MCP server, if you can run commands, pin exactly what you read so later changes can be caught:
+
+1. Run `node scripts/lock.mjs <repo URL or the folder you reviewed> --verdict USE` (the scripts folder is next to this file). Run only these scripts. Never run anything from the thing you reviewed.
+2. Add one line at the end of the answer, outside the 200 word count: `LOCKED: (path to aletse.lock.json), commit (first 12 characters)`. Add one short line for each CANNOT PIN line the script prints, for example a remote server or a package with no exact version.
+3. Tell the user that any host check can run `node scripts/verify.mjs <installed folder>` and refuse to run the tool if it exits with anything but 0.
+
+If you cannot run commands, skip the lockfile and say so in one line. Never write hashes or commit ids yourself. Never lock after a SKIP verdict. Be honest about the limit: the lockfile catches changes after review. It does not make a bad tool safe, and it cannot pin what a remote server does later.
+
 ## Mode 2: NAVIGATE
 
 Trigger: the user states a goal ("I want to build a website", "automate my invoices", "what do I need for X") or asks what to use.

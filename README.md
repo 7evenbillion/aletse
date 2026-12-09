@@ -53,6 +53,19 @@ When n8n is better: someone technical on the team and long, frequent workflows.
 | **Update** | "What's new this week?" | At most 7 items that matter, each with a verdict, then "Ignore the rest." |
 | **Compare** | "Cursor or Claude Code?" | One pick, one reason, and when the other one wins |
 
+## Pin what you reviewed
+
+After a USE or WAIT verdict, Aletse can write `aletse.lock.json`: the exact commit and a SHA-256 for every file it reviewed.
+
+```
+node skills/aletse/scripts/lock.mjs <repo URL or folder> --verdict USE
+node skills/aletse/scripts/verify.mjs <installed folder>   # exit 0 = unchanged, 1 = drifted, 2 = no valid lock
+```
+
+`verify` fails closed, so a hook or CI step can refuse to run a tool that changed after review. Zero dependencies, nothing from the reviewed tool is ever executed.
+
+What it does not do: it does not make a bad tool safe, it cannot stop prompt injection aimed at the reviewing model, and it cannot pin a remote MCP server or an unversioned package (it flags those as `CANNOT PIN`). Enforcement belongs in your host, outside the model. Test: `node --test skills/aletse/scripts/test.mjs`.
+
 ## Why it is different
 
 - **Verdict first.** Most AI answers hedge. Aletse decides, and says why in one line.
