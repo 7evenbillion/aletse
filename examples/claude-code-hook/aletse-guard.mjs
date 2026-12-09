@@ -6,7 +6,7 @@
 // Reference example, not a security product. See README.md in this folder for limits.
 import { readFileSync, existsSync, mkdirSync, appendFileSync, readdirSync } from 'node:fs'
 import { homedir } from 'node:os'
-import { join, resolve, dirname, sep } from 'node:path'
+import { join, resolve, dirname, sep, relative } from 'node:path'
 import { createHash } from 'node:crypto'
 import { fileURLToPath } from 'node:url'
 import { hashTree, treeHash, compare, DEFAULT_LOCK } from '../../skills/aletse/scripts/lib.mjs'
@@ -43,15 +43,20 @@ function loadConfig(cwd) {
   return { locked: [] }
 }
 
-// Heuristic: does this tool call touch a locked tool?
-function touches(entry, tool, input) {
+// Heuristic: does this tool call touch a locked tool? Errs on the side of "yes".
+function touches(entry, tool, input, cwd) {
   const dir = resolve(entry.dir)
   const text = JSON.stringify(input || {})
   if (text.includes(dir)) return true
+  // Running from inside the locked folder, so relative paths like "bash run.sh" reach it.
+  if ((resolve(cwd) + sep).startsWith(dir + sep)) return true
+  // Relative route from the working folder, e.g. "cd tool && bash run.sh".
+  const rel = relative(resolve(cwd), dir)
+  if (rel && !rel.startsWith('..') && text.includes(rel)) return true
   if (entry.name && tool === 'Skill' && input && input.skill === entry.name) return true
   if (entry.name && tool.startsWith(`mcp__${entry.name}__`)) return true
   const fp = input && (input.file_path || input.path)
-  return typeof fp === 'string' && (resolve(fp) + sep).startsWith(dir + sep)
+  return typeof fp === 'string' && (resolve(cwd, fp) + sep).startsWith(dir + sep)
 }
 
 function check(entry) {
@@ -77,7 +82,7 @@ function main() {
 
   const reasons = []
   for (const entry of cfg.locked || []) {
-    if (cfg.strict || touches(entry, tool, input)) {
+    if (cfg.strict || touches(entry, tool, input, ev.cwd || process.cwd())) {
       const problem = check(entry)
       if (problem) reasons.push(problem)
     }

@@ -25,7 +25,7 @@ Check the log any time: `node examples/claude-code-hook/verify-log.mjs`. Tests: 
 
 ## What "touches" means
 
-A call counts as touching a locked tool when its input contains the tool's folder path, a file path inside that folder, the skill's name in a `Skill` call, or an MCP tool named `mcp__<name>__...`. This is a heuristic. A tool that is reached some other way will not be caught, which is what `strict` is for.
+A call counts as touching a locked tool when it runs from inside the tool's folder, its input contains the folder path or the relative route to it from the working folder (for example `cd tool`), a file path inside that folder, the skill's name in a `Skill` call, or an MCP tool named `mcp__<name>__...`. This is a heuristic. A tool that is reached some other way will not be caught, which is what `strict` is for.
 
 ## Honest limits
 
@@ -34,4 +34,4 @@ A call counts as touching a locked tool when its input contains the tool's folde
 - **Remote MCP servers cannot be pinned.** A hash of local files says nothing about what a remote server does later.
 - **Prompt injection aimed at the reviewing model is not solved here.** Hash checks only catch changes after review.
 - The log stores a redacted, truncated summary of each call (tokens and obvious keys are removed). Keep the file private anyway.
-- Tested with unit tests against the hook protocol. Run it on a throwaway project first before trusting it with real work.
+- Tested with unit tests and one live Claude Code run (allowed an unchanged tool, blocked a changed one, log chain intact). A live run also found that relative paths slipped past the first version; that is fixed, but matching stays a heuristic, so use `strict` when in doubt.
