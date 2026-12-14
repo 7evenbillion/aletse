@@ -40,7 +40,7 @@ Pick and write the issue:
 Whole issue under 420 words.
 ${feedback ? `\nYour last answer had these problems, fix them all:\n${feedback}\n` : ''}
 JSON shape:
-{"title":"","summary":"","skip":[{"thing":"","why":"","id":0}],"worth":[{"name":"under 50 characters","text":"one to three sentences","who":"everyone | small businesses | builders","verdict":"USE | WAIT | SKIP","verdict_why":"one line","id":0}],"try":{"title":"under 45 characters","text":"two or three sentences: why, then the exact first step","id":0},"social":{"x":"","linkedin":"","whatsapp":"","discord":""}}`
+{"title":"","summary":"","skip":[{"thing":"","why":"","id":0}],"worth":[{"name":"under 50 characters","text":"one to three sentences","who":"one or more of: everyone, small businesses, builders","verdict":"USE | WAIT | SKIP","verdict_why":"one line","id":0}],"try":{"title":"under 45 characters","text":"two or three sentences: why, then the exact first step","id":0},"social":{"x":"","linkedin":"","whatsapp":"","discord":""}}`
 }
 
 const DASH = /[–—]|\s-\s/
@@ -101,13 +101,17 @@ function check(d) {
 
 const clean = (s = '') => String(s).replace(/\s*[–—]\s*/g, ', ').replace(/\s+-\s+/g, ', ').replace(/ ,/g, ',').trim()
 
+const label = (t) => clean(t).replace(/[.:\s]+$/, '')
+const who = (t) => clean(t).split(/\s*[|/]\s*/).filter(Boolean).join(', ')
+const oneLine = (t) => { const c = clean(t).replace(/^(The|This) (page|source|article) (explicitly )?(states|says|confirms) (that )?/i, ''); const m = c.match(/^.*?[.!?](\s|$)/); return (m ? m[0] : c).trim() }
+
 function render(d) {
   const L = []
   L.push('---', `title: ${clean(d.title)}`, `date: ${date}`, `summary: ${clean(d.summary)}`, '---', '', '## Skip this week', '')
-  for (const s of d.skip) L.push(`- **${clean(s.thing)}:** ${clean(s.why)}`)
+  for (const s of d.skip) L.push(`- **${label(s.thing)}:** ${clean(s.why)}`)
   L.push('', '## Worth your time', '')
   for (const w of d.worth) {
-    L.push(`### ${clean(w.name)}`, clean(w.text), `**Who it's for:** ${clean(w.who)}`, `**Verdict: ${w.verdict}.** ${clean(w.verdict_why)}`, `[Official source](${byId.get(+w.id).url})`, '')
+    L.push(`### ${clean(w.name)}`, clean(w.text), `**Who it's for:** ${who(w.who)}`, `**Verdict: ${w.verdict}.** ${oneLine(w.verdict_why)}`, `[Official source](${byId.get(+w.id).url})`, '')
   }
   L.push('## Try this', '', `### ${clean(d.try.title)}`, clean(d.try.text), '**Time:** 10 minutes', `[Do it now](${d.tryUrl || byId.get(+d.try.id).url})`, '')
   const issue = L.join('\n')
