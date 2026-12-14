@@ -105,8 +105,8 @@ async function verify(call, d) {
     const text = await pageText(it.url, 4500)
     if (!text) { result.problems.push(`Could not open ${it.url}, kept the feed wording.`); continue }
     try {
-      const v = parseJson(await call('You check facts. Use only the page text given. Answer with one JSON object only.',
-        `Draft: ${JSON.stringify({ name: w.name, text: w.text, verdict_why: w.verdict_why })}\nPage text from ${it.url}:\n${text}\n\nReturn {"confirmed": true or false, "name": "", "text": "one to three plain sentences that only state what the page says", "verdict_why": ""}. confirmed is false if the page does not describe this development. No dashes as punctuation.`, 700))
+      const v = parseJson(await call('You check facts. Use only the page text given. Answer with one JSON object only, no other words.',
+        `Draft: ${JSON.stringify({ name: w.name, text: w.text, verdict_why: w.verdict_why })}\nPage text from ${it.url}:\n${text}\n\nReturn {"confirmed": true or false, "name": "", "text": "one to three plain sentences that only state what the page says", "verdict_why": ""}. confirmed is false if the page does not describe this development. No dashes as punctuation.`, 3000))
       if (v.confirmed === false) { result.problems.push(`Page did not confirm "${w.name}", dropped it.`); w.drop = true; continue }
       if (v.text) w.text = v.text
       if (v.name && v.name.length <= 50) w.name = v.name
@@ -137,9 +137,11 @@ for (const prov of providers()) {
     await verify(prov.call, draft)
     if (draft.worth.length < 2) { result.problems.push(`${prov.name}: too few items confirmed at their source.`); continue }
     if (!(await reachable(byId.get(+draft.try.id).url))) { result.problems.push('Try link did not open.'); continue }
-    const { issue, social } = render(draft)
+    let { issue, social } = render(draft)
+    const undash = (t) => t.split('\n').map((l) => l === '---' ? l : l.replace(/(\S)\s*[–—]\s*/g, '$1, ').replace(/(\S)\s+-\s+/g, '$1, ')).join('\n')
+    issue = undash(issue); social = undash(social)
     if (words(issue.replace(/\(https?:[^)]+\)/g, '')) > 470) { result.problems.push(`${prov.name}: issue too long.`); continue }
-    if (DASH.test(issue.replace(/\(https?:[^)]+\)/g, '').replace(/^---$/gm, ''))) { result.problems.push(`${prov.name}: dashes left.`); continue }
+    if (DASH.test(issue.replace(/\(https?:[^)]+\)/g, '').replace(/^---$/gm, '').replace(/^\s*-\s/gm, ''))) { result.problems.push(`${prov.name}: dashes left.`); continue }
     writeFileSync(issuePath, issue); writeFileSync(socialPath, social)
     result.ok = true; result.provider = prov.name; result.title = clean(draft.title)
     log(`Written by ${prov.name}: ${result.title}`)
