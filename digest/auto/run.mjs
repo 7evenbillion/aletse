@@ -47,6 +47,24 @@ const DASH = /[–—]|\s-\s/
 const HYPE = /revolutionary|game.?changer|insane|mind.?blowing/i
 const words = (s) => (s.match(/\b[\w'’]+\b/g) || []).length
 
+// Small slips the model makes often; fixed here instead of asking again.
+function shorten(t, max) {
+  t = String(t || '').trim()
+  if (t.length <= max) return t
+  const cut = t.slice(0, max - 1)
+  const end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf(', '), cut.lastIndexOf('; '))
+  return (end > max * 0.5 ? cut.slice(0, end) : cut.slice(0, cut.lastIndexOf(' '))).replace(/[,;:\s]+$/, '') + '.'
+}
+function fixup(d) {
+  if (!d || typeof d !== 'object') return d
+  if (d.title && !/\.$/.test(d.title.trim())) d.title = d.title.trim() + '.'
+  if (d.summary) d.summary = shorten(d.summary, 160)
+  for (const w of d.worth || []) if (w.name && w.name.length > 50) w.name = shorten(w.name, 50).replace(/\.$/, '')
+  if (d.try?.title && d.try.title.length > 45) d.try.title = shorten(d.try.title, 45).replace(/\.$/, '')
+  for (const w of d.worth || []) if (w.verdict) w.verdict = String(w.verdict).toUpperCase().trim()
+  return d
+}
+
 function check(d) {
   const p = []
   if (!d || typeof d !== 'object') return ['Not a JSON object.']
@@ -119,7 +137,7 @@ async function verify(call, d) {
 for (const prov of providers()) {
   let feedback = '', draft = null
   try {
-    for (let attempt = 1; attempt <= 3; attempt++) {
+    for (let attempt = 1; attempt <= 5; attempt++) {
       let d
       try { d = parseJson(await prov.call(SYSTEM, composePrompt(feedback), 8000)) }
       catch (e) {
@@ -128,12 +146,13 @@ for (const prov of providers()) {
         log(`${prov.name}, try ${attempt}: invalid JSON.`)
         continue
       }
+      fixup(d)
       const p = check(d)
       if (!p.length) { draft = d; break }
       feedback = p.map((x) => `- ${x}`).join('\n')
       log(`${prov.name}, try ${attempt}: ${p.length} problems.`)
     }
-    if (!draft) { result.problems.push(`${prov.name} could not meet the rules after 3 tries: ${feedback}`); continue }
+    if (!draft) { result.problems.push(`${prov.name} could not meet the rules after 5 tries: ${feedback}`); continue }
     await verify(prov.call, draft)
     if (draft.worth.length < 2) { result.problems.push(`${prov.name}: too few items confirmed at their source.`); continue }
     if (!(await reachable(byId.get(+draft.try.id).url))) { result.problems.push('Try link did not open.'); continue }
