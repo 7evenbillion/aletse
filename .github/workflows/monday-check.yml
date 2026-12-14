@@ -1,10 +1,14 @@
 name: Monday issue check
 
-# Safety net: if no issue exists for today by 08:30 UTC on Monday, WhatsApp the owner.
+# Safety net: if no issue exists for today by 08:30 UTC on Monday, message the owner (Telegram and email through the command centre).
 on:
   schedule:
     - cron: '30 8 * * 1'
   workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
 
 jobs:
   check:
@@ -17,8 +21,8 @@ jobs:
       - name: Alert if today's issue is missing
         env:
           CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: |
           TODAY=$(date -u +%F)
           if [ -f "digest/issues/$TODAY.md" ]; then echo "Issue $TODAY exists."; exit 0; fi
-          node site/notify-whatsapp.mjs alert "Aletse Weekly: no issue for $TODAY was merged by 08:30 UTC. The Monday automation failed. Open your Claude session and say: run the Aletse Weekly job now."
+          MSG="No Aletse issue for $TODAY was published by 08:30 UTC. Open github.com/7evenbillion/aletse, tap Actions, choose 'Aletse Weekly (automatic)', tap Run workflow."
+          node site/notify-owner.mjs "Aletse Weekly is missing today" "$MSG" --email || node site/notify-whatsapp.mjs alert "$MSG"
