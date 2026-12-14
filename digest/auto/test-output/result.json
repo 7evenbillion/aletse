@@ -3,6 +3,6 @@
   "ok": false,
   "provider": null,
   "problems": [
-    "Command centre AI failed: 502 Claude (Anthropic): 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ci1ssDByZvRJChsyg59Hv\"}"
+    "Command centre AI failed: 502 Vercel AI Gateway (many models, no key): 403: {\"error\":{\"message\":\"Free tier users do not have access to this model. Buy AI Gateway Credit at https://vercel.com/d?to=%2F%5Bteam%5D%2F%7E%2Fai-gateway%3Fmodal%3Dtop-up to use it (pricing: https://vercel.com/ai-gateway/models/anthropic/claude-sonnet"
   ]
 }

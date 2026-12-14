@@ -1,1 +1,1 @@
-Sent: {"ok":true,"from":"7evenbillion/aletse","telegram":"sent"}
+notify endpoint 405
