@@ -3,9 +3,6 @@
   "ok": false,
   "provider": null,
   "problems": [
-    "Check of \"Create and edit images in Search\" failed: No JSON in the answer",
-    "Check of \"ElevenAI for meeting notes\" failed: No JSON in the answer",
-    "Check of \"Open speech recognition\" failed: No JSON in the answer",
-    "Command centre AI: dashes left."
+    "Command centre AI could not meet the rules after 3 tries: - summary missing or over 160 characters."
   ]
 }
