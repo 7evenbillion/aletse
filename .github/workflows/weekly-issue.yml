@@ -81,7 +81,7 @@ jobs:
           fi
           cp /tmp/aletse-result.json digest/auto/test-output/result.json; cp "$GITHUB_STEP_SUMMARY" digest/auto/test-output/summary.md || true
           git add digest/auto/test-output
-          node site/notify-owner.mjs "Aletse Weekly test run" "This is a test from GitHub. If you can read this, Aletse can reach you without Claude. Result: $(node -e "const r=require('/tmp/aletse-result.json');console.log((r.ok?'draft written with ':'draft failed with ')+(r.provider||'no AI'))")" > digest/auto/test-output/notify.txt 2>&1 || true
+          node -e "fetch('https://www.josephtdnarnor.com/api/jobs/notify').then(r=>console.log('notify endpoint',r.status))" > digest/auto/test-output/notify.txt 2>&1 || true
           git add digest/auto/test-output
           git commit -m "Test draft $D (not published)" && git push origin HEAD:${{ github.ref_name }} || true
 
