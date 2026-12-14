@@ -1,8 +1,9 @@
 name: Aletse Weekly (automatic)
 
 # Writes, merges and sends the weekly issue every Monday with no Claude session needed.
-# AI: uses whichever key is added as a repository secret (ANTHROPIC_API_KEY, GEMINI_API_KEY, OPENAI_API_KEY),
-# and falls back to GitHub Models, which needs no key at all.
+# AI: the command centre on josephtdnarnor.com first (it proves who is asking with GitHub's own job token,
+# so no key is stored here), then any key added as a repository secret (ANTHROPIC_API_KEY, GEMINI_API_KEY, OPENAI_API_KEY).
+# Messages to Joseph go through the command centre too (Telegram and email).
 on:
   schedule:
     - cron: '47 4 * * 1'
@@ -18,7 +19,7 @@ permissions:
   contents: write
   pull-requests: write
   issues: write
-  models: read
+  id-token: write
 
 concurrency:
   group: aletse-weekly
@@ -48,7 +49,7 @@ jobs:
           C: ${{ secrets.CALLMEBOT_APIKEY }}
         run: |
           s() { [ -n "$1" ] && echo yes || echo no; }
-          echo "::notice title=Keys::Claude API $(s "$A"), Gemini $(s "$G"), OpenAI $(s "$O"), GitHub Models yes, Telegram $(s "$T"), Kit $(s "$K"), CallMeBot $(s "$C")"
+          echo "::notice title=Keys::Command centre yes, Claude API $(s "$A"), Gemini $(s "$G"), OpenAI $(s "$O"), Telegram secret $(s "$T"), Kit $(s "$K"), CallMeBot $(s "$C")"
       - name: Write the issue
         id: write
         env:
@@ -80,6 +81,8 @@ jobs:
           fi
           cp /tmp/aletse-result.json digest/auto/test-output/result.json; cp "$GITHUB_STEP_SUMMARY" digest/auto/test-output/summary.md || true
           git add digest/auto/test-output
+          node site/notify-owner.mjs "Aletse Weekly test run" "This is a test from GitHub. If you can read this, Aletse can reach you without Claude. Result: $(node -e "const r=require('/tmp/aletse-result.json');console.log((r.ok?'draft written with ':'draft failed with ')+(r.provider||'no AI'))")" > digest/auto/test-output/notify.txt 2>&1 || true
+          git add digest/auto/test-output
           git commit -m "Test draft $D (not published)" && git push origin HEAD:${{ github.ref_name }} || true
 
       - name: Publish (branch, pull request, merge)
@@ -109,13 +112,24 @@ jobs:
           KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
         run: node site/send-email.mjs "digest/issues/${{ steps.write.outputs.date }}.md"
 
-      - name: Send Joseph a copy on Telegram
+      - name: Send Joseph a copy (Telegram and email, through the command centre)
         if: steps.publish.outcome == 'success' && steps.publish.outputs.pr != ''
         continue-on-error: true
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
-        run: node site/notify-whatsapp.mjs issue "digest/issues/${{ steps.write.outputs.date }}.md"
+        run: |
+          D=${{ steps.write.outputs.date }}
+          TITLE=$(grep -m1 '^title:' "digest/issues/$D.md" | sed 's/^title: //')
+          PR="https://github.com/${{ github.repository }}/pull/${{ steps.publish.outputs.pr }}"
+          {
+            echo "Kit emails your subscribers 2 hours after merge."
+            echo
+            echo "If you disagree:"
+            echo "Stop the email: Kit, Broadcasts, unschedule it within 2 hours."
+            echo "Take it off the site: open $PR and tap Revert."
+            echo
+            cat "digest/issues/$D.md"
+          } > /tmp/msg1.txt
+          node site/notify-owner.mjs "Aletse Weekly $D is merged: $TITLE" /tmp/msg1.txt --email
+          node site/notify-owner.mjs "Aletse Weekly $D social posts, ready to copy" "digest/social/$D.md"
 
       - name: Leave a GitHub notice with the social posts (reaches the GitHub app and email, no key needed)
         if: steps.publish.outcome == 'success' && steps.publish.outputs.pr != ''
@@ -130,10 +144,9 @@ jobs:
       - name: Tell Joseph if it failed
         if: env.DRY != 'true' && (steps.write.outputs.code != '0' || steps.publish.outcome == 'failure')
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
         run: |
           MSG="Aletse Weekly could not finish today. Open GitHub, Actions, 'Aletse Weekly (automatic)', read the run, then press Run workflow to try again. Details: $(node -e "console.log(require('/tmp/aletse-result.json').problems.join(' / ').slice(0,1500))")"
-          node site/notify-whatsapp.mjs alert "$MSG" || true
+          node site/notify-owner.mjs "Aletse Weekly did not go out" "$MSG" --email || node site/notify-whatsapp.mjs alert "$MSG" || true
           gh api repos/${{ github.repository }}/issues -f title="Aletse Weekly ${{ steps.write.outputs.date }} did not go out" -f body="@7evenbillion $MSG" >/dev/null || true
           exit 1

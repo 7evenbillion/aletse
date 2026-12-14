@@ -1,9 +1,12 @@
 // Calls whichever AI is available, in order, so the weekly issue never depends on one company.
+// 0. Command centre AI: josephtdnarnor.com runs it with the providers set there (no key needed here)
 // 1. ANTHROPIC_API_KEY (Claude API, paid per use, separate from a Claude.ai plan)
 // 2. GEMINI_API_KEY (Google AI Studio, has a free tier)
 // 3. OPENAI_API_KEY
 // 4. GitHub Models through the workflow's own GITHUB_TOKEN (free, no key to add, smaller limits)
-// Every key is optional. With none added, GitHub Models still runs.
+// Every key is optional. The command centre is tried first.
+
+import { centre } from './oidc.mjs'
 
 const env = process.env
 const T = (ms) => AbortSignal.timeout(ms)
@@ -25,6 +28,10 @@ const chatCompletions = (url, key, model, extra = {}) => async (system, user, ma
 
 export function providers() {
   const list = []
+  if (env.ACTIONS_ID_TOKEN_REQUEST_URL && env.ALETSE_NO_CENTRE !== '1') list.push({
+    name: 'Command centre AI', big: true,
+    call: async (system, user, max) => (await centre('/api/jobs/ai', { work: 'writing', system, prompt: user, maxTokens: max })).text,
+  })
   if (env.ANTHROPIC_API_KEY) list.push({
     name: 'Claude API', big: true,
     call: async (system, user, max) => {
@@ -46,8 +53,8 @@ export function providers() {
     },
   })
   if (env.OPENAI_API_KEY) list.push({ name: 'OpenAI API', big: true, call: chatCompletions('https://api.openai.com/v1/chat/completions', env.OPENAI_API_KEY, env.ALETSE_OPENAI_MODEL || 'gpt-4.1') })
-  if (env.GITHUB_TOKEN) {
-    for (const model of (env.ALETSE_GITHUB_MODELS || 'openai/gpt-4.1,openai/gpt-4o').split(',')) {
+  if (env.GITHUB_TOKEN && env.ALETSE_GITHUB_MODELS) {
+    for (const model of env.ALETSE_GITHUB_MODELS.split(',')) {
       list.push({ name: `GitHub Models (${model})`, big: false, call: chatCompletions('https://models.github.ai/inference/chat/completions', env.GITHUB_TOKEN, model, { Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' }) })
     }
   }
