@@ -3,6 +3,9 @@
   "ok": false,
   "provider": null,
   "problems": [
-    "Command centre AI failed: answer was not valid JSON (Expected ',' or ']' after array element in JSON at position 904 (line 19 column 6))"
+    "Check of \"Create and edit images in Search\" failed: No JSON in the answer",
+    "Check of \"ElevenAI for meeting notes\" failed: No JSON in the answer",
+    "Check of \"Open speech recognition\" failed: No JSON in the answer",
+    "Command centre AI: dashes left."
   ]
 }
