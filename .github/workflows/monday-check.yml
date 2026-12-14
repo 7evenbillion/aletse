@@ -21,4 +21,4 @@ jobs:
         run: |
           TODAY=$(date -u +%F)
           if [ -f "digest/issues/$TODAY.md" ]; then echo "Issue $TODAY exists."; exit 0; fi
-          node site/notify-whatsapp.mjs alert "Aletse Weekly: no issue for $TODAY was merged by 08:30 UTC. The Monday automation failed. Open your Claude session and say: run the Aletse Weekly job now."
+          node site/notify-whatsapp.mjs alert "Aletse Weekly: no issue for $TODAY was merged by 08:30 UTC. The Monday automation failed. Open GitHub, Actions, 'Aletse Weekly (automatic)', press Run workflow."

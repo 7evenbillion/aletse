@@ -1,0 +1,64 @@
+// Calls whichever AI is available, in order, so the weekly issue never depends on one company.
+// 1. ANTHROPIC_API_KEY (Claude API, paid per use, separate from a Claude.ai plan)
+// 2. GEMINI_API_KEY (Google AI Studio, has a free tier)
+// 3. OPENAI_API_KEY
+// 4. GitHub Models through the workflow's own GITHUB_TOKEN (free, no key to add, smaller limits)
+// Every key is optional. With none added, GitHub Models still runs.
+
+const env = process.env
+const T = (ms) => AbortSignal.timeout(ms)
+
+async function post(url, headers, body) {
+  const r = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json', ...headers }, body: JSON.stringify(body), signal: T(240000) })
+  const text = await r.text()
+  if (!r.ok) throw new Error(`${r.status} ${text.slice(0, 300).replace(/\s+/g, ' ')}`)
+  return JSON.parse(text)
+}
+
+const chatCompletions = (url, key, model, extra = {}) => async (system, user, max) => {
+  const j = await post(url, { Authorization: `Bearer ${key}`, ...extra }, {
+    model, max_tokens: max, temperature: 0.4,
+    messages: [{ role: 'system', content: system }, { role: 'user', content: user }],
+  })
+  return j.choices?.[0]?.message?.content ?? ''
+}
+
+export function providers() {
+  const list = []
+  if (env.ANTHROPIC_API_KEY) list.push({
+    name: 'Claude API', big: true,
+    call: async (system, user, max) => {
+      const j = await post('https://api.anthropic.com/v1/messages', { 'x-api-key': env.ANTHROPIC_API_KEY, 'anthropic-version': '2023-06-01' },
+        { model: env.ALETSE_ANTHROPIC_MODEL || 'claude-sonnet-5-5', max_tokens: max, system, messages: [{ role: 'user', content: user }] })
+      return (j.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('\n')
+    },
+  })
+  if (env.GEMINI_API_KEY) list.push({
+    name: 'Gemini API', big: true,
+    call: async (system, user, max) => {
+      const model = env.ALETSE_GEMINI_MODEL || 'gemini-flash-latest'
+      const j = await post(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { 'x-goog-api-key': env.GEMINI_API_KEY }, {
+        systemInstruction: { parts: [{ text: system }] },
+        contents: [{ role: 'user', parts: [{ text: user }] }],
+        generationConfig: { maxOutputTokens: max, temperature: 0.4 },
+      })
+      return (j.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join('')
+    },
+  })
+  if (env.OPENAI_API_KEY) list.push({ name: 'OpenAI API', big: true, call: chatCompletions('https://api.openai.com/v1/chat/completions', env.OPENAI_API_KEY, env.ALETSE_OPENAI_MODEL || 'gpt-4.1') })
+  if (env.GITHUB_TOKEN) {
+    for (const model of (env.ALETSE_GITHUB_MODELS || 'openai/gpt-4.1,openai/gpt-4o').split(',')) {
+      list.push({ name: `GitHub Models (${model})`, big: false, call: chatCompletions('https://models.github.ai/inference/chat/completions', env.GITHUB_TOKEN, model) })
+    }
+  }
+  return list
+}
+
+// Pull the first JSON object out of a model answer.
+export function parseJson(text) {
+  const m = String(text).match(/```(?:json)?\s*([\s\S]*?)```/)
+  const raw = (m ? m[1] : String(text)).trim()
+  const s = raw.indexOf('{'), e = raw.lastIndexOf('}')
+  if (s < 0 || e < s) throw new Error('No JSON in the answer')
+  return JSON.parse(raw.slice(s, e + 1))
+}
