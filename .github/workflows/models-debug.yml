@@ -1,24 +1,23 @@
-name: models debug
+name: Debug probe (temporary)
 on:
   push:
     branches: ['auto-test/debug']
 permissions:
-  contents: write
-  models: read
+  contents: read
+  id-token: write
 jobs:
-  d:
+  probe:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          mkdir -p out
-          B='{"model":"openai/gpt-4.1","messages":[{"role":"user","content":"Reply with the word hi"}],"max_tokens":5}'
-          curl -sS -i -X POST https://models.github.ai/inference/chat/completions -H "Authorization: Bearer $GITHUB_TOKEN" -H "Content-Type: application/json" -H "Accept: application/vnd.github+json" -d "$B" > out/a.txt 2>&1 || true
-          B2='{"model":"gpt-4o-mini","messages":[{"role":"user","content":"Reply with the word hi"}],"max_tokens":5}'
-          curl -sS -i -X POST https://models.inference.ai.azure.com/chat/completions -H "Authorization: Bearer $GITHUB_TOKEN" -H "Content-Type: application/json" -d "$B2" > out/b.txt 2>&1 || true
-          node -e "fetch('https://models.github.ai/inference/chat/completions',{method:'POST',headers:{'content-type':'application/json',Authorization:'Bearer '+process.env.GITHUB_TOKEN},body:JSON.stringify({model:'openai/gpt-4.1',messages:[{role:'user',content:'hi'}],max_tokens:5})}).then(async r=>{console.log(r.status,r.url,r.redirected,[...r.headers].slice(0,8));console.log((await r.text()).slice(0,300))})" > out/c.txt 2>&1
-          sed -i 's/Bearer [^ ]*/Bearer X/g' out/*.txt
-          git config user.name bot; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add out; git commit -m out; git push origin HEAD:auto-test/debug
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: |
+          cat > /tmp/p.mjs <<'JS'
+          import { centre } from '/home/runner/work/aletse/aletse/digest/auto/oidc.mjs'
+          for (const work of ['writing','research','code','outreach','seo','summary']) {
+            try { const r = await centre('/api/jobs/ai', { work, system: 'Answer briefly.', prompt: 'Reply with the single word ready.', maxTokens: 50 }, 120000); console.log(`::notice title=${work}::OK ${r.service} ${r.model}: ${String(r.text).slice(0,40)}`) }
+            catch (e) { console.log(`::notice title=${work}::FAIL ${String(e.message).slice(0,300)}`) }
+          }
+          JS
+          node /tmp/p.mjs
