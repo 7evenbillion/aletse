@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-14",
+  "ok": false,
+  "provider": null,
+  "problems": [
+    "GitHub Models (openai/gpt-4.1) failed: 200 not JSON: OK ",
+    "GitHub Models (openai/gpt-4o) failed: 200 not JSON: OK "
+  ]
+}
