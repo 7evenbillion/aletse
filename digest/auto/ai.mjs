@@ -67,5 +67,9 @@ export function parseJson(text) {
   const raw = (m ? m[1] : String(text)).trim()
   const s = raw.indexOf('{'), e = raw.lastIndexOf('}')
   if (s < 0 || e < s) throw new Error('No JSON in the answer')
-  return JSON.parse(raw.slice(s, e + 1))
+  const body = raw.slice(s, e + 1)
+  try { return JSON.parse(body) } catch (err) {
+    // Common model slips: trailing commas and smart quotes.
+    try { return JSON.parse(body.replace(/,\s*([\]}])/g, '$1').replace(/[\u201c\u201d]/g, '"')) } catch { throw err }
+  }
 }

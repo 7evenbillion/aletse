@@ -120,7 +120,14 @@ for (const prov of providers()) {
   let feedback = '', draft = null
   try {
     for (let attempt = 1; attempt <= 3; attempt++) {
-      const d = parseJson(await prov.call(SYSTEM, composePrompt(feedback), 3500))
+      let d
+      try { d = parseJson(await prov.call(SYSTEM, composePrompt(feedback), 8000)) }
+      catch (e) {
+        if (!(e instanceof SyntaxError) && !/No JSON/.test(e.message)) throw e
+        feedback = `- Your last answer was not valid JSON (${e.message}). Answer with one complete JSON object only, double quotes, no trailing commas, no comments.`
+        log(`${prov.name}, try ${attempt}: invalid JSON.`)
+        continue
+      }
       const p = check(d)
       if (!p.length) { draft = d; break }
       feedback = p.map((x) => `- ${x}`).join('\n')
