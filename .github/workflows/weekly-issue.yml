@@ -4,9 +4,11 @@ name: Aletse Weekly (automatic)
 # AI: the command centre on josephtdnarnor.com first (it proves who is asking with GitHub's own job token,
 # so no key is stored here), then any key added as a repository secret (ANTHROPIC_API_KEY, GEMINI_API_KEY, OPENAI_API_KEY).
 # Messages to Joseph go through the command centre too (Telegram and email).
+# Backup only: the Claude routine writes the issue at 04:50 UTC. This runs at 07:00 UTC (7 AM Accra)
+# and stops quietly, with no message, if that issue is already published or its pull request is open.
 on:
   schedule:
-    - cron: '47 4 * * 1'
+    - cron: '0 7 * * 1'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -50,8 +52,17 @@ jobs:
         run: |
           s() { [ -n "$1" ] && echo yes || echo no; }
           echo "::notice title=Keys::Command centre yes, Claude API $(s "$A"), Gemini $(s "$G"), OpenAI $(s "$O"), Telegram secret $(s "$T"), Kit $(s "$K"), CallMeBot $(s "$C")"
+      - name: Stop quietly if Claude already published today's issue
+        id: claude
+        if: env.DRY != 'true'
+        run: |
+          D=$(date -u +%F)
+          if [ -f "digest/issues/$D.md" ]; then echo "skip=true" >> "$GITHUB_OUTPUT"; echo "::notice title=Backup not needed::Issue $D is already published."; exit 0; fi
+          OPEN=$(gh api "repos/${{ github.repository }}/pulls?state=open&per_page=100" --jq "[.[] | select(.head.ref | startswith(\"digest/$D\"))] | length" || echo 0)
+          if [ "${OPEN:-0}" != "0" ]; then echo "skip=true" >> "$GITHUB_OUTPUT"; echo "::notice title=Backup not needed::Issue $D is already on its way."; fi
       - name: Write the issue
         id: write
+        if: steps.claude.outputs.skip != 'true'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -142,7 +153,7 @@ jobs:
           gh api -X PATCH repos/${{ github.repository }}/issues/$N -f state=closed >/dev/null
 
       - name: Tell Joseph if it failed
-        if: env.DRY != 'true' && (steps.write.outputs.code != '0' || steps.publish.outcome == 'failure')
+        if: env.DRY != 'true' && steps.claude.outputs.skip != 'true' && (steps.write.outputs.code != '0' || steps.publish.outcome == 'failure')
         env:
           CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
         run: |
