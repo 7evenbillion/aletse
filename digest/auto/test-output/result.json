@@ -3,6 +3,6 @@
   "ok": false,
   "provider": null,
   "problems": [
-    "Command centre AI failed: 502 Vercel AI Gateway (many models, no key): 403: {\"error\":{\"message\":\"Free tier users do not have access to this model. Buy AI Gateway Credit at https://vercel.com/d?to=%2F%5Bteam%5D%2F%7E%2Fai-gateway%3Fmodal%3Dtop-up to use it (pricing: https://vercel.com/ai-gateway/models/anthropic/claude-sonnet"
+    "Command centre AI failed: answer was not valid JSON (Expected ',' or ']' after array element in JSON at position 904 (line 19 column 6))"
   ]
 }
