@@ -1,8 +1,9 @@
 {
   "date": "2026-12-14",
-  "ok": false,
-  "provider": null,
+  "ok": true,
+  "provider": "Command centre AI",
   "problems": [
-    "Command centre AI could not meet the rules after 3 tries: - summary missing or over 160 characters."
-  ]
+    "Page did not confirm \"Better Open Speech Recognition\", dropped it."
+  ],
+  "title": "Skip Meta's book scanning. Create images with AI in Google Search."
 }
