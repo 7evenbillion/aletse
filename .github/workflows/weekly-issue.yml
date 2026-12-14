@@ -65,19 +65,20 @@ jobs:
           echo "code=$code" >> "$GITHUB_OUTPUT"
           echo "date=$(node -e "console.log(require('/tmp/aletse-result.json').date)")" >> "$GITHUB_OUTPUT"
           echo "exists=$(node -e "console.log(!!require('/tmp/aletse-result.json').exists)")" >> "$GITHUB_OUTPUT"
-          echo "::notice title=Result::$(node -e "const r=require('/tmp/aletse-result.json');console.log((r.ok?'OK ':'FAILED ')+(r.provider||'')+' '+(r.title||'')+' | '+r.problems.join(' / ').slice(0,900))")"
+          echo "::notice title=Result::$(node -e "const r=require('/tmp/aletse-result.json');console.log(((r.ok?'OK ':'FAILED ')+(r.provider||'')+' '+(r.title||'')+' | '+r.problems.join(' / ')).replace(/\\s+/g,' ').slice(0,1500))")"
           exit 0
 
       - name: Test run, save the draft on this branch only
-        if: env.DRY == 'true' && steps.write.outputs.code == '0'
+        if: env.DRY == 'true'
         run: |
           git config user.name "aletse-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           mkdir -p digest/auto/test-output
           D=${{ steps.write.outputs.date }}
-          mv "digest/issues/$D.md" "digest/auto/test-output/$D-issue.md"
-          git checkout -- "digest/issues/$D.md" "digest/social/$D.md" 2>/dev/null || true
-          mv "digest/social/$D.md" "digest/auto/test-output/$D-social.md"
-          cp /tmp/aletse-result.json digest/auto/test-output/result.json
+          if [ "${{ steps.write.outputs.code }}" = "0" ]; then
+            cp "digest/issues/$D.md" "digest/auto/test-output/$D-issue.md"; cp "digest/social/$D.md" "digest/auto/test-output/$D-social.md"
+            git checkout -- "digest/issues/$D.md" "digest/social/$D.md" 2>/dev/null || true
+          fi
+          cp /tmp/aletse-result.json digest/auto/test-output/result.json; cp "$GITHUB_STEP_SUMMARY" digest/auto/test-output/summary.md || true
           git add digest/auto/test-output
           git commit -m "Test draft $D (not published)" && git push origin HEAD:${{ github.ref_name }} || true
 

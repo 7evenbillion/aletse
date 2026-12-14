@@ -138,6 +138,7 @@ for (const prov of providers()) {
     log(`Written by ${prov.name}: ${result.title}`)
     finish(0)
   } catch (e) {
+    if (e instanceof SyntaxError) e.message = `answer was not valid JSON (${e.message})`
     result.problems.push(`${prov.name} failed: ${String(e.message).slice(0, 300)}`)
     log(`${prov.name} failed: ${String(e.message).slice(0, 300)}`)
   }

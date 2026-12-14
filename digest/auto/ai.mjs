@@ -12,7 +12,7 @@ async function post(url, headers, body) {
   const r = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json', ...headers }, body: JSON.stringify(body), signal: T(240000) })
   const text = await r.text()
   if (!r.ok) throw new Error(`${r.status} ${text.slice(0, 300).replace(/\s+/g, ' ')}`)
-  return JSON.parse(text)
+  try { return JSON.parse(text) } catch { throw new Error(`${r.status} not JSON: ${text.slice(0, 200).replace(/\s+/g, ' ')}`) }
 }
 
 const chatCompletions = (url, key, model, extra = {}) => async (system, user, max) => {
@@ -48,7 +48,7 @@ export function providers() {
   if (env.OPENAI_API_KEY) list.push({ name: 'OpenAI API', big: true, call: chatCompletions('https://api.openai.com/v1/chat/completions', env.OPENAI_API_KEY, env.ALETSE_OPENAI_MODEL || 'gpt-4.1') })
   if (env.GITHUB_TOKEN) {
     for (const model of (env.ALETSE_GITHUB_MODELS || 'openai/gpt-4.1,openai/gpt-4o').split(',')) {
-      list.push({ name: `GitHub Models (${model})`, big: false, call: chatCompletions('https://models.github.ai/inference/chat/completions', env.GITHUB_TOKEN, model) })
+      list.push({ name: `GitHub Models (${model})`, big: false, call: chatCompletions('https://models.github.ai/inference/chat/completions', env.GITHUB_TOKEN, model, { Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' }) })
     }
   }
   return list
