@@ -1,4 +1,5 @@
-// Cloudflare Pages config. The build command (node site/build.mjs) is set in the Pages dashboard;
+// Cloudflare Pages config. Trigger a fresh Pages rebuild for the December 21 issue.
+// The build command (node site/build.mjs) is set in the Pages dashboard;
 // this file tells Pages which folder to publish.
 {
   "name": "aletse",
