@@ -17,7 +17,7 @@ if (mode === 'issue') {
   const issue = readFileSync(arg, 'utf8').replace(/^---[\s\S]*?---\n/, '')
   const title = (readFileSync(arg, 'utf8').match(/^title:\s*(.+)$/m) || [])[1] || date
   messages.push(
-    `Aletse Weekly ${date} is merged.\n*${title}*\n\nEmail goes to subscribers 2 hours after merge. To stop it: Kit > Broadcasts > unschedule. To unmerge: tap Revert on the PR in GitHub (${config.repoUrl}/pulls?q=is%3Apr+is%3Amerged). To revise: open your Claude session and type "revise: ...".\n\n` + clean(issue).trim(),
+    `Aletse Weekly ${date} is merged.\n*${title}*\n\nThe email waits as a draft in Resend (resend.com > Broadcasts) until you press Send. To unmerge: tap Revert on the PR in GitHub (${config.repoUrl}/pulls?q=is%3Apr+is%3Amerged). To revise: open your Claude session and type "revise: ...".\n\n` + clean(issue).trim(),
   )
   const social = `digest/social/${date}.md`
   if (existsSync(social)) messages.push('Social posts, ready to copy:\n\n' + clean(readFileSync(social, 'utf8').replace(/^# .*\n/, '')).trim())

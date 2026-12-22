@@ -245,12 +245,27 @@ footer nav a{text-decoration:none}footer small{display:block;margin-top:14px;col
 const mark = () => `<a class="mark" href="/" aria-label="Aletse Weekly home"><b>Aletse</b><i>WEEKLY</i></a>`
 
 function joinForm(id = 'join') {
-  if (!config.kitFormId) return ''
-  return `<form class="join" id="${id}" action="https://app.kit.com/forms/${esc(config.kitFormId)}/subscriptions" method="post">
+  if (!config.signupUrl) return ''
+  // Posts to the command centre (josephtdnarnor.com), which adds the reader to the Resend list.
+  // Bot guard: off-screen trap field "website" and a signed fill-time token (_fg) filled in by joinScript().
+  return `<form class="join" id="${id}" action="${esc(config.signupUrl)}" method="post">
 <label for="${id}-email">${I.mail}<span style="position:absolute;left:-9999px">Email</span></label>
-<input id="${id}-email" type="email" name="email_address" required placeholder="Your email address" autocomplete="email">
+<input id="${id}-email" type="email" name="email" required placeholder="Your email address" autocomplete="email">
+<div aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+<input type="hidden" name="_fg" value="">
 <button type="submit">Get it every Monday ${I.arrow}</button></form>
 <p class="fine">Free. One email a week. Unsubscribe anytime.</p>`
+}
+
+// Fetches the fill-time token for every sign-up form, and shows the result after a sign-up.
+function joinScript() {
+  if (!config.tokenUrl) return ''
+  return `<script>(function(){var f=document.querySelectorAll('form.join');if(!f.length)return;
+fetch(${JSON.stringify(config.tokenUrl)},{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){f.forEach(function(x){var i=x.querySelector('input[name=_fg]');if(i)i.value=j.token||''})}).catch(function(){});
+var s=(location.search.match(/[?&]joined=([a-z]+)/)||[])[1];if(!s)return;
+var m={ok:"You're in. The next issue reaches you on Monday.",bad:'That email address does not look right. Please try again.',wait:'Too many tries. Please wait an hour and try again.',error:'Something went wrong on our side. Please try again in a minute.'}[s];if(!m)return;
+var p=document.createElement('p');p.id='joined';p.className='fine';p.setAttribute('role','status');p.style.cssText='font-size:15px;letter-spacing:0;text-transform:none;color:inherit;font-weight:700;margin-top:12px';p.textContent=m;f[0].insertAdjacentElement('afterend',p);
+if(history.replaceState)history.replaceState(null,'',location.pathname)})();</script>`
 }
 
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`
@@ -323,7 +338,7 @@ function page({ title, description, path, body }) {
 ${body}
 <footer>${mark()}<nav><a href="/">Home</a><a href="/archive/">Archive</a><a href="${esc(config.repoUrl)}">The skill</a><a class="c-red" href="/services/">Services</a></nav>
 <small>${esc(config.tagline)} Written with the open source Aletse skill, checked against official sources, approved by a human.</small></footer>
-</div></body></html>`
+</div>${joinScript()}</body></html>`
 }
 
 function issueScreens(issue) {

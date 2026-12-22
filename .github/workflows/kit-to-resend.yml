@@ -1,0 +1,30 @@
+name: Move Aletse readers from Kit to Resend (one time)
+
+# Manual only: Actions tab > this workflow > Run workflow.
+# Reads active subscribers from Kit (changes nothing in Kit) and imports them into the Aletse list in Resend
+# through the command centre. Safe to run again: Resend updates existing contacts instead of adding twice.
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Only count, do not import (yes/no)'
+        default: 'no'
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  move:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Read Kit, import into Resend
+        env:
+          KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
+          DRY: ${{ github.event.inputs.dry_run }}
+        run: node digest/auto/kit-to-resend.mjs

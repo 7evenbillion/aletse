@@ -2,8 +2,9 @@
   "siteName": "Aletse Weekly",
   "tagline": "Ignore most AI news. Here's what's left.",
   "siteUrl": "https://aletse.pages.dev",
-  "kitFormId": "10256810",
   "repoUrl": "https://github.com/7evenbillion/aletse",
   "helpEmail": "info@cedimaker.com",
-  "whatsapp": "233243222058"
+  "whatsapp": "233243222058",
+  "signupUrl": "https://www.josephtdnarnor.com/api/aletse/subscribe",
+  "tokenUrl": "https://www.josephtdnarnor.com/api/aletse/form-token"
 }

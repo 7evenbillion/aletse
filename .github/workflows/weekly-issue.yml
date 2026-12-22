@@ -47,11 +47,10 @@ jobs:
           G: ${{ secrets.GEMINI_API_KEY }}
           O: ${{ secrets.OPENAI_API_KEY }}
           T: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          K: ${{ secrets.KIT_API_KEY }}
           C: ${{ secrets.CALLMEBOT_APIKEY }}
         run: |
           s() { [ -n "$1" ] && echo yes || echo no; }
-          echo "::notice title=Keys::Command centre yes, Claude API $(s "$A"), Gemini $(s "$G"), OpenAI $(s "$O"), Telegram secret $(s "$T"), Kit $(s "$K"), CallMeBot $(s "$C")"
+          echo "::notice title=Keys::Command centre yes, Claude API $(s "$A"), Gemini $(s "$G"), OpenAI $(s "$O"), Telegram secret $(s "$T"), CallMeBot $(s "$C")"
       - name: Stop quietly if Claude already published today's issue
         id: claude
         if: env.DRY != 'true'
@@ -116,11 +115,9 @@ jobs:
           echo "pr=$N" >> "$GITHUB_OUTPUT"
           git checkout main && git pull --ff-only origin main
 
-      - name: Email subscribers through Kit (2 hours later)
+      - name: Put the email into Resend (draft until Joseph presses Send)
         if: steps.publish.outcome == 'success' && steps.publish.outputs.pr != ''
         continue-on-error: true
-        env:
-          KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
         run: node site/send-email.mjs "digest/issues/${{ steps.write.outputs.date }}.md"
 
       - name: Send Joseph a copy (Telegram and email, through the command centre)
@@ -131,10 +128,8 @@ jobs:
           TITLE=$(grep -m1 '^title:' "digest/issues/$D.md" | sed 's/^title: //')
           PR="https://github.com/${{ github.repository }}/pull/${{ steps.publish.outputs.pr }}"
           {
-            echo "Kit emails your subscribers 2 hours after merge."
+            cat /tmp/aletse-email.txt 2>/dev/null || echo "Email: no Resend broadcast was made, see the GitHub run."
             echo
-            echo "If you disagree:"
-            echo "Stop the email: Kit, Broadcasts, unschedule it within 2 hours."
             echo "Take it off the site: open $PR and tap Revert."
             echo
             cat "digest/issues/$D.md"
@@ -148,7 +143,7 @@ jobs:
         run: |
           D=${{ steps.write.outputs.date }}
           TITLE=$(grep -m1 '^title:' "digest/issues/$D.md" | sed 's/^title: //')
-          BODY=$(printf '@7evenbillion Aletse Weekly %s is merged (PR #%s). Kit emails subscribers 2 hours after merge.\n\nSocial posts, ready to copy:\n\n%s' "$D" "${{ steps.publish.outputs.pr }}" "$(cat digest/social/$D.md)")
+          BODY=$(printf '@7evenbillion Aletse Weekly %s is merged (PR #%s). The email waits as a draft in Resend until Joseph presses Send.\n\nSocial posts, ready to copy:\n\n%s' "$D" "${{ steps.publish.outputs.pr }}" "$(cat digest/social/$D.md)")
           N=$(gh api repos/${{ github.repository }}/issues -f title="Aletse Weekly $D is out: $TITLE" -f body="$BODY" --jq .number)
           gh api -X PATCH repos/${{ github.repository }}/issues/$N -f state=closed >/dev/null
 

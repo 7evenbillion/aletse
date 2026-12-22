@@ -128,4 +128,9 @@ footer nav a{text-decoration:none}footer small{display:block;margin-top:14px;col
 </section>
 <footer><a class="mark" href="/" aria-label="Aletse Weekly home"><b>Aletse</b><i>WEEKLY</i></a><nav><a href="/">Home</a><a href="/archive/">Archive</a><a href="https://github.com/7evenbillion/aletse">The skill</a><a class="c-red" href="/services/">Services</a></nav>
 <small>Ignore most AI news. Here's what's left. Written with the open source Aletse skill, checked against official sources, approved by a human.</small></footer>
-</div></body></html>
+</div><script>(function(){var f=document.querySelectorAll('form.join');if(!f.length)return;
+fetch("https://www.josephtdnarnor.com/api/aletse/form-token",{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){f.forEach(function(x){var i=x.querySelector('input[name=_fg]');if(i)i.value=j.token||''})}).catch(function(){});
+var s=(location.search.match(/[?&]joined=([a-z]+)/)||[])[1];if(!s)return;
+var m={ok:"You're in. The next issue reaches you on Monday.",bad:'That email address does not look right. Please try again.',wait:'Too many tries. Please wait an hour and try again.',error:'Something went wrong on our side. Please try again in a minute.'}[s];if(!m)return;
+var p=document.createElement('p');p.id='joined';p.className='fine';p.setAttribute('role','status');p.style.cssText='font-size:15px;letter-spacing:0;text-transform:none;color:inherit;font-weight:700;margin-top:12px';p.textContent=m;f[0].insertAdjacentElement('afterend',p);
+if(history.replaceState)history.replaceState(null,'',location.pathname)})();</script></body></html>
