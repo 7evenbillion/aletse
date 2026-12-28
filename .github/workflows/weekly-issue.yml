@@ -104,11 +104,20 @@ jobs:
           D=${{ steps.write.outputs.date }}
           node site/build.mjs
           git config user.name "aletse-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -b "digest/$D"
+          BRANCH="digest/$D"
+          git checkout -b "$BRANCH"
           git add "digest/issues/$D.md" "digest/social/$D.md" site/dist
           TITLE=$(grep -m1 '^title:' "digest/issues/$D.md" | sed 's/^title: //')
           git commit -m "Aletse Weekly $D: $TITLE"
-          git push -u origin "digest/$D"
+          # A previous interrupted attempt may have left this date branch behind.
+          # Refresh it, then replace only the exact remote tip we inspected.
+          git fetch origin "refs/heads/$BRANCH:refs/remotes/origin/$BRANCH" 2>/dev/null || true
+          if git show-ref --verify --quiet "refs/remotes/origin/$BRANCH"; then
+            EXPECTED=$(git rev-parse "refs/remotes/origin/$BRANCH")
+            git push --force-with-lease="refs/heads/$BRANCH:$EXPECTED" -u origin "$BRANCH"
+          else
+            git push -u origin "$BRANCH"
+          fi
           BODY=$(printf '%s\n\n---\n\n%s\n\nWritten automatically by the Aletse Weekly workflow.' "$(cat digest/issues/$D.md)" "$(cat digest/social/$D.md)")
           N=$(gh api repos/${{ github.repository }}/pulls -f title="Aletse Weekly $D: $TITLE" -f head="digest/$D" -f base=main -f body="$BODY" --jq .number)
           sleep 5
@@ -153,7 +162,7 @@ jobs:
           gh api -X PATCH repos/${{ github.repository }}/issues/$N -f state=closed >/dev/null
 
       - name: Tell Joseph if it failed
-        if: env.DRY != 'true' && steps.claude.outputs.skip != 'true' && (steps.write.outputs.code != '0' || steps.publish.outcome == 'failure')
+        if: always() && env.DRY != 'true' && steps.claude.outputs.skip != 'true' && (steps.write.outputs.code != '0' || steps.publish.outcome == 'failure')
         env:
           CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
         run: |
