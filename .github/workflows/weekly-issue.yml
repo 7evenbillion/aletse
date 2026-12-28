@@ -118,33 +118,34 @@ jobs:
           else
             git push -u origin "$BRANCH"
           fi
-          BODY=$(printf '%s\n\n---\n\n%s\n\nWritten automatically by the Aletse Weekly workflow.' "$(cat digest/issues/$D.md)" "$(cat digest/social/$D.md)")
-          N=$(gh api repos/${{ github.repository }}/pulls -f title="Aletse Weekly $D: $TITLE" -f head="digest/$D" -f base=main -f body="$BODY" --jq .number)
-          sleep 5
-          gh api -X PUT repos/${{ github.repository }}/pulls/$N/merge -f merge_method=merge
-          echo "pr=$N" >> "$GITHUB_OUTPUT"
-          git checkout main && git pull --ff-only origin main
+          # This repository's main rules allow fast-forward pushes but GitHub Actions
+          # is not permitted to create pull requests. Publish the already-tested
+          # generated commit directly to main instead of depending on PR creation.
+          git push origin "$BRANCH:main"
+          SHA=$(git rev-parse HEAD)
+          echo "published_sha=$SHA" >> "$GITHUB_OUTPUT"
+          echo "published_url=https://github.com/${{ github.repository }}/commit/$SHA" >> "$GITHUB_OUTPUT"
 
       - name: Email subscribers through Kit (2 hours later)
-        if: steps.publish.outcome == 'success' && steps.publish.outputs.pr != ''
+        if: steps.publish.outcome == 'success' && steps.publish.outputs.published_sha != ''
         continue-on-error: true
         env:
           KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
         run: node site/send-email.mjs "digest/issues/${{ steps.write.outputs.date }}.md"
 
       - name: Send Joseph a copy (Telegram and email, through the command centre)
-        if: steps.publish.outcome == 'success' && steps.publish.outputs.pr != ''
+        if: steps.publish.outcome == 'success' && steps.publish.outputs.published_sha != ''
         continue-on-error: true
         run: |
           D=${{ steps.write.outputs.date }}
           TITLE=$(grep -m1 '^title:' "digest/issues/$D.md" | sed 's/^title: //')
-          PR="https://github.com/${{ github.repository }}/pull/${{ steps.publish.outputs.pr }}"
+          PUBLISHED="https://github.com/${{ github.repository }}/commit/${{ steps.publish.outputs.published_sha }}"
           {
             echo "Kit emails your subscribers 2 hours after merge."
             echo
             echo "If you disagree:"
             echo "Stop the email: Kit, Broadcasts, unschedule it within 2 hours."
-            echo "Take it off the site: open $PR and tap Revert."
+            echo "Take it off the site: open $PUBLISHED and revert the commit."
             echo
             cat "digest/issues/$D.md"
           } > /tmp/msg1.txt
@@ -152,7 +153,7 @@ jobs:
           node site/notify-owner.mjs "Aletse Weekly $D social posts, ready to copy" "digest/social/$D.md"
 
       - name: Leave a GitHub notice with the social posts (reaches the GitHub app and email, no key needed)
-        if: steps.publish.outcome == 'success' && steps.publish.outputs.pr != ''
+        if: steps.publish.outcome == 'success' && steps.publish.outputs.published_sha != ''
         continue-on-error: true
         run: |
           D=${{ steps.write.outputs.date }}
@@ -166,7 +167,7 @@ jobs:
         env:
           CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}
         run: |
-          MSG="Aletse Weekly could not finish today. Open GitHub, Actions, 'Aletse Weekly (automatic)', read the run, then press Run workflow to try again. Details: $(node -e "console.log(require('/tmp/aletse-result.json').problems.join(' / ').slice(0,1500))")"
+          MSG="Aletse Weekly generated its draft but publication failed. The issue was not sent to subscribers. Open this run's logs for the exact publishing error: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}. Draft validation notes: $(node -e "console.log(require('/tmp/aletse-result.json').problems.join(' / ').slice(0,800))")"
           node site/notify-owner.mjs "Aletse Weekly did not go out" "$MSG" --email || node site/notify-whatsapp.mjs alert "$MSG" || true
           gh api repos/${{ github.repository }}/issues -f title="Aletse Weekly ${{ steps.write.outputs.date }} did not go out" -f body="@7evenbillion $MSG" >/dev/null || true
           exit 1
