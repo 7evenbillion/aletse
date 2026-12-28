@@ -96,7 +96,7 @@ jobs:
           git add digest/auto/test-output
           git commit -m "Test draft $D (not published)" && git push origin HEAD:${{ github.ref_name }} || true
 
-      - name: Publish (branch, pull request, merge)
+      - name: Publish directly to main
         id: publish
         if: env.DRY != 'true' && steps.write.outputs.code == '0' && steps.write.outputs.exists != 'true'
         run: |
