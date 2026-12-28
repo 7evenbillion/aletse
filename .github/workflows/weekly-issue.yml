@@ -158,7 +158,7 @@ jobs:
         run: |
           D=${{ steps.write.outputs.date }}
           TITLE=$(grep -m1 '^title:' "digest/issues/$D.md" | sed 's/^title: //')
-          BODY=$(printf '@7evenbillion Aletse Weekly %s is merged (PR #%s). Kit emails subscribers 2 hours after merge.\n\nSocial posts, ready to copy:\n\n%s' "$D" "${{ steps.publish.outputs.pr }}" "$(cat digest/social/$D.md)")
+          BODY=$(printf '@7evenbillion Aletse Weekly %s is published on main. Commit: %s. Kit emails subscribers 2 hours after publication.\n\nSocial posts, ready to copy:\n\n%s' "$D" "${{ steps.publish.outputs.published_sha }}" "$(cat digest/social/$D.md)")
           N=$(gh api repos/${{ github.repository }}/issues -f title="Aletse Weekly $D is out: $TITLE" -f body="$BODY" --jq .number)
           gh api -X PATCH repos/${{ github.repository }}/issues/$N -f state=closed >/dev/null
 
